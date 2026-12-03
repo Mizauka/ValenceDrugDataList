@@ -1,0 +1,24 @@
+name: valence_drug_data_list
+description: Curated HRT, general medical, psychiatric, psychoactive journal drug catalog and DDI rule datasets for The Valence Project.
+version: 0.1.0
+repository: https://github.com/Mizauka/ValenceDrugDataList
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/data/hrtDrugs.json
+    - assets/data/general/
+    - assets/data/journal/
+    - assets/data/ddi/
