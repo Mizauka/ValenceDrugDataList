@@ -144,7 +144,8 @@
       }
     },
     "journal_group": "prescription",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_risperidone",
@@ -184,7 +185,8 @@
       }
     },
     "journal_group": "prescription",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_citalopram",
@@ -468,7 +470,8 @@
     },
     "journal_group": "prescription",
     "zh_name": "锂盐",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "lithium"
   },
   {
     "drug_id": "journal_escitalopram",
@@ -755,7 +758,8 @@
       "bioavailability": 0.87
     },
     "journal_group": "prescription",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_aripiprazole_lauroxil",
@@ -786,7 +790,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "月桂酰阿立哌唑"
+    "zh_name": "月桂酰阿立哌唑",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_chlorpromazine",
@@ -817,7 +822,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_clomipramine",
@@ -935,7 +941,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "癸酸氟哌啶醇"
+    "zh_name": "癸酸氟哌啶醇",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_imipramine",
@@ -1034,7 +1041,8 @@
       "bioavailability": 0.95
     },
     "journal_group": "prescription",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "lithium"
   },
   {
     "drug_id": "journal_nortriptyline",
@@ -1108,7 +1116,8 @@
       }
     },
     "journal_group": "prescription",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_topiramate",
@@ -1431,8 +1440,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "benzodiazepine",
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "pd_mode": "occupancy"
   },
   {
     "drug_id": "journal_gabapentin_enacarbil",
@@ -1789,7 +1798,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "(Z)-替沃噻吨"
+    "zh_name": "(Z)-替沃噻吨",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_acamprosate",
@@ -1846,7 +1856,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "醋奋乃静"
+    "zh_name": "醋奋乃静",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_agomelatine",
@@ -1902,7 +1913,8 @@
       "bioavailability": 0.48
     },
     "journal_group": "prescription",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_asenapine",
@@ -1929,7 +1941,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "阿塞那平"
+    "zh_name": "阿塞那平",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_benperidol",
@@ -1957,7 +1970,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_bifemelane",
@@ -2013,7 +2027,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_brexpiprazole",
@@ -2041,7 +2056,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_brivaracetam",
@@ -2097,7 +2113,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "溴哌利多"
+    "zh_name": "溴哌利多",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_bromperidol_decanoate",
@@ -2127,7 +2144,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "癸酸溴哌利多"
+    "zh_name": "癸酸溴哌利多",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_butaperazine",
@@ -2152,7 +2170,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "布他哌嗪"
+    "zh_name": "布他哌嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_butriptyline",
@@ -2206,7 +2225,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_carphenazine",
@@ -2239,7 +2259,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "卡奋乃静"
+    "zh_name": "卡奋乃静",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_carpipramine",
@@ -2298,7 +2319,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_clocapramine",
@@ -2323,7 +2345,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "氯卡帕明"
+    "zh_name": "氯卡帕明",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_clopenthixol",
@@ -2356,7 +2379,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "氯哌噻吨"
+    "zh_name": "氯哌噻吨",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_clotiapine",
@@ -2385,7 +2409,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "氯噻平"
+    "zh_name": "氯噻平",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_clozapine",
@@ -2414,7 +2439,8 @@
       "bioavailability": 0.5
     },
     "journal_group": "prescription",
-    "pd_mode": "occupancy"
+    "pd_mode": "occupancy",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_crisugabalin",
@@ -2468,7 +2494,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "氰美马嗪"
+    "zh_name": "氰美马嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_dapoxetine",
@@ -2748,7 +2775,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_eslicarbazepine_acetate",
@@ -3024,7 +3052,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_flupentixol_decanoate",
@@ -3081,7 +3110,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_fluphenazine_decanoate",
@@ -3106,7 +3136,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "癸酸氟奋乃静"
+    "zh_name": "癸酸氟奋乃静",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_fluphenazine_enanthate",
@@ -3133,7 +3164,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "庚酸氟奋乃静"
+    "zh_name": "庚酸氟奋乃静",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_fluspirilene",
@@ -3166,7 +3198,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "五氟利多/氟司必林"
+    "zh_name": "五氟利多/氟司必林",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_fosphenytoin",
@@ -3306,7 +3339,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "伊潘立酮"
+    "zh_name": "伊潘立酮",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_indeloxazine",
@@ -3486,7 +3520,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "左美丙嗪"
+    "zh_name": "左美丙嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_levosulpiride",
@@ -3516,7 +3551,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "左舒必利"
+    "zh_name": "左舒必利",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_licarbazepine",
@@ -3613,7 +3649,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_lumateperone",
@@ -3644,7 +3681,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_lurasidone",
@@ -3676,7 +3714,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_medifoxamine",
@@ -3752,7 +3791,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_mephenytoin",
@@ -3811,7 +3851,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "美索达嗪"
+    "zh_name": "美索达嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_metapramine",
@@ -3988,7 +4029,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "吗茚酮"
+    "zh_name": "吗茚酮",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_mosapramine",
@@ -4013,7 +4055,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "莫沙帕明"
+    "zh_name": "莫沙帕明",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_nalmefene",
@@ -4224,7 +4267,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_paliperidone_palmitate",
@@ -4249,7 +4293,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "棕榈酸帕利哌酮"
+    "zh_name": "棕榈酸帕利哌酮",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_paramethadione",
@@ -4305,7 +4350,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_perazine",
@@ -4330,7 +4376,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "哌嗪 (奋乃静类)"
+    "zh_name": "哌嗪 (奋乃静类)",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_periciazine",
@@ -4363,7 +4410,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_perospirone",
@@ -4393,7 +4441,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_perphenazine",
@@ -4427,7 +4476,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_perphenazine_enantate",
@@ -4456,7 +4506,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "庚酸奋乃静"
+    "zh_name": "庚酸奋乃静",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_phenelzine",
@@ -4581,7 +4632,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_pimozide",
@@ -4614,7 +4666,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_pipamperone",
@@ -4648,7 +4701,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_pipofezine",
@@ -4701,7 +4755,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "哌泊噻嗪"
+    "zh_name": "哌泊噻嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_pirlindole",
@@ -4814,7 +4869,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_propizepine",
@@ -4864,7 +4920,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "丙硫喷地"
+    "zh_name": "丙硫喷地",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_protriptyline",
@@ -5016,7 +5073,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "瑞莫必利"
+    "zh_name": "瑞莫必利",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_rufinamide",
@@ -5108,7 +5166,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "舍吲哚"
+    "zh_name": "舍吲哚",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_setiptiline",
@@ -5250,7 +5309,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "舒托必利"
+    "zh_name": "舒托必利",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_suvorexant",
@@ -5431,7 +5491,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "硫丙拉嗪"
+    "zh_name": "硫丙拉嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_thioproperazine",
@@ -5456,7 +5517,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "硫丙哌嗪"
+    "zh_name": "硫丙哌嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_thioridazine",
@@ -5485,7 +5547,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "硫利达嗪"
+    "zh_name": "硫利达嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_tiagabine",
@@ -5541,7 +5604,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "舒必利/硫必利"
+    "zh_name": "舒必利/硫必利",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_tofisopam",
@@ -5626,7 +5690,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_trifluperidol",
@@ -5651,7 +5716,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "三氟哌多"
+    "zh_name": "三氟哌多",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_triflupromazine",
@@ -5684,7 +5750,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "三氟丙嗪"
+    "zh_name": "三氟丙嗪",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_trimethadione",
@@ -5813,7 +5880,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "维拉必利"
+    "zh_name": "维拉必利",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_vigabatrin",
@@ -5913,7 +5981,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_zonisamide",
@@ -5973,7 +6042,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "佐替平"
+    "zh_name": "佐替平",
+    "ddi_class": "antipsychotic"
   },
   {
     "drug_id": "journal_zuranolone",
