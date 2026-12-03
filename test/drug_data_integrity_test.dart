@@ -67,6 +67,8 @@ void main() {
     }
 
     expect(classIds, isNotEmpty);
+    expect(classIds.contains('lithium'), isTrue);
+    expect(classIds.contains('antipsychotic'), isTrue);
     expect(interactions, isNotEmpty);
     for (final r in interactions) {
       final a = r['a']?.toString() ?? '';
@@ -75,5 +77,40 @@ void main() {
       expect(classIds.contains(b), isTrue, reason: 'Unknown DDI class "$b"');
       expect(a, isNot(equals(b)));
     }
+
+    // Every non-empty ddi_class referenced by any drug dataset must exist
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = raw as Map<dynamic, dynamic>;
+        final cls = m['ddi_class']?.toString().trim() ?? '';
+        if (cls.isNotEmpty) {
+          expect(
+            classIds.contains(cls),
+            isTrue,
+            reason: 'Unknown ddi_class "$cls" on ${m['drug_id']} in $relPath',
+          );
+        }
+      }
+    }
+
+    // Spot-check psychiatric clinical safety metadata
+    final psychList = jsonDecode(
+      File(
+        ValenceDrugAssets.relativePath(ValenceDrugAssets.journalPrescription),
+      ).readAsStringSync(),
+    ) as List<dynamic>;
+    final byId = {
+      for (final item in psychList)
+        (item as Map)['drug_id']?.toString() ?? '': item,
+    };
+    expect(byId['journal_lithium']?['ddi_class'], 'lithium');
+    expect(byId['journal_risperidone']?['ddi_class'], 'antipsychotic');
+    expect(byId['journal_carbamazepin']?['ddi_class'], isNull);
+    expect(byId['journal_carbamazepin']?['pd_mode'], 'occupancy');
   });
 }
