@@ -197,6 +197,20 @@ void main() {
             reason: 'Missing $locKey summary for ${r['a']}+${r['b']} in $relPath',
           );
         }
+        final sources = r['sources'];
+        expect(
+          sources is List &&
+              sources.isNotEmpty &&
+              sources.every((s) => s is String && s.trim().isNotEmpty),
+          isTrue,
+          reason: 'Missing non-empty sources[] for ${r['a']}+${r['b']} in $relPath',
+        );
+        final reviewedAt = r['reviewed_at']?.toString().trim() ?? '';
+        expect(
+          RegExp(r'^\d{4}-\d{2}(-\d{2})?$').hasMatch(reviewedAt),
+          isTrue,
+          reason: 'Invalid reviewed_at "$reviewedAt" for ${r['a']}+${r['b']} in $relPath',
+        );
       }
     }
   });

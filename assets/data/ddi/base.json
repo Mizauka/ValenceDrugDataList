@@ -1,1 +1,214 @@
-{"version":1,"journal_only_classes":[],"classes":[{"id":"hrt_endocrine","zh_cn":"HRT / 内分泌激素","zh_tw":"HRT / 內分泌激素","en":"HRT / Endocrine","ja":"HRT / 内分泌ホルモン","examples":"雌二醇 · 睾酮 · 醋酸环丙孕酮 · 螺内酯"},{"id":"alcohol_ghb","zh_cn":"酒精 / GHB / 中枢抑制剂","zh_tw":"酒精 / GHB / 中樞抑制劑","en":"Alcohol / GHB / Depressants","ja":"アルコール / GHB / 中枢抑制薬","examples":"乙醇 · GHB · GBL · 普瑞巴林"},{"id":"benzodiazepine","zh_cn":"苯二氮䓬 / 镇静助眠","zh_tw":"苯二氮䓬 / 鎮靜助眠","en":"Benzodiazepines / Z-drugs","ja":"ベンゾジアゼピン / 睡眠薬","examples":"阿普唑仑 · 地西泮 · 氯硝西泮 · 唑吡坦"},{"id":"ssri","zh_cn":"SSRI / 血清素能抗抑郁药","zh_tw":"SSRI / 血清素能抗抑鬱藥","en":"SSRIs / SNRIs","ja":"SSRI / SNRI 抗うつ薬","examples":"氟西汀 · 舍曲林 · 艾司西酞普兰 · 文拉法辛"},{"id":"maoi","zh_cn":"单胺氧化酶抑制剂 (MAOI)","zh_tw":"單胺氧化酶抑制劑 (MAOI)","en":"MAOIs","ja":"MAO 阻害薬 (MAOI)","examples":"司来吉兰 · 吗氯贝胺 · 骆驼蓬碱"},{"id":"caffeine","zh_cn":"咖啡因","zh_tw":"咖啡因","en":"Caffeine","ja":"カフェイン","examples":"咖啡因 · 能量饮料"},{"id":"lithium","zh_cn":"锂盐 (心境稳定剂)","zh_tw":"鋰鹽 (心境穩定劑)","en":"Lithium","ja":"リチウム (気分安定薬)","examples":"碳酸锂 · 锂盐制剂"},{"id":"antipsychotic","zh_cn":"抗精神病药 (D2 拮抗/部分激动)","zh_tw":"抗精神病藥 (D2 拮抗/部分激動)","en":"Antipsychotics","ja":"抗精神病薬","examples":"利培酮 · 奥氮平 · 阿立哌唑 · 氯氮平 · 氟哌啶醇"}],"interactions":[{"a":"benzodiazepine","b":"alcohol_ghb","severity":"danger","zh_cn":"GABA 能抑制叠加可引发断片、呼吸抑制与不可预测昏迷。","zh_tw":"GABA 能抑制疊加可引發斷片、呼吸抑制與不可預測昏迷。","en":"Synergistic GABAergic sedation leading to blackouts, respiratory depression, and coma.","ja":"GABA 作動性鎮静が重なり、記憶欠損・呼吸抑制・予測不能な昏睡を引き起こす恐れがあります。"},{"a":"ssri","b":"maoi","severity":"danger","zh_cn":"禁忌联用：极易诱发致命性血清素综合征（高热、震颤、高血压危象与意识障碍）。","zh_tw":"禁忌聯用：極易誘發致命性血清素症候群（高熱、震顫、高血壓危象與意識障礙）。","en":"Contraindicated: severe risk of fatal serotonin syndrome (hyperthermia, tremor, hypertensive crisis).","ja":"併用禁忌：致死的なセロトニン症候群（高熱・振戦・高血圧クリーゼ・意識障害）の危険が極めて高いです。"},{"a":"caffeine","b":"maoi","severity":"caution","zh_cn":"叠加交感兴奋与升压反应，可能引起心悸、焦虑与血压升高。","zh_tw":"疊加交感興奮與升壓反應，可能引起心悸、焦慮與血壓升高。","en":"Additive sympathetic stimulation and pressor response; may elevate blood pressure and heart rate.","ja":"交感神経刺激と昇圧反応が重なり、動悸・不安・血圧上昇を招くことがあります。"},{"a":"hrt_endocrine","b":"alcohol_ghb","severity":"caution","zh_cn":"长期或过量饮酒增加口服雌激素/抗雄药物的肝脏首过代谢负担。","zh_tw":"長期或過量飲酒增加口服雌激素/抗雄藥物的肝臟首過代謝負擔。","en":"Heavy alcohol increases hepatic workload alongside oral estrogens or antiandrogens.","ja":"過度または慢性的な飲酒は経口エストロゲンや抗アンドロゲン薬の肝臓への負担を増加させます。"},{"a":"benzodiazepine","b":"caffeine","severity":"lowRisk","zh_cn":"咖啡因可部分拮抗苯二氮䓬的镇静嗜睡效果，注意避免因清醒感而误判药效后重复补服。","zh_tw":"咖啡因可部分拮抗苯二氮䓬的鎮靜嗜睡效果，注意避免因清醒感而誤判藥效後重複補服。","en":"Caffeine may partially mask benzodiazepine sedation; avoid re-dosing due to perceived alertness.","ja":"カフェインが鎮静作用を一部打ち消すため、覚醒感から追加服用しないよう注意してください。"},{"a":"hrt_endocrine","b":"caffeine","severity":"lowRisk","zh_cn":"雌激素可轻度抑制 CYP1A2 代谢，可能略微延长咖啡因在体内的停留时间。","zh_tw":"雌激素可輕度抑制 CYP1A2 代謝，可能略微延長咖啡因在體內的停留時間。","en":"Estrogens mildly inhibit CYP1A2 and may slightly prolong caffeine clearance.","ja":"エストロゲンは CYP1A2 代謝を軽度に抑制し、カフェインの体内滞在時間をやや延ばすことがあります。"},{"a":"lithium","b":"alcohol_ghb","severity":"caution","zh_cn":"饮酒引起的脱水与电解质波动可能升高血锂浓度并加重中枢镇静。","zh_tw":"飲酒引起的脫水與電解質波動可能升高血鋰濃度並加重中樞鎮靜。","en":"Alcohol-induced dehydration can elevate serum lithium levels and compound CNS sedation.","ja":"飲酒による脱水と電解質変動が血中リチウム濃度を上昇させ、中枢鎮静を強めることがあります。"},{"a":"antipsychotic","b":"alcohol_ghb","severity":"unsafe","zh_cn":"加重深度镇静、体位性低血压、运动障碍与呼吸抑制风险。","zh_tw":"加重深度鎮靜、體位性低血壓、運動障礙與呼吸抑制風險。","en":"Compounding heavy sedation, hypotension, impaired motor control, and respiratory depression.","ja":"強い鎮静・低血圧・運動障害・呼吸抑制のリスクが増大します。"},{"a":"antipsychotic","b":"benzodiazepine","severity":"caution","zh_cn":"镇静与低血压叠加；氯氮平或高剂量抗精神病药合并苯二氮䓬需特别留意呼吸与循环监测。","zh_tw":"鎮靜與低血壓疊加；氯氮平或高劑量抗精神病藥合併苯二氮䓬需特別留意呼吸與循環監測。","en":"Additive sedation and hypotension; monitor closely with clozapine or high-dose regimens.","ja":"鎮静と低血圧が重なります。クロザピンや高用量併用時は呼吸・循環状態に特に注意してください。"},{"a":"antipsychotic","b":"maoi","severity":"caution","zh_cn":"可能加重体位性低血压、镇静与锥体外系反应，联用需严格遵医嘱监测。","zh_tw":"可能加重體位性低血壓、鎮靜與錐體外系反應，聯用需嚴格遵醫囑監測。","en":"May intensify orthostatic hypotension, sedation, and extrapyramidal effects; monitor carefully.","ja":"起立性低血圧・鎮静・錐体外路症状が増強されることがあり、慎重な観察が必要です。"}]}
+{
+  "version": 1,
+  "journal_only_classes": [],
+  "classes": [
+    {
+      "id": "hrt_endocrine",
+      "zh_cn": "HRT / 内分泌激素",
+      "zh_tw": "HRT / 內分泌激素",
+      "en": "HRT / Endocrine",
+      "ja": "HRT / 内分泌ホルモン",
+      "examples": "雌二醇 · 睾酮 · 醋酸环丙孕酮 · 螺内酯"
+    },
+    {
+      "id": "alcohol_ghb",
+      "zh_cn": "酒精 / GHB / 中枢抑制剂",
+      "zh_tw": "酒精 / GHB / 中樞抑制劑",
+      "en": "Alcohol / GHB / Depressants",
+      "ja": "アルコール / GHB / 中枢抑制薬",
+      "examples": "乙醇 · GHB · GBL · 普瑞巴林"
+    },
+    {
+      "id": "benzodiazepine",
+      "zh_cn": "苯二氮䓬 / 镇静助眠",
+      "zh_tw": "苯二氮䓬 / 鎮靜助眠",
+      "en": "Benzodiazepines / Z-drugs",
+      "ja": "ベンゾジアゼピン / 睡眠薬",
+      "examples": "阿普唑仑 · 地西泮 · 氯硝西泮 · 唑吡坦"
+    },
+    {
+      "id": "ssri",
+      "zh_cn": "SSRI / 血清素能抗抑郁药",
+      "zh_tw": "SSRI / 血清素能抗抑鬱藥",
+      "en": "SSRIs / SNRIs",
+      "ja": "SSRI / SNRI 抗うつ薬",
+      "examples": "氟西汀 · 舍曲林 · 艾司西酞普兰 · 文拉法辛"
+    },
+    {
+      "id": "maoi",
+      "zh_cn": "单胺氧化酶抑制剂 (MAOI)",
+      "zh_tw": "單胺氧化酶抑制劑 (MAOI)",
+      "en": "MAOIs",
+      "ja": "MAO 阻害薬 (MAOI)",
+      "examples": "司来吉兰 · 吗氯贝胺 · 骆驼蓬碱"
+    },
+    {
+      "id": "caffeine",
+      "zh_cn": "咖啡因",
+      "zh_tw": "咖啡因",
+      "en": "Caffeine",
+      "ja": "カフェイン",
+      "examples": "咖啡因 · 能量饮料"
+    },
+    {
+      "id": "lithium",
+      "zh_cn": "锂盐 (心境稳定剂)",
+      "zh_tw": "鋰鹽 (心境穩定劑)",
+      "en": "Lithium",
+      "ja": "リチウム (気分安定薬)",
+      "examples": "碳酸锂 · 锂盐制剂"
+    },
+    {
+      "id": "antipsychotic",
+      "zh_cn": "抗精神病药 (D2 拮抗/部分激动)",
+      "zh_tw": "抗精神病藥 (D2 拮抗/部分激動)",
+      "en": "Antipsychotics",
+      "ja": "抗精神病薬",
+      "examples": "利培酮 · 奥氮平 · 阿立哌唑 · 氯氮平 · 氟哌啶醇"
+    }
+  ],
+  "interactions": [
+    {
+      "a": "benzodiazepine",
+      "b": "alcohol_ghb",
+      "severity": "danger",
+      "zh_cn": "GABA 能抑制叠加可引发断片、呼吸抑制与不可预测昏迷。",
+      "zh_tw": "GABA 能抑制疊加可引發斷片、呼吸抑制與不可預測昏迷。",
+      "en": "Synergistic GABAergic sedation leading to blackouts, respiratory depression, and coma.",
+      "ja": "GABA 作動性鎮静が重なり、記憶欠損・呼吸抑制・予測不能な昏睡を引き起こす恐れがあります。",
+      "sources": [
+        "FDA Prescribing Information: Benzodiazepines & CNS Depressants",
+        "Stockley's Drug Interactions",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "ssri",
+      "b": "maoi",
+      "severity": "danger",
+      "zh_cn": "禁忌联用：极易诱发致命性血清素综合征（高热、震颤、高血压危象与意识障碍）。",
+      "zh_tw": "禁忌聯用：極易誘發致命性血清素症候群（高熱、震顫、高血壓危象與意識障礙）。",
+      "en": "Contraindicated: severe risk of fatal serotonin syndrome (hyperthermia, tremor, hypertensive crisis).",
+      "ja": "併用禁忌：致死的なセロトニン症候群（高熱・振戦・高血圧クリーゼ・意識障害）の危険が極めて高いです。",
+      "sources": [
+        "FDA Prescribing Information: SSRI/MAOI Contraindication",
+        "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "caffeine",
+      "b": "maoi",
+      "severity": "caution",
+      "zh_cn": "叠加交感兴奋与升压反应，可能引起心悸、焦虑与血压升高。",
+      "zh_tw": "疊加交感興奮與升壓反應，可能引起心悸、焦慮與血壓升高。",
+      "en": "Additive sympathetic stimulation and pressor response; may elevate blood pressure and heart rate.",
+      "ja": "交感神経刺激と昇圧反応が重なり、動悸・不安・血圧上昇を招くことがあります。",
+      "sources": [
+        "Stockley's Drug Interactions (MAOI & Sympathomimetics)",
+        "PsychonautWiki: Caffeine & MAOI Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "hrt_endocrine",
+      "b": "alcohol_ghb",
+      "severity": "caution",
+      "zh_cn": "长期或过量饮酒增加口服雌激素/抗雄药物的肝脏首过代谢负担。",
+      "zh_tw": "長期或過量飲酒增加口服雌激素/抗雄藥物的肝臟首過代謝負擔。",
+      "en": "Heavy alcohol increases hepatic workload alongside oral estrogens or antiandrogens.",
+      "ja": "過度または慢性的な飲酒は経口エストロゲンや抗アンドロゲン薬の肝臓への負担を増加させます。",
+      "sources": [
+        "Endocrine Society Clinical Practice Guideline (Gender-Affirming Hormone Therapy)",
+        "FDA Estradiol / Antiandrogen Hepatic Precautions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "benzodiazepine",
+      "b": "caffeine",
+      "severity": "lowRisk",
+      "zh_cn": "咖啡因可部分拮抗苯二氮䓬的镇静嗜睡效果，注意避免因清醒感而误判药效后重复补服。",
+      "zh_tw": "咖啡因可部分拮抗苯二氮䓬的鎮靜嗜睡效果，注意避免因清醒感而誤判藥效後重複補服。",
+      "en": "Caffeine may partially mask benzodiazepine sedation; avoid re-dosing due to perceived alertness.",
+      "ja": "カフェインが鎮静作用を一部打ち消すため、覚醒感から追加服用しないよう注意してください。",
+      "sources": [
+        "Stockley's Drug Interactions (Benzodiazepines & Xanthines)",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "hrt_endocrine",
+      "b": "caffeine",
+      "severity": "lowRisk",
+      "zh_cn": "雌激素可轻度抑制 CYP1A2 代谢，可能略微延长咖啡因在体内的停留时间。",
+      "zh_tw": "雌激素可輕度抑制 CYP1A2 代謝，可能略微延長咖啡因在體內的停留時間。",
+      "en": "Estrogens mildly inhibit CYP1A2 and may slightly prolong caffeine clearance.",
+      "ja": "エストロゲンは CYP1A2 代謝を軽度に抑制し、カフェインの体内滞在時間をやや延ばすことがあります。",
+      "sources": [
+        "Stockley's Drug Interactions (Estrogens & CYP1A2 Substrates)",
+        "EMA SmPC: Estradiol Pharmacokinetic Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lithium",
+      "b": "alcohol_ghb",
+      "severity": "caution",
+      "zh_cn": "饮酒引起的脱水与电解质波动可能升高血锂浓度并加重中枢镇静。",
+      "zh_tw": "飲酒引起的脫水與電解質波動可能升高血鋰濃度並加重中樞鎮靜。",
+      "en": "Alcohol-induced dehydration can elevate serum lithium levels and compound CNS sedation.",
+      "ja": "飲酒による脱水と電解質変動が血中リチウム濃度を上昇させ、中枢鎮静を強めることがあります。",
+      "sources": [
+        "FDA Prescribing Information: Lithium Carbonate",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "zh_cn": "加重深度镇静、体位性低血压、运动障碍与呼吸抑制风险。",
+      "zh_tw": "加重深度鎮靜、體位性低血壓、運動障礙與呼吸抑制風險。",
+      "en": "Compounding heavy sedation, hypotension, impaired motor control, and respiratory depression.",
+      "ja": "強い鎮静・低血圧・運動障害・呼吸抑制のリスクが増大します。",
+      "sources": [
+        "FDA Prescribing Information: Atypical & Typical Antipsychotics",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "benzodiazepine",
+      "severity": "caution",
+      "zh_cn": "镇静与低血压叠加；氯氮平或高剂量抗精神病药合并苯二氮䓬需特别留意呼吸与循环监测。",
+      "zh_tw": "鎮靜與低血壓疊加；氯氮平或高劑量抗精神病藥合併苯二氮䓬需特別留意呼吸與循環監測。",
+      "en": "Additive sedation and hypotension; monitor closely with clozapine or high-dose regimens.",
+      "ja": "鎮静と低血圧が重なります。クロザピンや高用量併用時は呼吸・循環状態に特に注意してください。",
+      "sources": [
+        "FDA Boxed Warning / Clozapine & Olanzapine CNS/Cardiorespiratory Precautions",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "maoi",
+      "severity": "caution",
+      "zh_cn": "可能加重体位性低血压、镇静与锥体外系反应，联用需严格遵医嘱监测。",
+      "zh_tw": "可能加重體位性低血壓、鎮靜與錐體外系反應，聯用需嚴格遵醫囑監測。",
+      "en": "May intensify orthostatic hypotension, sedation, and extrapyramidal effects; monitor carefully.",
+      "ja": "起立性低血圧・鎮静・錐体外路症状が増強されることがあり、慎重な観察が必要です。",
+      "sources": [
+        "Stockley's Drug Interactions (Antipsychotics & MAOIs)",
+        "FDA Prescribing Information: MAOIs"
+      ],
+      "reviewed_at": "2026-12"
+    }
+  ]
+}
