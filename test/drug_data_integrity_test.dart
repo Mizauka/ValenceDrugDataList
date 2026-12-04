@@ -113,4 +113,91 @@ void main() {
     expect(byId['journal_carbamazepin']?['ddi_class'], isNull);
     expect(byId['journal_carbamazepin']?['pd_mode'], 'occupancy');
   });
+
+  test('all 2,970 drugs satisfy canonical model_type, routes, and PK parameter bounds', () {
+    const validModelTypes = {
+      'one_compartment',
+      'two_compartment',
+      'multi_compartment',
+      'bi_exponential',
+      'zero_order_patch',
+      'widmark_bac',
+      'tracked_only',
+    };
+    const validSeverities = {
+      'danger',
+      'unsafe',
+      'caution',
+      'synergy',
+      'low_risk',
+      'lowRisk',
+    };
+
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = raw as Map<dynamic, dynamic>;
+        final id = m['drug_id']?.toString() ?? '';
+        final modelType = m['model_type']?.toString() ?? '';
+        expect(
+          validModelTypes.contains(modelType),
+          isTrue,
+          reason: '$id in $relPath has invalid model_type "$modelType"',
+        );
+        final routes = m['routes'];
+        expect(
+          routes is List && routes.isNotEmpty,
+          isTrue,
+          reason: '$id in $relPath missing non-empty routes',
+        );
+        if (modelType == 'tracked_only' || m['tracked_only'] == true) continue;
+        final params = (m['parameters'] as Map?) ?? const {};
+        final vd = params['volume_of_distribution'];
+        expect(
+          vd is num && vd > 0,
+          isTrue,
+          reason: '$id in $relPath missing positive volume_of_distribution',
+        );
+        if (modelType == 'multi_compartment') {
+          for (final k in ['k1_fast', 'k1_slow', 'hydrolysis_k2', 'depot_clearance']) {
+            final v = params[k];
+            expect(v is num && v > 0, isTrue, reason: '$id missing positive $k');
+          }
+        } else {
+          final hl = params['half_life'];
+          final ka = params['ka'];
+          final f = params['bioavailability'];
+          expect(hl is num && hl > 0, isTrue, reason: '$id invalid half_life=$hl');
+          expect(ka is num && ka > 0, isTrue, reason: '$id invalid ka=$ka');
+          expect(
+            f is num && f > 0 && f <= 1.0,
+            isTrue,
+            reason: '$id invalid bioavailability=$f',
+          );
+        }
+      }
+    }
+
+    // Verify all DDI interactions have valid severities and 4-locale summaries
+    for (final assetPath in ValenceDrugAssets.ddiAssets) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final decoded = jsonDecode(File(relPath).readAsStringSync()) as Map<String, dynamic>;
+      for (final raw in (decoded['interactions'] as List<dynamic>? ?? const [])) {
+        final r = raw as Map<dynamic, dynamic>;
+        final sev = r['severity']?.toString() ?? '';
+        expect(validSeverities.contains(sev), isTrue, reason: 'Invalid severity "$sev" in $relPath');
+        for (final locKey in ['zh_cn', 'zh_tw', 'en', 'ja']) {
+          expect(
+            (r[locKey]?.toString().trim() ?? '').isNotEmpty,
+            isTrue,
+            reason: 'Missing $locKey summary for ${r['a']}+${r['b']} in $relPath',
+          );
+        }
+      }
+    }
+  });
 }
