@@ -29,6 +29,6 @@ final hrtJson = await rootBundle.loadString(ValenceDrugAssets.hrtDrugs);
 
 ## Licensing & Attribution
 
-- **Package code (`lib/`, `test/`)**: licensed under **GNU GPL v3.0** — see [`LICENSE`](LICENSE).
+- **Package code (`lib/`, `test/`)**: licensed under the **MIT License** — see [`LICENSE`](LICENSE).
 - **Pharmacological & DDI datasets (`assets/data/`)**: licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** — see [`LICENSE-DATA`](LICENSE-DATA). Includes curated open-access pharmacology references (PsychonautWiki, TripSit combination matrix, AGNP TDM consensus & published PK/PD literature).
 
