@@ -169,6 +169,20 @@
       "reviewed_at": "2026-12"
     },
     {
+      "a": "lithium",
+      "b": "caffeine",
+      "severity": "caution",
+      "zh_cn": "咖啡因可增加锂盐经肾尿排泄并降低血锂浓度；若突然大幅减少或停用咖啡因，则可能反向升高血锂水平。",
+      "zh_tw": "咖啡因可增加鋰鹽經腎尿排泄並降低血鋰濃度；若突然大幅減少或停用咖啡因，則可能反向升高血鋰水平。",
+      "en": "Caffeine increases renal lithium excretion and can lower serum levels; abrupt caffeine cessation may rebound serum lithium upward.",
+      "ja": "カフェインはリチウムの腎排泄を促進して血中濃度を低下させる一方、急な中断により血中リチウム濃度が上昇することがあります。",
+      "sources": [
+        "Chinese Pharmacopoeia 2025 / Lithium Carbonate Sustained-Release Package Insert",
+        "Stockley's Drug Interactions (Lithium & Xanthines)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
       "a": "antipsychotic",
       "b": "alcohol_ghb",
       "severity": "unsafe",

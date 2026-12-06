@@ -449,11 +449,21 @@
   {
     "drug_id": "journal_lithium",
     "name": "Lithium",
+    "zh_name": "锂盐",
+    "aliases": [
+      "锂",
+      "鋰",
+      "锂盐",
+      "鋰鹽",
+      "碳酸锂",
+      "碳酸鋰",
+      "Li+",
+      "Li2CO3"
+    ],
     "category": "Other",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
-    "molecular_weight": 7,
+    "molecular_weight": 6.94,
     "dose_unit": "mg",
     "routes": [
       {
@@ -462,14 +472,14 @@
       }
     ],
     "parameters": {
-      "half_life": 22.0,
-      "volume_of_distribution": 0.75,
-      "k_clear": 0.0315,
-      "ka": 1.4,
-      "bioavailability": 0.95
+      "half_life": 20.0,
+      "volume_of_distribution": 0.8,
+      "k_clear": 0.0347,
+      "ka": 0.65,
+      "bioavailability": 1.0,
+      "common_dose_mg": 900.0
     },
     "journal_group": "prescription",
-    "zh_name": "锂盐",
     "pd_mode": "occupancy",
     "ddi_class": "lithium"
   },
@@ -1013,19 +1023,27 @@
   {
     "drug_id": "journal_lithium_carbonate",
     "name": "Lithium carbonate",
-    "zh_name": "碳酸鋰",
+    "zh_name": "碳酸锂",
     "aliases": [
       "carbonic acid",
       "dilithium salt",
       "dilithium carbonate",
       "Li2CO3",
-      "碳酸锂"
+      "碳酸锂",
+      "碳酸鋰",
+      "碳酸锂缓释片",
+      "碳酸鋰緩釋片",
+      "锂盐",
+      "鋰鹽",
+      "锂",
+      "鋰",
+      "Eskalith",
+      "Lithobid"
     ],
     "category": "Antidepressant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
-    "molecular_weight": 73.9,
+    "molecular_weight": 73.89,
     "dose_unit": "mg",
     "routes": [
       {
@@ -1034,11 +1052,12 @@
       }
     ],
     "parameters": {
-      "half_life": 22.0,
-      "volume_of_distribution": 0.75,
-      "k_clear": 0.0315,
-      "ka": 1.4,
-      "bioavailability": 0.95
+      "half_life": 20.0,
+      "volume_of_distribution": 0.8,
+      "k_clear": 0.0347,
+      "ka": 0.65,
+      "bioavailability": 1.0,
+      "common_dose_mg": 900.0
     },
     "journal_group": "prescription",
     "pd_mode": "occupancy",
