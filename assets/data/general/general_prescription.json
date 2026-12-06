@@ -63,7 +63,16 @@
     },
     "ddi_class": "benzodiazepine",
     "zh_name": "氯唑沙宗",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 750,
+      "danger": 3000,
+      "max_daily": 3000,
+      "source": "FDA DailyMed SPL (Parafon Forte)"
+    }
   },
   {
     "drug_id": "journal_ebselen",
@@ -160,7 +169,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "benzodiazepine",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.05,
+      "common": 0.1,
+      "strong": 0.25,
+      "danger": 1,
+      "max_daily": 0.5,
+      "source": "FDA Clinical Reference (Reserpine)"
+    }
   },
   {
     "drug_id": "journal_efavirenz",
@@ -196,7 +214,16 @@
       }
     },
     "ddi_class": "psychedelic",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 600,
+      "strong": 600,
+      "danger": 1200,
+      "max_daily": 600,
+      "source": "FDA DailyMed SPL (Sustiva)"
+    }
   },
   {
     "drug_id": "journal_cabergoline",
@@ -230,7 +257,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1,
+      "danger": 3,
+      "source": "FDA DailyMed SPL (Dostinex)"
+    }
   },
   {
     "drug_id": "journal_droxidopa",
@@ -263,7 +298,16 @@
     },
     "ddi_class": "psychedelic",
     "zh_name": "屈昔多巴",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 300,
+      "strong": 600,
+      "danger": 1800,
+      "max_daily": 1800,
+      "source": "FDA DailyMed SPL (Northera)"
+    }
   },
   {
     "drug_id": "journal_ergometrine",
@@ -359,7 +403,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 300,
+      "strong": 800,
+      "danger": 2000,
+      "max_daily": 2000,
+      "source": "FDA DailyMed SPL (Levodopa)"
+    }
   },
   {
     "drug_id": "journal_lisuride",
@@ -428,7 +481,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 250,
+      "strong": 750,
+      "danger": 1500,
+      "max_daily": 1250,
+      "source": "FDA DailyMed SPL (Lariam)"
+    }
   },
   {
     "drug_id": "journal_methylergonovine",
@@ -462,7 +524,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.2,
+      "common": 0.2,
+      "strong": 0.6,
+      "danger": 1.2,
+      "max_daily": 0.8,
+      "source": "FDA DailyMed SPL (Methergine)"
+    }
   },
   {
     "drug_id": "journal_mifepristone",
@@ -497,7 +568,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 200,
+      "strong": 600,
+      "danger": 1200,
+      "source": "FDA DailyMed SPL (Mifeprex / Korlym)"
+    }
   },
   {
     "drug_id": "journal_oxytocin",
@@ -561,7 +640,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.05,
+      "common": 0.5,
+      "strong": 3,
+      "danger": 5,
+      "max_daily": 3,
+      "source": "Clinical Reference (Permax)"
+    }
   },
   {
     "drug_id": "journal_promethazine",
@@ -602,7 +690,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 12.5,
+      "common": 25,
+      "strong": 50,
+      "danger": 150,
+      "max_daily": 100,
+      "source": "FDA DailyMed SPL (Phenergan)"
+    }
   },
   {
     "drug_id": "journal_tizanidine",
@@ -634,7 +731,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 2000,
+      "common": 4000,
+      "strong": 8000,
+      "danger": 24000,
+      "max_daily": 36000,
+      "source": "FDA DailyMed SPL (Zanaflex)"
+    }
   },
   {
     "drug_id": "journal_cyclobenzaprine",
@@ -674,7 +780,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 30,
+      "source": "FDA DailyMed SPL (Flexeril)"
+    }
   },
   {
     "drug_id": "journal_pseudoephedrine",
@@ -705,7 +820,16 @@
     },
     "ddi_class": "stimulant",
     "zh_name": "伪麻黄碱",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 120,
+      "danger": 240,
+      "max_daily": 240,
+      "source": "FDA DailyMed SPL (Sudafed)"
+    }
   },
   {
     "drug_id": "journal_centrophenoxine",
@@ -739,7 +863,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 400,
+      "strong": 800,
+      "danger": 1000,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_galantamine",
@@ -773,7 +905,16 @@
         "total_h": 9
       }
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 8,
+      "strong": 16,
+      "danger": 32,
+      "max_daily": 24,
+      "source": "FDA DailyMed SPL (Razadyne)"
+    }
   },
   {
     "drug_id": "journal_naloxone",
@@ -865,7 +1006,15 @@
       }
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.4,
+      "common": 4,
+      "strong": 8,
+      "danger": 20,
+      "source": "FDA DailyMed SPL (Narcan)"
+    }
   },
   {
     "drug_id": "journal_metaxalone",
@@ -900,7 +1049,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 400,
+      "common": 800,
+      "strong": 1600,
+      "danger": 3200,
+      "max_daily": 3200,
+      "source": "FDA DailyMed SPL (Skelaxin)"
+    }
   },
   {
     "drug_id": "journal_propofol",
@@ -947,7 +1105,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 200,
+      "strong": 500,
+      "danger": 750,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_viagra",
@@ -985,7 +1151,16 @@
         "total_h": 4.5
       }
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 200,
+      "max_daily": 100,
+      "source": "FDA DailyMed SPL (Viagra)"
+    }
   },
   {
     "drug_id": "journal_cialis",
@@ -1019,7 +1194,16 @@
         "total_h": 5
       }
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 20,
+      "source": "FDA DailyMed SPL (Cialis)"
+    }
   },
   {
     "drug_id": "journal_trihexyphenidyl",
@@ -1043,7 +1227,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 4,
+      "strong": 10,
+      "danger": 20,
+      "max_daily": 15,
+      "source": "FDA DailyMed SPL (Artane)"
+    }
   },
   {
     "drug_id": "journal_scopolamine",
@@ -1076,7 +1269,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.3,
+      "common": 0.5,
+      "strong": 1,
+      "danger": 2,
+      "source": "FDA DailyMed SPL (Transderm Scop)"
+    }
   },
   {
     "drug_id": "journal_6s_rotigotine",
@@ -1108,7 +1309,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 8,
+      "danger": 16,
+      "max_daily": 8,
+      "source": "FDA DailyMed SPL (Neupro)"
+    }
   },
   {
     "drug_id": "journal_alosetron",
@@ -1138,7 +1348,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 4,
+      "max_daily": 2,
+      "source": "FDA DailyMed SPL (Lotronex)"
+    }
   },
   {
     "drug_id": "journal_alvimopan",
@@ -1171,7 +1390,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 12,
+      "common": 12,
+      "strong": 24,
+      "danger": 48,
+      "max_daily": 24,
+      "source": "FDA DailyMed SPL (Entereg)"
+    }
   },
   {
     "drug_id": "journal_amantadine",
@@ -1212,7 +1440,16 @@
         "total_h": 30
       }
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 300,
+      "danger": 600,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL (Symmetrel)"
+    }
   },
   {
     "drug_id": "journal_amifampridine",
@@ -1243,7 +1480,16 @@
       "bioavailability": 0.75
     },
     "zh_name": "氨吡啶 (阿米吡啶)",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 80,
+      "max_daily": 80,
+      "source": "FDA DailyMed SPL (Firdapse)"
+    }
   },
   {
     "drug_id": "journal_amiodarone",
@@ -1272,7 +1518,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 400,
+      "danger": 1200,
+      "max_daily": 800,
+      "source": "FDA DailyMed SPL (Cordarone)"
+    }
   },
   {
     "drug_id": "journal_apomorphine",
@@ -1307,7 +1562,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.2,
+      "common": 10,
+      "strong": 30,
+      "danger": 45,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_aprepitant",
@@ -1331,7 +1594,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 80,
+      "strong": 125,
+      "danger": 300,
+      "max_daily": 125,
+      "source": "FDA DailyMed SPL (Emend)"
+    }
   },
   {
     "drug_id": "journal_atazanavir",
@@ -1366,7 +1638,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 300,
+      "strong": 400,
+      "danger": 800,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL (Reyataz)"
+    }
   },
   {
     "drug_id": "journal_benzatropine",
@@ -1399,7 +1680,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 4,
+      "danger": 8,
+      "max_daily": 6,
+      "source": "FDA DailyMed SPL (Cogentin)"
+    }
   },
   {
     "drug_id": "journal_betahistine",
@@ -1431,7 +1721,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 8,
+      "common": 16,
+      "strong": 32,
+      "danger": 64,
+      "max_daily": 48,
+      "source": "UK EMC SmPC (Serc)"
+    }
   },
   {
     "drug_id": "journal_bethanechol",
@@ -1462,7 +1761,16 @@
       "bioavailability": 0.75
     },
     "zh_name": "氯贝胆碱",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 200,
+      "max_daily": 200,
+      "source": "FDA DailyMed SPL (Urecholine)"
+    }
   },
   {
     "drug_id": "journal_biperiden",
@@ -1494,7 +1802,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 6,
+      "danger": 16,
+      "max_daily": 16,
+      "source": "EMA / European SmPC (Akineton)"
+    }
   },
   {
     "drug_id": "journal_bromocriptine",
@@ -1527,7 +1844,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1.25,
+      "common": 2.5,
+      "strong": 7.5,
+      "danger": 20,
+      "max_daily": 15,
+      "source": "FDA DailyMed SPL (Parlodel)"
+    }
   },
   {
     "drug_id": "journal_cevimeline",
@@ -1558,7 +1884,16 @@
       "bioavailability": 0.75
     },
     "zh_name": "西维美林",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 30,
+      "strong": 60,
+      "danger": 120,
+      "max_daily": 90,
+      "source": "FDA DailyMed SPL (Evoxac)"
+    }
   },
   {
     "drug_id": "journal_chlormezanone",
@@ -1624,7 +1959,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 75,
+      "danger": 225,
+      "max_daily": 225,
+      "source": "UK EMC SmPC (Stugeron)"
+    }
   },
   {
     "drug_id": "journal_clavulanic_acid",
@@ -1686,7 +2030,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 1.34,
+      "strong": 2.68,
+      "danger": 8,
+      "max_daily": 8,
+      "source": "FDA DailyMed SPL (Tavist)"
+    }
   },
   {
     "drug_id": "journal_cycloserine",
@@ -1720,7 +2073,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 750,
+      "danger": 1500,
+      "max_daily": 1000,
+      "source": "FDA DailyMed SPL (Seromycin)"
+    }
   },
   {
     "drug_id": "journal_cyproheptadine",
@@ -1754,7 +2116,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 12,
+      "danger": 18,
+      "max_daily": 12,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_cytisine",
@@ -1789,7 +2160,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1.5,
+      "common": 3,
+      "strong": 9,
+      "danger": 18,
+      "max_daily": 9,
+      "source": "European SmPC (Tabex)"
+    }
   },
   {
     "drug_id": "journal_dalfampridine",
@@ -1822,7 +2202,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 10,
+      "danger": 30,
+      "max_daily": 10,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_desflurane",
@@ -1925,7 +2314,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 200,
+      "max_daily": 150,
+      "source": "FDA DailyMed SPL (Voltaren)"
+    }
   },
   {
     "drug_id": "journal_dicyclomine",
@@ -1959,7 +2357,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_donepezil",
@@ -1993,7 +2399,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 15,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_doxapram",
@@ -2061,7 +2475,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 120,
+      "danger": 180,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_enflurane",
@@ -2124,7 +2546,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 200,
+      "strong": 800,
+      "danger": 2000,
+      "max_daily": 1600,
+      "source": "FDA DailyMed SPL (Comtan)"
+    }
   },
   {
     "drug_id": "journal_eperisone",
@@ -2156,7 +2587,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 150,
+      "strong": 200,
+      "danger": 450,
+      "max_daily": 150,
+      "source": "PMDA Japan SmPC (Myonal)"
+    }
   },
   {
     "drug_id": "journal_epinephrine",
@@ -2191,7 +2631,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_ergoloid",
@@ -2223,7 +2671,16 @@
       "bioavailability": 0.75
     },
     "zh_name": "甲磺酸双氢麦角毒碱",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 3,
+      "strong": 6,
+      "danger": 12,
+      "max_daily": 6,
+      "source": "FDA DailyMed SPL (Hydergine)"
+    }
   },
   {
     "drug_id": "journal_flecainide",
@@ -2255,7 +2712,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 400,
+      "danger": 600,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_flumazenil",
@@ -2294,7 +2760,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.1,
+      "common": 0.2,
+      "strong": 0.4,
+      "danger": 0.6,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_flunarizine",
@@ -2319,7 +2793,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 10,
+      "source": "EMA / Chinese Pharmacopoeia (Sibelium)"
+    }
   },
   {
     "drug_id": "journal_fospropofol",
@@ -2413,7 +2896,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 60,
+      "danger": 100,
+      "max_daily": 60,
+      "source": "PMDA Japan SmPC (Ketas)"
+    }
   },
   {
     "drug_id": "journal_idebenone",
@@ -2441,7 +2933,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 90,
+      "strong": 300,
+      "danger": 900,
+      "max_daily": 900,
+      "source": "EMA EPAR (Raxone)"
+    }
   },
   {
     "drug_id": "journal_isoflurane",
@@ -2539,7 +3040,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 7.5,
+      "danger": 15,
+      "max_daily": 7.5,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_ketotifen",
@@ -2568,7 +3078,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 8,
+      "max_daily": 4,
+      "source": "EMA / UK EMC SmPC (Zaditen)"
+    }
   },
   {
     "drug_id": "journal_lidocaine",
@@ -2631,7 +3150,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.3,
+      "common": 0.6,
+      "strong": 1.8,
+      "danger": 2.7,
+      "max_daily": 1.8,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_lofexidine",
@@ -2660,7 +3188,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.18,
+      "common": 0.2,
+      "strong": 2.88,
+      "danger": 4.32,
+      "max_daily": 2.88,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_loperamide",
@@ -2697,7 +3234,16 @@
       }
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 16,
+      "danger": 24,
+      "max_daily": 16,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_meclofenoxate",
@@ -2725,7 +3271,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 400,
+      "strong": 800,
+      "danger": 1000,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_melevodopa",
@@ -2814,7 +3368,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 750,
+      "strong": 1500,
+      "danger": 4500,
+      "max_daily": 4500,
+      "source": "FDA DailyMed SPL (Robaxin)"
+    }
   },
   {
     "drug_id": "journal_methoxamine",
@@ -2875,7 +3438,15 @@
     },
     "ddi_class": "opioid",
     "zh_name": "溴化甲基纳曲酮",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 8,
+      "common": 450,
+      "strong": 900,
+      "danger": 1350,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_nadolol",
@@ -2906,7 +3477,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 80,
+      "danger": 120,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_naldemedine",
@@ -2935,7 +3514,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.1,
+      "common": 0.2,
+      "strong": 0.4,
+      "danger": 0.6,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_naloxegol",
@@ -2968,7 +3555,15 @@
     },
     "ddi_class": "opioid",
     "zh_name": "纳洛西戈",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 12.5,
+      "common": 25,
+      "strong": 50,
+      "danger": 75,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_neostigmine",
@@ -2995,7 +3590,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 30,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_nicergoline",
@@ -3023,7 +3626,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 30,
+      "strong": 60,
+      "danger": 120,
+      "max_daily": 60,
+      "source": "EMA / Chinese Pharmacopoeia (Sermion)"
+    }
   },
   {
     "drug_id": "journal_nikethamide",
@@ -3086,7 +3698,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.025,
+      "common": 0.05,
+      "strong": 0.1,
+      "danger": 0.15,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_ondansetron",
@@ -3116,7 +3736,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 8,
+      "strong": 8,
+      "danger": 24,
+      "max_daily": 8,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_opicapone",
@@ -3144,7 +3773,15 @@
       "bioavailability": 0.75
     },
     "zh_name": "奥匹卡朋",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 150,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_orlistat",
@@ -3176,7 +3813,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 60,
+      "common": 120,
+      "strong": 240,
+      "danger": 360,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_orphenadrine",
@@ -3211,7 +3856,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "max_daily": 200,
+      "source": "FDA DailyMed SPL (Norflex)"
+    }
   },
   {
     "drug_id": "journal_oxprenolol",
@@ -3242,7 +3896,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 80,
+      "strong": 160,
+      "danger": 480,
+      "max_daily": 320,
+      "source": "UK EMC SmPC (Trasicor)"
+    }
   },
   {
     "drug_id": "journal_phenylephrine",
@@ -3275,7 +3938,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 60,
+      "max_daily": 60,
+      "source": "FDA OTC Monograph (Phenylephrine)"
+    }
   },
   {
     "drug_id": "journal_pilocarpine",
@@ -3309,7 +3981,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 30,
+      "source": "FDA DailyMed SPL (Salagen)"
+    }
   },
   {
     "drug_id": "journal_pindolol",
@@ -3343,7 +4024,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 15,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_piribedil",
@@ -3371,7 +4060,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "max_daily": 250,
+      "source": "European SmPC (Trivastal)"
+    }
   },
   {
     "drug_id": "journal_pramipexole",
@@ -3395,7 +4093,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.118,
+      "common": 0.375,
+      "strong": 0.75,
+      "danger": 1.12,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_prazosin",
@@ -3426,7 +4132,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 6,
+      "danger": 20,
+      "max_daily": 20,
+      "source": "FDA DailyMed SPL (Minipress)"
+    }
   },
   {
     "drug_id": "journal_procyclidine",
@@ -3454,7 +4169,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 15,
+      "danger": 30,
+      "max_daily": 30,
+      "source": "UK EMC SmPC (Kemadrin)"
+    }
   },
   {
     "drug_id": "journal_pyridostigmine",
@@ -3487,7 +4211,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 60,
+      "danger": 90,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_pyritinol",
@@ -3546,7 +4278,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 300,
+      "strong": 600,
+      "danger": 1200,
+      "max_daily": 1200,
+      "source": "FDA DailyMed SPL (Quinidine)"
+    }
   },
   {
     "drug_id": "journal_riluzole",
@@ -3575,7 +4316,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 150,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_ritodrine",
@@ -3636,7 +4385,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4.6,
+      "common": 9.5,
+      "strong": 13.3,
+      "danger": 28.5,
+      "max_daily": 13.3,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_roflumilast",
@@ -3666,7 +4424,15 @@
       "bioavailability": 0.75
     },
     "zh_name": "罗氟司特",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1,
+      "danger": 1.5,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_ropinirol",
@@ -3699,7 +4465,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.125,
+      "common": 0.25,
+      "strong": 0.5,
+      "danger": 0.75,
+      "source": "NIH DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_sevoflurane",
@@ -3827,7 +4601,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 61,
+      "strong": 80,
+      "danger": 160,
+      "max_daily": 80,
+      "source": "FDA DailyMed SPL (Vyndamax)"
+    }
   },
   {
     "drug_id": "journal_tamoxifen",
@@ -3859,7 +4642,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_tetrabenazine",
@@ -3892,7 +4683,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 6.25,
+      "common": 12.5,
+      "strong": 25,
+      "danger": 37.5,
+      "max_daily": 25,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_tetracaine",
@@ -3992,7 +4792,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 300,
+      "strong": 600,
+      "danger": 900,
+      "max_daily": 600,
+      "source": "FDA DailyMed SPL (Theo-24)"
+    }
   },
   {
     "drug_id": "journal_thiocolchicoside",
@@ -4049,7 +4858,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 100,
+      "strong": 300,
+      "danger": 600,
+      "max_daily": 600,
+      "source": "FDA DailyMed SPL (Tasmar)"
+    }
   },
   {
     "drug_id": "journal_tolperisone",
@@ -4077,7 +4895,16 @@
     },
     "ddi_class": "alcohol_ghb",
     "zh_name": "托哌酮",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 150,
+      "strong": 300,
+      "danger": 600,
+      "max_daily": 450,
+      "source": "EMA SmPC (Mydocalm)"
+    }
   },
   {
     "drug_id": "journal_triiodothyronine",
@@ -4111,7 +4938,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.005,
+      "common": 0.025,
+      "strong": 0.05,
+      "danger": 0.1,
+      "max_daily": 0.075,
+      "source": "FDA DailyMed SPL (Cytomel)"
+    }
   },
   {
     "drug_id": "journal_trimebutine",
@@ -4141,7 +4977,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 600,
+      "danger": 1200,
+      "max_daily": 600,
+      "source": "EMA / PMDA SmPC (Debridat)"
+    }
   },
   {
     "drug_id": "journal_trimeprazine",
@@ -4173,7 +5018,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 100,
+      "max_daily": 100,
+      "source": "UK EMC SmPC (Alimemazine)"
+    }
   },
   {
     "drug_id": "journal_tropicamide",
@@ -4232,7 +5086,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_valbenazine",
@@ -4261,7 +5123,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 80,
+      "danger": 120,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_varenicline",
@@ -4292,7 +5162,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_vinpocetine",
@@ -4326,6 +5204,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 30,
+      "danger": 60,
+      "max_daily": 30,
+      "source": "European SmPC (Cavinton)"
+    }
   }
 ]

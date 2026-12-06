@@ -39,7 +39,16 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 150,
+      "strong": 300,
+      "danger": 450,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL (Provigil)"
+    }
   },
   {
     "drug_id": "journal_armodafinil",
@@ -79,7 +88,16 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 150,
+      "strong": 250,
+      "danger": 400,
+      "max_daily": 250,
+      "source": "FDA DailyMed SPL (Nuvigil)"
+    }
   },
   {
     "drug_id": "journal_dextromethorphan",
@@ -123,7 +141,15 @@
       }
     },
     "ddi_class": "dxm",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 150,
+      "strong": 400,
+      "danger": 700,
+      "source": "FDA OTC Monograph / PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_zolpidem",
@@ -164,7 +190,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 30,
+      "max_daily": 10,
+      "source": "FDA DailyMed SPL (Ambien)"
+    }
   },
   {
     "drug_id": "journal_zopiclone",
@@ -200,7 +235,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3.75,
+      "common": 7.5,
+      "strong": 15,
+      "danger": 22.5,
+      "max_daily": 7.5,
+      "source": "UK EMC SmPC (Zimovane)"
+    }
   },
   {
     "drug_id": "journal_tramadol",
@@ -243,7 +287,16 @@
       }
     },
     "ddi_class": "tramadol",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL (Ultram)"
+    }
   },
   {
     "drug_id": "journal_alprazolam",
@@ -312,7 +365,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1.5,
+      "danger": 3,
+      "max_daily": 4,
+      "source": "FDA DailyMed SPL (Xanax)"
+    }
   },
   {
     "drug_id": "journal_clonazepam",
@@ -351,7 +413,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1.5,
+      "danger": 3,
+      "max_daily": 4,
+      "source": "FDA DailyMed SPL (Klonopin)"
+    }
   },
   {
     "drug_id": "journal_diazepam",
@@ -387,7 +458,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 40,
+      "source": "FDA DailyMed SPL (Valium)"
+    }
   },
   {
     "drug_id": "journal_lorazepam",
@@ -442,7 +522,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2.5,
+      "danger": 5,
+      "max_daily": 6,
+      "source": "FDA DailyMed SPL (Ativan)"
+    }
   },
   {
     "drug_id": "journal_o_desmethyltramadol",
@@ -525,7 +614,38 @@
     },
     "ddi_class": "tramadol",
     "journal_group": "china_class2",
-    "zh_name": "O-去甲基曲马多"
+    "zh_name": "O-去甲基曲马多",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 100,
+      "source": "PsychonautWiki",
+      "routes": {
+        "intravenous": {
+          "unit": "mg",
+          "light": 5,
+          "common": 12.5,
+          "strong": 25,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 50,
+          "danger": 100
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 50,
+          "danger": 80
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_etizolam",
@@ -570,7 +690,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 5,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_bromazepam",
@@ -612,7 +740,16 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "溴西泮"
+    "zh_name": "溴西泮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1.5,
+      "common": 3,
+      "strong": 6,
+      "danger": 18,
+      "max_daily": 18,
+      "source": "EMA / European SmPC (Lexotan)"
+    }
   },
   {
     "drug_id": "journal_flunitrazepam",
@@ -648,7 +785,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 4,
+      "max_daily": 2,
+      "source": "European SmPC (Rohypnol)"
+    }
   },
   {
     "drug_id": "journal_midazolam",
@@ -744,7 +890,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 7.5,
+      "strong": 15,
+      "danger": 30,
+      "source": "FDA DailyMed SPL / EMA SmPC"
+    }
   },
   {
     "drug_id": "journal_sonata",
@@ -783,7 +937,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 20,
+      "source": "FDA DailyMed SPL (Zaleplon)"
+    }
   },
   {
     "drug_id": "journal_temazepam",
@@ -820,7 +983,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 15,
+      "strong": 30,
+      "danger": 60,
+      "max_daily": 30,
+      "source": "FDA DailyMed SPL (Restoril)"
+    }
   },
   {
     "drug_id": "journal_pentobarbital",
@@ -887,7 +1059,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 500,
+      "source": "FDA DailyMed SPL (Nembutal)"
+    }
   },
   {
     "drug_id": "journal_phenobarbital",
@@ -929,7 +1109,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 120,
+      "danger": 300,
+      "max_daily": 200,
+      "source": "FDA DailyMed SPL (Phenobarbital)"
+    }
   },
   {
     "drug_id": "journal_amobarbital",
@@ -970,7 +1159,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 50,
+      "strong": 75,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_brotizolam",
@@ -1008,7 +1205,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 200,
+      "strong": 400,
+      "danger": 640,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_clobazam",
@@ -1043,7 +1248,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 40,
+      "source": "FDA DailyMed SPL (Onfi)"
+    }
   },
   {
     "drug_id": "journal_clorazepate",
@@ -1080,7 +1294,16 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "氯拉卓酸"
+    "zh_name": "氯拉卓酸",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 15,
+      "strong": 30,
+      "danger": 90,
+      "max_daily": 90,
+      "source": "FDA DailyMed SPL (Tranxene)"
+    }
   },
   {
     "drug_id": "journal_delorazepam",
@@ -1115,7 +1338,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "地洛西泮"
+    "zh_name": "地洛西泮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1.5,
+      "danger": 2,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_estazolam",
@@ -1156,7 +1387,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 4,
+      "max_daily": 2,
+      "source": "FDA DailyMed SPL (ProSom)"
+    }
   },
   {
     "drug_id": "journal_flurazepam",
@@ -1191,7 +1431,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 45,
+      "danger": 90,
+      "max_daily": 30,
+      "source": "FDA DailyMed SPL (Dalmane)"
+    }
   },
   {
     "drug_id": "journal_flutazolam",
@@ -1227,7 +1476,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 16,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_flutoprazepam",
@@ -1262,7 +1519,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1.5,
+      "strong": 3,
+      "danger": 6.25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_halazepam",
@@ -1297,7 +1562,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "哈拉西泮"
+    "zh_name": "哈拉西泮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_librium",
@@ -1332,7 +1605,16 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "氯氮䓬"
+    "zh_name": "氯氮䓬",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 100,
+      "max_daily": 100,
+      "source": "FDA DailyMed SPL (Chlordiazepoxide)"
+    }
   },
   {
     "drug_id": "journal_nimetazepam",
@@ -1368,7 +1650,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_nitrazepam",
@@ -1408,7 +1698,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 20,
+      "max_daily": 10,
+      "source": "UK EMC SmPC (Mogadon)"
+    }
   },
   {
     "drug_id": "journal_oxazepam",
@@ -1447,7 +1746,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 30,
+      "danger": 75,
+      "max_daily": 120,
+      "source": "FDA DailyMed SPL (Serax)"
+    }
   },
   {
     "drug_id": "journal_phenazepam",
@@ -1483,7 +1791,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 2.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_prazepam",
@@ -1523,7 +1839,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "普拉西泮"
+    "zh_name": "普拉西泮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 32,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_adinazolam",
@@ -1560,7 +1884,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_bentazepam",
@@ -1596,7 +1928,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 50,
+      "danger": 93.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_camazepam",
@@ -1635,7 +1975,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 64,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_cinolazepam",
@@ -1672,7 +2020,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 30,
+      "strong": 60,
+      "danger": 150,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_clotiazepam",
@@ -1712,7 +2068,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "氯噻西泮"
+    "zh_name": "氯噻西泮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 18.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_cloxazolam",
@@ -1744,7 +2108,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "氯噁唑仑"
+    "zh_name": "氯噁唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1.5,
+      "common": 3,
+      "strong": 6,
+      "danger": 15,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ketazolam",
@@ -1776,7 +2148,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "凯他唑仑"
+    "zh_name": "凯他唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 75,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_loprazolam",
@@ -1811,7 +2191,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "洛普唑仑"
+    "zh_name": "洛普唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1.5,
+      "danger": 3.75,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_lormetazepam",
@@ -1848,7 +2236,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3.2,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_medazepam",
@@ -1890,7 +2286,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 32,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mexazolam",
@@ -1928,7 +2332,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1.5,
+      "danger": 2.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_nordazepam",
@@ -1965,7 +2377,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 15,
+      "danger": 37.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_oxazolam",
@@ -2001,7 +2421,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 37.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pinazepam",
@@ -2036,7 +2464,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_quazepam",
@@ -2071,7 +2507,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 15,
+      "strong": 30,
+      "danger": 60,
+      "max_daily": 15,
+      "source": "FDA DailyMed SPL (Doral)"
+    }
   },
   {
     "drug_id": "journal_tetrazepam",
@@ -2103,7 +2548,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "四氢西泮"
+    "zh_name": "四氢西泮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_zolazepam",
@@ -2173,7 +2626,38 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 1,
+          "common": 3,
+          "strong": 6,
+          "danger": 15
+        },
+        "injection": {
+          "unit": "mg",
+          "light": 1,
+          "common": 3,
+          "strong": 5,
+          "danger": 12.5
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 5,
+          "strong": 10,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_chlordiazepoxide",
@@ -2213,7 +2697,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 150,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_clobenzorex",
@@ -2276,7 +2768,16 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
-    "zh_name": "氯拉卓酸二钾"
+    "zh_name": "氯拉卓酸二钾",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 90,
+      "danger": 135,
+      "max_daily": 90,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_fludiazepam",
@@ -2306,7 +2807,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1,
+      "danger": 2,
+      "max_daily": 1.5,
+      "source": "PMDA Japan SmPC (Erispan)"
+    }
   },
   {
     "drug_id": "journal_haloxazolam",
@@ -2336,7 +2846,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 20,
+      "max_daily": 10,
+      "source": "PMDA Japan SmPC (Somelin)"
+    }
   },
   {
     "drug_id": "journal_eszopiclone",
@@ -2373,7 +2892,16 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 3,
+      "danger": 6,
+      "max_daily": 3,
+      "source": "FDA DailyMed SPL (Lunesta)"
+    }
   },
   {
     "drug_id": "journal_phentermine",
@@ -2404,7 +2932,16 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 37.5,
+      "strong": 37.5,
+      "danger": 75,
+      "max_daily": 37.5,
+      "source": "FDA DailyMed SPL (Adipex-P)"
+    }
   },
   {
     "drug_id": "journal_allobarbital",
@@ -2439,7 +2976,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 1000,
+      "strong": 1500,
+      "danger": 2500,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_barbital",
@@ -2474,7 +3019,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 300,
+      "strong": 600,
+      "danger": 1500,
+      "source": "Pharmacopoeia Reference (Barbital)"
+    }
   },
   {
     "drug_id": "journal_placdyl",
@@ -2513,7 +3066,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 500,
+      "danger": 938,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_glutethimide",
@@ -2554,7 +3115,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 750,
+      "danger": 1200,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_hexobarbital",
@@ -2590,7 +3159,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 20,
+      "danger": 37.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_methyprylon",
@@ -2624,7 +3201,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 200,
+      "strong": 300,
+      "danger": 480,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pemoline",
@@ -2656,7 +3241,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 64,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pentazocine",
@@ -2717,7 +3310,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 30,
+      "danger": 48,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_tilidine",
@@ -2755,7 +3356,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 160,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_amfecloral",
@@ -2913,7 +3522,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 150,
+      "max_daily": 150,
+      "source": "FDA DailyMed SPL (Didrex)"
+    }
   },
   {
     "drug_id": "journal_brallobarbital",
@@ -2970,7 +3588,16 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "zh_name": "仲丁巴比妥"
+    "zh_name": "仲丁巴比妥",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 100,
+      "danger": 250,
+      "max_daily": 120,
+      "source": "FDA DailyMed SPL (Butisol)"
+    }
   },
   {
     "drug_id": "journal_butalbital",
@@ -3003,7 +3630,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 300,
+      "max_daily": 300,
+      "source": "FDA DailyMed SPL (Fioricet)"
+    }
   },
   {
     "drug_id": "journal_butethal",
@@ -3068,7 +3704,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_cyclobarbital",
@@ -3126,7 +3770,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 120,
+      "source": "NMPA China SmPC (Dezocine)"
+    }
   },
   {
     "drug_id": "journal_ethinamate",
@@ -3368,7 +4021,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 600,
+      "max_daily": 600,
+      "source": "FDA Reference (Mebaral)"
+    }
   },
   {
     "drug_id": "journal_meprobamate",
@@ -3399,7 +4061,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 600,
+      "common": 1200,
+      "strong": 2400,
+      "danger": 3600,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_metharbital",
@@ -3490,7 +4160,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "max_daily": 160,
+      "source": "FDA DailyMed SPL (Nubain)"
+    }
   },
   {
     "drug_id": "journal_perampanel",
@@ -3525,7 +4204,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 6,
+      "strong": 6,
+      "danger": 18,
+      "max_daily": 6,
+      "source": "FDA DailyMed SPL"
+    }
   },
   {
     "drug_id": "journal_phendimetrazine",
@@ -3553,7 +4241,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 17.5,
+      "common": 35,
+      "strong": 105,
+      "danger": 210,
+      "max_daily": 210,
+      "source": "FDA DailyMed SPL (Bontril)"
+    }
   },
   {
     "drug_id": "journal_phetharbital",

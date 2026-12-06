@@ -58,7 +58,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 75,
+      "common": 125,
+      "strong": 300,
+      "danger": 500,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_flubromazolam",
@@ -94,7 +102,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 150,
+      "strong": 250,
+      "danger": 400,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_flualprazolam",
@@ -132,7 +148,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.1,
+      "common": 0.3,
+      "strong": 0.5,
+      "danger": 1,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_benzodioxole_fentanyl",
@@ -380,7 +404,38 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 25,
+      "danger": 50,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 6,
+          "common": 15,
+          "strong": 30,
+          "danger": 50
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 6,
+          "common": 15,
+          "strong": 30,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 25,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_methamphetamine",
@@ -504,7 +559,52 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 25,
+      "danger": 50,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 30,
+          "danger": 60
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 30,
+          "danger": 40
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 25,
+          "danger": 50
+        },
+        "rectal": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 30,
+          "danger": 40
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 60
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_focalin",
@@ -545,7 +645,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 40,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_lisdexamfetamine",
@@ -575,7 +683,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 30,
+      "strong": 60,
+      "danger": 90,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_25c_nbome",
@@ -613,7 +729,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "25C-NBOMe"
+    "zh_name": "25C-NBOMe",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 300,
+      "strong": 700,
+      "danger": 1250,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_25i_nbome",
@@ -682,7 +806,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "25I-NBOMe"
+    "zh_name": "25I-NBOMe",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 200,
+      "common": 500,
+      "strong": 700,
+      "danger": 1120,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "µg",
+          "light": 200,
+          "common": 500,
+          "strong": 700,
+          "danger": 1120
+        },
+        "sublingual": {
+          "unit": "µg",
+          "light": 200,
+          "common": 500,
+          "strong": 700,
+          "danger": 1250
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_fa",
@@ -723,7 +871,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "4-氟苯丙胺 (4-FA)"
+    "zh_name": "4-氟苯丙胺 (4-FA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 100,
+      "strong": 130,
+      "danger": 162,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_5_meo_mipt",
@@ -788,7 +944,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "5-甲氧基-MiPT (Moxy)"
+    "zh_name": "5-甲氧基-MiPT (Moxy)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 7,
+      "strong": 15,
+      "danger": 20,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 3,
+          "common": 7,
+          "strong": 15,
+          "danger": 20
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 15,
+          "danger": 20
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_cannabis",
@@ -863,7 +1043,31 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 5,
+          "strong": 10,
+          "danger": 25
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 0.4,
+          "common": 2,
+          "strong": 4,
+          "danger": 10
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_dmt",
@@ -951,7 +1155,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "二甲基色胺 (DMT)"
+    "zh_name": "二甲基色胺 (DMT)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 10,
+      "strong": 15,
+      "danger": 20,
+      "source": "PsychonautWiki",
+      "routes": {
+        "intravenous": {
+          "unit": "mg",
+          "light": 4,
+          "common": 10,
+          "strong": 15,
+          "danger": 20
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_gbl",
@@ -991,7 +1219,15 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class1",
-    "zh_name": "γ-丁内酯 (GBL)"
+    "zh_name": "γ-丁内酯 (GBL)",
+    "dosage_tiers": {
+      "unit": "mL",
+      "light": 0.3,
+      "common": 0.9,
+      "strong": 1.5,
+      "danger": 3,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ketamine",
@@ -1060,7 +1296,31 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 300,
+      "danger": 450,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 30,
+          "strong": 75,
+          "danger": 150
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 300,
+          "danger": 450
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_lsd",
@@ -1121,7 +1381,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "麦角酸二乙胺 (LSD)"
+    "zh_name": "麦角酸二乙胺 (LSD)",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 15,
+      "common": 75,
+      "strong": 150,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mescaline",
@@ -1164,7 +1432,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 200,
+      "strong": 400,
+      "danger": 800,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_methylone",
@@ -1206,7 +1482,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "甲酮 (Methylone)"
+    "zh_name": "甲酮 (Methylone)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 150,
+      "strong": 225,
+      "danger": 325,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_methylphenidate",
@@ -1276,7 +1560,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 10,
+          "strong": 30,
+          "danger": 60
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_nitrous",
@@ -1321,7 +1629,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 4,
+      "common": 8,
+      "strong": 16,
+      "danger": 40,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_b",
@@ -1419,7 +1735,45 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-B (4-溴-2,5-二甲氧基苯乙胺)"
+    "zh_name": "2C-B (4-溴-2,5-二甲氧基苯乙胺)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 25,
+      "danger": 45,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 8,
+          "strong": 12,
+          "danger": 23
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2.5,
+          "strong": 5,
+          "danger": 10
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 25,
+          "danger": 45
+        },
+        "rectal": {
+          "unit": "mg",
+          "light": 5,
+          "common": 8,
+          "strong": 12,
+          "danger": 23
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_2c_e",
@@ -1481,7 +1835,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-E (4-乙基-2,5-二甲氧基苯乙胺)"
+    "zh_name": "2C-E (4-乙基-2,5-二甲氧基苯乙胺)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 30,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 1,
+          "common": 4,
+          "strong": 7,
+          "danger": 14
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 15,
+          "danger": 30
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_meo_pcp",
@@ -1560,7 +1938,38 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "3-甲氧基苯环利定 (3-MeO-PCP)"
+    "zh_name": "3-甲氧基苯环利定 (3-MeO-PCP)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 8,
+      "strong": 15,
+      "danger": 25,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 10,
+          "danger": 18.8
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 4,
+          "common": 8,
+          "strong": 15,
+          "danger": 25
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_aco_dmt",
@@ -1627,7 +2036,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "4-乙酰氧基-DMT (赛洛西汀)"
+    "zh_name": "4-乙酰氧基-DMT (赛洛西汀)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 15,
+      "strong": 25,
+      "danger": 45,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 25,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 7.5,
+          "common": 15,
+          "strong": 25,
+          "danger": 45
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_ho_met",
@@ -1703,7 +2136,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "4-羟基-MET (美托辛)"
+    "zh_name": "4-羟基-MET (美托辛)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 25,
+      "danger": 45,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 25,
+          "danger": 45
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 35,
+          "danger": 60
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_doc",
@@ -1763,7 +2220,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "二甲氧基氯苯丙胺 (DOC)"
+    "zh_name": "二甲氧基氯苯丙胺 (DOC)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 6,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 0.25,
+          "common": 1,
+          "strong": 2,
+          "danger": 3.5
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 4,
+          "danger": 6
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_ghb",
@@ -1806,7 +2287,15 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class1",
-    "zh_name": "γ-羟基丁酸 (GHB)"
+    "zh_name": "γ-羟基丁酸 (GHB)",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2.5,
+      "danger": 4,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_lsa",
@@ -1926,7 +2415,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "亚甲二氧苯丙胺 (MDA)"
+    "zh_name": "亚甲二氧苯丙胺 (MDA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 60,
+      "strong": 100,
+      "danger": 145,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mdma",
@@ -1998,7 +2495,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "亚甲二氧甲基苯丙胺 (MDMA)"
+    "zh_name": "亚甲二氧甲基苯丙胺 (MDMA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 80,
+      "strong": 120,
+      "danger": 150,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_βk_2c_b",
@@ -2036,7 +2541,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 60,
+      "common": 80,
+      "strong": 100,
+      "danger": 150,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_dom",
@@ -2079,7 +2592,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "二甲氧基甲基苯丙胺 (DOM)"
+    "zh_name": "二甲氧基甲基苯丙胺 (DOM)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 3,
+      "strong": 5,
+      "danger": 10,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_25b_nbome",
@@ -2135,7 +2656,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "25B-NBOMe"
+    "zh_name": "25B-NBOMe",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 50,
+      "common": 200,
+      "strong": 350,
+      "danger": 625,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "µg",
+          "light": 50,
+          "common": 200,
+          "strong": 350,
+          "danger": 625
+        },
+        "sublingual": {
+          "unit": "µg",
+          "light": 100,
+          "common": 300,
+          "strong": 500,
+          "danger": 875
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_25d_nbome",
@@ -2171,7 +2716,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 300,
+      "common": 800,
+      "strong": 1000,
+      "danger": 1250,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_25n_nbome",
@@ -2226,7 +2779,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 300,
+      "strong": 800,
+      "danger": 1620,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_3_mmc",
@@ -2314,7 +2875,38 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "3-甲基甲卡西酮 (3-MMC)"
+    "zh_name": "3-甲基甲卡西酮 (3-MMC)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 150,
+      "strong": 250,
+      "danger": 350,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 20,
+          "common": 40,
+          "strong": 60,
+          "danger": 120
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 50,
+          "danger": 100
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 150,
+          "strong": 250,
+          "danger": 350
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_fma",
@@ -2352,7 +2944,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 125,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_5_mapb",
@@ -2390,7 +2990,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "5-MAPB"
+    "zh_name": "5-MAPB",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 60,
+      "strong": 80,
+      "danger": 100,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_5_meo_dalt",
@@ -2462,7 +3070,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 12,
+      "strong": 25,
+      "danger": 35,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 12,
+          "strong": 25,
+          "danger": 35
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 5,
+          "strong": 10,
+          "danger": 16
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_5_meo_dipt",
@@ -2499,7 +3131,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "5-甲氧基-DiPT (Foxy)"
+    "zh_name": "5-甲氧基-DiPT (Foxy)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 10,
+      "strong": 15,
+      "danger": 20,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_5_meo_dmt",
@@ -2567,7 +3207,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "5-甲氧基-DMT"
+    "zh_name": "5-甲氧基-DMT",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 8,
+      "strong": 15,
+      "danger": 31.2,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 8,
+          "strong": 15,
+          "danger": 31.2
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 3,
+          "common": 6,
+          "strong": 12,
+          "danger": 20
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_6_apdb",
@@ -2603,7 +3267,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 70,
+      "strong": 100,
+      "danger": 130,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_changa",
@@ -2633,7 +3305,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mephedrone",
@@ -2703,7 +3383,31 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 300,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 15,
+          "common": 45,
+          "strong": 80,
+          "danger": 125
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 200,
+          "danger": 300
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_mexedrone",
@@ -2753,7 +3457,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 150,
+      "strong": 250,
+      "danger": 438,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mxe",
@@ -2830,7 +3542,31 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "甲氧氯胺酮 (MXE)"
+    "zh_name": "甲氧氯胺酮 (MXE)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 45,
+      "danger": 70,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 35,
+          "danger": 60
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 45,
+          "danger": 70
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_pcp",
@@ -2918,7 +3654,38 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "苯环利定 (PCP)"
+    "zh_name": "苯环利定 (PCP)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 10,
+      "danger": 18.8,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 8,
+          "danger": 18.8
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 3,
+          "common": 5,
+          "strong": 10,
+          "danger": 18.8
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 8,
+          "danger": 15
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_tma_6",
@@ -2952,7 +3719,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 35,
+      "danger": 50,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_αmt",
@@ -2991,7 +3766,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_1p_lsd",
@@ -3030,7 +3813,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "1P-LSD"
+    "zh_name": "1P-LSD",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 25,
+      "common": 75,
+      "strong": 150,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_25b_nboh",
@@ -3067,7 +3858,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 200,
+      "common": 400,
+      "strong": 800,
+      "danger": 1280,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25c_nboh",
@@ -3099,7 +3898,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 250,
+      "common": 500,
+      "strong": 750,
+      "danger": 1250,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_25i_nboh",
@@ -3155,7 +3962,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 200,
+      "common": 500,
+      "strong": 900,
+      "danger": 1750,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_b_fly",
@@ -3193,7 +4008,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 18,
+      "danger": 25,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_c",
@@ -3231,7 +4054,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-C (4-氯-2,5-二甲氧基苯乙胺)"
+    "zh_name": "2C-C (4-氯-2,5-二甲氧基苯乙胺)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 50,
+      "danger": 90,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_d",
@@ -3271,7 +4102,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-D (4-甲基-2,5-二甲氧基苯乙胺)"
+    "zh_name": "2C-D (4-甲基-2,5-二甲氧基苯乙胺)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 100,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_i",
@@ -3327,7 +4166,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-I (4-碘-2,5-二甲氧基苯乙胺)"
+    "zh_name": "2C-I (4-碘-2,5-二甲氧基苯乙胺)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 30,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_p",
@@ -3383,7 +4230,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-P (4-丙基-2,5-二甲氧基苯乙胺)"
+    "zh_name": "2C-P (4-丙基-2,5-二甲氧基苯乙胺)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 6,
+      "strong": 10,
+      "danger": 16,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_3c_e",
@@ -3441,7 +4296,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 40,
+      "strong": 60,
+      "danger": 80,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 20,
+          "common": 35,
+          "strong": 60,
+          "danger": 75
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 30,
+          "common": 40,
+          "strong": 60,
+          "danger": 80
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3c_p",
@@ -3477,7 +4356,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 64,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_aco_dipt",
@@ -3518,7 +4405,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 45,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_aco_met",
@@ -3559,7 +4454,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 50,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_ho_det",
@@ -3599,7 +4502,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 45,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_ho_dipt",
@@ -3637,7 +4548,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 10,
+      "strong": 20,
+      "danger": 30,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_ho_mipt",
@@ -3679,7 +4598,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "4-羟基-MiPT (米普罗辛)"
+    "zh_name": "4-羟基-MiPT (米普罗辛)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 25,
+      "danger": 35,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_5_apb",
@@ -3717,7 +4644,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "5-APB"
+    "zh_name": "5-APB",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 60,
+      "strong": 80,
+      "danger": 100,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_6_apb",
@@ -3755,7 +4690,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "6-APB (苯并呋喃)"
+    "zh_name": "6-APB (苯并呋喃)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 90,
+      "danger": 120,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_al_lad",
@@ -3793,7 +4736,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "AL-LAD"
+    "zh_name": "AL-LAD",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 50,
+      "common": 100,
+      "strong": 225,
+      "danger": 350,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_bromo_dragonfly",
@@ -3834,7 +4785,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 300,
+      "strong": 500,
+      "danger": 750,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_deschloroketamine",
@@ -3917,7 +4876,38 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 50,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 25,
+          "danger": 40
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 30,
+          "danger": 50
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 40
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_diphenidine",
@@ -3993,7 +4983,38 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 65,
+      "strong": 100,
+      "danger": 130,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 40,
+          "common": 65,
+          "strong": 100,
+          "danger": 130
+        },
+        "rectal": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 80
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 55
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_dob",
@@ -4031,7 +5052,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "二甲氧基溴苯丙胺 (DOB)"
+    "zh_name": "二甲氧基溴苯丙胺 (DOB)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.2,
+      "common": 0.75,
+      "strong": 1.75,
+      "danger": 3,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_doi",
@@ -4067,7 +5096,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "二甲氧基碘苯丙胺 (DOI)"
+    "zh_name": "二甲氧基碘苯丙胺 (DOI)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ephenidine",
@@ -4101,7 +5138,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 70,
+      "strong": 100,
+      "danger": 150,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_escaline",
@@ -4137,7 +5182,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 50,
+      "strong": 100,
+      "danger": 150,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_lsz",
@@ -4171,7 +5224,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 150,
+      "strong": 300,
+      "danger": 400,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mdpv",
@@ -4240,7 +5301,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "亚甲二氧吡咯戊酮 (MDPV)"
+    "zh_name": "亚甲二氧吡咯戊酮 (MDPV)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 8,
+      "strong": 14,
+      "danger": 25,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_methoxphenidine",
@@ -4277,7 +5346,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 75,
+      "strong": 120,
+      "danger": 188,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_peyote",
@@ -4398,7 +5475,31 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "2-氟去氯氯胺酮 (2-FDCK)"
+    "zh_name": "2-氟去氯氯胺酮 (2-FDCK)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 70,
+      "danger": 140,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 45,
+          "strong": 100,
+          "danger": 175
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 70,
+          "danger": 140
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_2_fea",
@@ -4435,7 +5536,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 30,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_t_2",
@@ -4497,7 +5606,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-T-2"
+    "zh_name": "2C-T-2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 30,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 25
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 30
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_2c_t_21",
@@ -4530,7 +5663,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 12,
+      "danger": 15,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_t_7",
@@ -4594,7 +5735,31 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "2C-T-7"
+    "zh_name": "2C-T-7",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 25,
+      "danger": 40,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 10,
+          "danger": 18.8
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 25,
+          "danger": 40
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_fea",
@@ -4654,7 +5819,31 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 35,
+      "strong": 70,
+      "danger": 90,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 20,
+          "common": 35,
+          "strong": 50,
+          "danger": 62.5
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 20,
+          "common": 35,
+          "strong": 70,
+          "danger": 90
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_fma",
@@ -4692,7 +5881,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "3-氟甲基苯丙胺 (3-FMA)"
+    "zh_name": "3-氟甲基苯丙胺 (3-FMA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 35,
+      "danger": 50,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_allylescaline",
@@ -4726,7 +5923,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 30,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_butylone",
@@ -4765,7 +5970,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "丁酮 (Butylone)"
+    "zh_name": "丁酮 (Butylone)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 80,
+      "strong": 125,
+      "danger": 225,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_det",
@@ -4820,7 +6033,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 70,
+      "danger": 100,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_dipt",
@@ -4878,7 +6099,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 75,
+      "danger": 150,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 15,
+          "common": 30,
+          "strong": 75,
+          "danger": 150
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 20,
+          "danger": 37.5
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_dpt",
@@ -4961,7 +6206,38 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 150,
+      "strong": 250,
+      "danger": 350,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 20,
+          "common": 50,
+          "strong": 100,
+          "danger": 200
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 75,
+          "common": 150,
+          "strong": 250,
+          "danger": 350
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 15,
+          "common": 20,
+          "strong": 50,
+          "danger": 100
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_ethyl_pentedrone",
@@ -5033,7 +6309,38 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 40,
+          "danger": 60
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 30,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_ethylcathinone",
@@ -5097,7 +6404,31 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 150,
+      "strong": 225,
+      "danger": 325,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 15,
+          "common": 35,
+          "strong": 70,
+          "danger": 100
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 100,
+          "common": 150,
+          "strong": 225,
+          "danger": 325
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_ethylone",
@@ -5134,7 +6465,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "乙酮 (Ethylone)"
+    "zh_name": "乙酮 (Ethylone)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 150,
+      "strong": 225,
+      "danger": 325,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ibogaine",
@@ -5207,7 +6546,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 100,
+      "strong": 175,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mdea",
@@ -5248,7 +6595,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "亚甲二氧乙基苯丙胺 (MDEA)"
+    "zh_name": "亚甲二氧乙基苯丙胺 (MDEA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 70,
+      "common": 120,
+      "strong": 180,
+      "danger": 225,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_met",
@@ -5328,7 +6683,38 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 60,
+      "common": 120,
+      "strong": 150,
+      "danger": 200,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 25,
+          "danger": 35
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 60,
+          "common": 120,
+          "strong": 150,
+          "danger": 200
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 20,
+          "common": 40,
+          "strong": 60,
+          "danger": 90
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_methallylescaline",
@@ -5368,7 +6754,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 25,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mipt",
@@ -5428,7 +6822,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 25,
+      "danger": 75,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_nm_2_ai",
@@ -5458,7 +6860,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_proscaline",
@@ -5492,7 +6902,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_rolicyclidine",
@@ -5576,7 +6994,38 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 9,
+      "danger": 16.2,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 8,
+          "danger": 18.8
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 3,
+          "common": 5,
+          "strong": 9,
+          "danger": 16.2
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 8,
+          "danger": 15
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_tma_2",
@@ -5610,7 +7059,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_1cp_al_lad",
@@ -5644,7 +7101,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 50,
+      "common": 100,
+      "strong": 225,
+      "danger": 350,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_1cp_mipla",
@@ -5677,7 +7142,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 150,
+      "strong": 200,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_1v_lsd",
@@ -5711,7 +7184,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 25,
+      "common": 75,
+      "strong": 150,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_5_dma",
@@ -5740,7 +7221,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 40,
+      "strong": 80,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ald_52",
@@ -5780,7 +7269,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "ALD-52 (1A-LSD)"
+    "zh_name": "ALD-52 (1A-LSD)",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 30,
+      "common": 100,
+      "strong": 175,
+      "danger": 325,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_bufotenin",
@@ -5815,7 +7312,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ephylone",
@@ -5847,7 +7352,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "乙基戊酮 (Ephylone)"
+    "zh_name": "乙基戊酮 (Ephylone)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 100,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_lae_32",
@@ -5876,7 +7389,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 250,
+      "common": 500,
+      "strong": 1500,
+      "danger": 2400,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mipla",
@@ -5909,7 +7430,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 150,
+      "strong": 200,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mxipr",
@@ -5964,7 +7493,31 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "MXiPr"
+    "zh_name": "MXiPr",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_pargy_lad",
@@ -5994,7 +7547,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 125,
+      "common": 275,
+      "strong": 500,
+      "danger": 700,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_psilocybin_mushrooms",
@@ -6036,7 +7597,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 10,
+      "strong": 25,
+      "danger": 50,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_1b_lsd",
@@ -6073,7 +7642,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 25,
+      "common": 75,
+      "strong": 150,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_1cp_lsd",
@@ -6112,7 +7689,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 25,
+      "common": 75,
+      "strong": 150,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_1p_eth_lad",
@@ -6147,7 +7732,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 30,
+      "common": 60,
+      "strong": 100,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_3_ho_pce",
@@ -6179,7 +7772,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 25,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_3_ho_pcp",
@@ -6215,7 +7816,15 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "3-羟基苯环利定 (3-HO-PCP)"
+    "zh_name": "3-羟基苯环利定 (3-HO-PCP)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 6,
+      "danger": 8,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_3_meo_pce",
@@ -6280,7 +7889,31 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "3-甲氧基乙环利定 (3-MeO-PCE)"
+    "zh_name": "3-甲氧基乙环利定 (3-MeO-PCE)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 8,
+      "strong": 15,
+      "danger": 25,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 3,
+          "common": 6,
+          "strong": 12,
+          "danger": 20
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 4,
+          "common": 8,
+          "strong": 15,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_meo_pcmo",
@@ -6317,7 +7950,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 300,
+      "danger": 400,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_aco_det",
@@ -6356,7 +7997,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 20,
+      "danger": 35,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_aco_mipt",
@@ -6412,7 +8061,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 20,
+      "danger": 35,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_ho_dpt",
@@ -6477,7 +8134,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 60,
+      "strong": 90,
+      "danger": 130,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 25,
+          "danger": 35
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 40,
+          "common": 60,
+          "strong": 90,
+          "danger": 130
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_ho_ept",
@@ -6509,7 +8190,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 40,
+      "danger": 75,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_ho_mpt",
@@ -6564,7 +8253,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 50,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_4_meo_pcp",
@@ -6630,7 +8327,31 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 100,
+      "strong": 170,
+      "danger": 250,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 30,
+          "common": 75,
+          "strong": 150,
+          "danger": 188
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 75,
+          "common": 100,
+          "strong": 170,
+          "danger": 250
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_5_meo_dibf",
@@ -6678,7 +8399,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 80,
+      "strong": 110,
+      "danger": 140,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_eth_lad",
@@ -6716,7 +8445,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "ETH-LAD"
+    "zh_name": "ETH-LAD",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 30,
+      "common": 60,
+      "strong": 150,
+      "danger": 225,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_lsm_775",
@@ -6749,7 +8486,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 500,
+      "common": 750,
+      "strong": 1250,
+      "danger": 1560,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_o_pce",
@@ -6811,7 +8556,31 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "O-PCE (去氯乙基氯胺酮)"
+    "zh_name": "O-PCE (去氯乙基氯胺酮)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 15,
+      "danger": 25,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 3,
+          "common": 6,
+          "strong": 12,
+          "danger": 20
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 3,
+          "common": 5,
+          "strong": 15,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_pce",
@@ -6896,7 +8665,38 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 10,
+      "danger": 18.8,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 8,
+          "danger": 18.8
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 3,
+          "common": 5,
+          "strong": 10,
+          "danger": 18.8
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 8,
+          "danger": 15
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_pro_lad",
@@ -6926,7 +8726,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 350,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_25e_nboh",
@@ -6960,7 +8768,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 200,
+      "common": 600,
+      "strong": 1000,
+      "danger": 1500,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2c_t",
@@ -6996,7 +8812,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 60,
+      "strong": 100,
+      "danger": 125,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ept",
@@ -7052,7 +8876,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 80,
+      "danger": 110,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_gaboxadol",
@@ -7086,7 +8918,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 30,
+      "danger": 45,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_hxe",
@@ -7169,7 +9009,38 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "羟基乙环利定 (HXE)"
+    "zh_name": "羟基乙环利定 (HXE)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 100,
+      "danger": 130,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 40,
+          "common": 40,
+          "strong": 70,
+          "danger": 120
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 30,
+          "common": 60,
+          "strong": 100,
+          "danger": 130
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 30,
+          "common": 60,
+          "strong": 100,
+          "danger": 130
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_methcathinone",
@@ -7202,7 +9073,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 300,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_pma",
@@ -7231,7 +9110,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "对甲氧基苯丙胺 (PMA)"
+    "zh_name": "对甲氧基苯丙胺 (PMA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 60,
+      "danger": 96,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_psilocin",
@@ -7292,7 +9179,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 25,
+      "danger": 40,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_secobarbital",
@@ -7333,7 +9228,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 150,
+      "danger": 375,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_me_dmt",
@@ -7378,7 +9281,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 50,
+      "strong": 75,
+      "danger": 125,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25e_nbome",
@@ -7412,7 +9323,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 50,
+      "common": 200,
+      "strong": 400,
+      "danger": 640,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25g_nbome",
@@ -7465,7 +9384,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 1000,
+      "common": 1500,
+      "strong": 2000,
+      "danger": 3200,
+      "source": "TripSit",
+      "routes": {
+        "buccal": {
+          "unit": "µg",
+          "light": 1000,
+          "common": 1500,
+          "strong": 2000,
+          "danger": 3200
+        },
+        "sublingual": {
+          "unit": "µg",
+          "light": 1000,
+          "common": 1500,
+          "strong": 2000,
+          "danger": 3200
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_25ip_nbome",
@@ -7499,7 +9442,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 300,
+      "common": 750,
+      "strong": 1000,
+      "danger": 1880,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25p_nbome",
@@ -7530,7 +9481,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 250,
+      "common": 450,
+      "strong": 700,
+      "danger": 1880,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2c_g",
@@ -7564,7 +9523,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 25,
+      "strong": 30,
+      "danger": 48,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2c_ip",
@@ -7595,7 +9562,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 37.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2c_n",
@@ -7629,7 +9604,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 100,
+      "strong": 125,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_aco_dalt",
@@ -7681,7 +9664,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 50,
+      "strong": 70,
+      "danger": 112,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_ho_mpmi",
@@ -7745,7 +9736,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 10,
+      "strong": 20,
+      "danger": 32,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_apdb",
@@ -7775,7 +9774,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 75,
+      "strong": 125,
+      "danger": 156,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_apdi",
@@ -7809,7 +9816,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 25,
+      "strong": 50,
+      "danger": 93.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_eapb",
@@ -7859,7 +9874,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 60,
+      "strong": 100,
+      "danger": 188,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 30,
+          "common": 40,
+          "strong": 60,
+          "danger": 125
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 60,
+          "strong": 100,
+          "danger": 188
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_5_it",
@@ -7894,7 +9933,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 50,
+      "strong": 100,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_mapdb",
@@ -7928,7 +9975,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 75,
+      "strong": 120,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_meo_dpt",
@@ -7962,7 +10017,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 3,
+      "strong": 5,
+      "danger": 12.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_meo_eipt",
@@ -8019,7 +10082,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 31.2,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 3,
+          "common": 7,
+          "strong": 15,
+          "danger": 25
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 31.2
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_5_meo_malt",
@@ -8085,7 +10172,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 25,
+      "strong": 50,
+      "danger": 80,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 32
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 15,
+          "common": 25,
+          "strong": 50,
+          "danger": 80
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_5_meo_met",
@@ -8138,7 +10249,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 13,
+      "common": 15,
+      "strong": 25,
+      "danger": 40,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_meo_amt",
@@ -8182,7 +10301,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 7.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_6_eapb",
@@ -8213,7 +10340,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 75,
+      "strong": 100,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_6_mapb",
@@ -8261,7 +10396,31 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 80,
+      "danger": 125,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 125
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 20,
+          "common": 40,
+          "strong": 80,
+          "danger": 125
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_ayahuasca",
@@ -8329,7 +10488,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 20,
+      "strong": 30,
+      "danger": 37.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dalt",
@@ -8365,7 +10532,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 60,
+      "danger": 96,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_doet",
@@ -8399,7 +10574,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 6,
+      "danger": 12.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_don",
@@ -8430,7 +10613,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 3,
+      "strong": 5,
+      "danger": 6.25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dopr",
@@ -8461,7 +10652,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 2.5,
+      "strong": 3.5,
+      "danger": 5.6,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_hot_2",
@@ -8495,7 +10694,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 12,
+      "strong": 15,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_hot_7",
@@ -8529,7 +10736,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 20,
+      "strong": 30,
+      "danger": 50,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_indapex",
@@ -8563,7 +10778,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 60,
+      "common": 75,
+      "strong": 100,
+      "danger": 160,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_isoproscaline",
@@ -8597,7 +10820,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 50,
+      "strong": 60,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mem",
@@ -8627,7 +10858,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 25,
+      "strong": 35,
+      "danger": 56,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pipt",
@@ -8703,7 +10942,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 80,
+      "common": 100,
+      "strong": 125,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dxme",
@@ -8735,7 +10982,15 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "去氧甲氧氯胺酮 (DMXE)"
+    "zh_name": "去氧甲氧氯胺酮 (DMXE)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 50,
+      "danger": 80,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pmma",
@@ -8766,7 +11021,15 @@
     },
     "ddi_class": "mdma_empathogen",
     "journal_group": "china_class1",
-    "zh_name": "对甲氧基甲基苯丙胺 (PMMA)"
+    "zh_name": "对甲氧基甲基苯丙胺 (PMMA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 120,
+      "danger": 192,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_triazolam",
@@ -8814,7 +11077,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.125,
+      "common": 0.25,
+      "strong": 0.5,
+      "danger": 1.88,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2_chloro_ephenidine",
@@ -8850,7 +11121,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 130,
+      "strong": 175,
+      "danger": 219,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25i_nbmd",
@@ -8881,7 +11160,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 800,
+      "common": 1500,
+      "strong": 2000,
+      "danger": 3750,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25t_2_nbome",
@@ -8915,7 +11202,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 300,
+      "strong": 600,
+      "danger": 960,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25t_4_nbome",
@@ -8949,7 +11244,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 150,
+      "common": 300,
+      "strong": 750,
+      "danger": 1200,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2c_b_an",
@@ -8979,7 +11282,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 45,
+      "strong": 70,
+      "danger": 125,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2c_t_4",
@@ -9016,7 +11327,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 6,
+      "common": 10,
+      "strong": 15,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_3_meo_pcpr",
@@ -9070,7 +11389,31 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 8,
+      "strong": 15,
+      "danger": 25,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 1,
+          "common": 3,
+          "strong": 8,
+          "danger": 18.8
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 8,
+          "strong": 15,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_meo_pcpy",
@@ -9119,7 +11462,31 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 8,
+      "danger": 18.8,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 1,
+          "common": 3,
+          "strong": 6,
+          "danger": 12.5
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 8,
+          "danger": 18.8
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_meomc",
@@ -9152,7 +11519,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_aco_dpt",
@@ -9185,7 +11560,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 25,
+      "danger": 43.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_cbc",
@@ -9239,7 +11622,31 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 70,
+      "strong": 100,
+      "danger": 162,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 40,
+          "common": 50,
+          "strong": 80,
+          "danger": 128
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 40,
+          "common": 70,
+          "strong": 100,
+          "danger": 162
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_fpp",
@@ -9269,7 +11676,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 80,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mephenmetrazine",
@@ -9326,7 +11741,31 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 25,
+      "danger": 40,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 31.2
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 25,
+          "danger": 40
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_4_dmar",
@@ -9365,7 +11804,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 120,
+      "danger": 192,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_br_dmt",
@@ -9433,7 +11880,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 8,
+      "strong": 15,
+      "danger": 31.2,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_meo_pyr_t",
@@ -9487,7 +11942,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 1.5,
+      "danger": 2.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_a_pihp",
@@ -9561,7 +12024,31 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 3,
+          "common": 10,
+          "strong": 25,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 30,
+          "danger": 62.5
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_aleph",
@@ -9599,7 +12086,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 6,
+      "danger": 9.6,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_cyclo_methiodrone",
@@ -9628,7 +12123,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 45,
+      "strong": 65,
+      "danger": 112,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_cyclopropylmescaline",
@@ -9663,7 +12166,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 60,
+      "strong": 70,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dimemebfe",
@@ -9696,7 +12207,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 75,
+      "danger": 120,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_doip",
@@ -9727,7 +12246,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.8,
+      "common": 1.5,
+      "strong": 3,
+      "danger": 4.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ethketamine",
@@ -9768,7 +12295,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 40,
+      "strong": 90,
+      "danger": 144,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_fluorolintane",
@@ -9799,7 +12334,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 100,
+      "strong": 150,
+      "danger": 312,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mbdb",
@@ -9834,7 +12377,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 180,
+      "strong": 210,
+      "danger": 312,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mdoh",
@@ -9865,7 +12416,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 120,
+      "strong": 150,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mdpa",
@@ -9898,7 +12457,15 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 125,
+      "strong": 175,
+      "danger": 312,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_methamnetamine",
@@ -9934,7 +12501,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 60,
+      "common": 80,
+      "strong": 120,
+      "danger": 150,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_methoxyketamine",
@@ -9969,7 +12544,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 60,
+      "strong": 130,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mk_801",
@@ -10015,7 +12598,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 160,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mxm",
@@ -10048,7 +12639,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 60,
+      "danger": 125,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pentylone",
@@ -10094,7 +12693,15 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "zh_name": "戊酮 (Pentylone)"
+    "zh_name": "戊酮 (Pentylone)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_salvinorin_a",
@@ -10199,7 +12806,31 @@
     },
     "ddi_class": "dissociative",
     "journal_group": "china_class1",
-    "zh_name": "替来他明"
+    "zh_name": "替来他明",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 125,
+      "source": "TripSit",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 5,
+          "strong": 10,
+          "danger": 25
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 50,
+          "danger": 125
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_u_51754",
@@ -10244,7 +12875,15 @@
       }
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 3,
+      "strong": 5,
+      "danger": 12.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_h_2c_b",
@@ -10283,7 +12922,15 @@
       }
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 40,
+      "strong": 60,
+      "danger": 75,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_bk_2c_i",
@@ -10308,7 +12955,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 120,
+      "strong": 180,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_25h_nbome",
@@ -12061,7 +14716,31 @@
       "bioavailability": 0.75
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 15,
+      "danger": 25,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 3,
+          "common": 6,
+          "strong": 12,
+          "danger": 20
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 3,
+          "common": 5,
+          "strong": 15,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_25b_nacpip",
@@ -14457,7 +17136,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 75,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_ho_amt",
@@ -14572,7 +17259,31 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 10,
+      "strong": 15,
+      "danger": 20,
+      "source": "PsychonautWiki",
+      "routes": {
+        "intravenous": {
+          "unit": "mg",
+          "light": 4,
+          "common": 10,
+          "strong": 15,
+          "danger": 20
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_meo_det",
@@ -19156,7 +21867,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "dissociative",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.025,
+      "common": 0.05,
+      "strong": 0.1,
+      "danger": 0.16,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dl_eutylone",
@@ -19923,7 +22642,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 80,
+      "common": 100,
+      "strong": 125,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_examorelin",
@@ -20862,7 +23589,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 75,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ip_lad",
@@ -22670,7 +25405,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 25,
+      "danger": 37.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mipbf",
@@ -23597,7 +26340,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 75,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_n_n_diallyl_4_hydroxytryptamine",
@@ -24723,7 +27474,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 3,
+      "strong": 5,
+      "danger": 10,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_psilocybin",
@@ -24757,7 +27516,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 1500,
+      "strong": 3500,
+      "danger": 5600,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pyr_t",
@@ -26083,7 +28850,45 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 25,
+      "danger": 45,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 8,
+          "strong": 12,
+          "danger": 23
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2.5,
+          "strong": 5,
+          "danger": 10
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 25,
+          "danger": 45
+        },
+        "rectal": {
+          "unit": "mg",
+          "light": 5,
+          "common": 8,
+          "strong": 12,
+          "danger": 23
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_b_methyl_dom",
@@ -26136,7 +28941,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "psychedelic",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 6,
+      "common": 10,
+      "strong": 15,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_amfepramone",
@@ -26210,7 +29023,15 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class1",
-    "zh_name": "利右苯丙胺"
+    "zh_name": "利右苯丙胺",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 30,
+      "strong": 60,
+      "danger": 90,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_dexedrine",
@@ -26277,7 +29098,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3.75,
+      "common": 10,
+      "strong": 16,
+      "danger": 30,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 3,
+          "common": 7.5,
+          "strong": 12,
+          "danger": 21.5
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 3.75,
+          "common": 10,
+          "strong": 16,
+          "danger": 30
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_adderall",
@@ -26351,7 +29196,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 40,
+      "danger": 75,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 30,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 40,
+          "danger": 75
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_cocaine",
@@ -26452,7 +29321,45 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 13,
+      "common": 75,
+      "strong": 150,
+      "danger": 225,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 30,
+          "strong": 60,
+          "danger": 90
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 10,
+          "danger": 15
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 13,
+          "common": 75,
+          "strong": 150,
+          "danger": 225
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 30,
+          "danger": 45
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_codeine",
@@ -26486,7 +29393,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_heroin",
@@ -26573,7 +29488,38 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 20,
+      "strong": 35,
+      "danger": 50,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 7.5,
+          "common": 20,
+          "strong": 35,
+          "danger": 50
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 5,
+          "strong": 8,
+          "danger": 15
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 25,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_hydrocodone",
@@ -26610,7 +29556,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 25,
+      "danger": 40,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_morphine",
@@ -26679,7 +29633,31 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 20,
+      "danger": 30,
+      "source": "PsychonautWiki",
+      "routes": {
+        "intravenous": {
+          "unit": "mg",
+          "light": 3.33,
+          "common": 5,
+          "strong": 7.5,
+          "danger": 10
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 20,
+          "danger": 30
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_oxycodone",
@@ -26776,7 +29754,45 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 10,
+      "strong": 25,
+      "danger": 40,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 7.5,
+          "strong": 15,
+          "danger": 25
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 7.5,
+          "strong": 12.5,
+          "danger": 15.6
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 10,
+          "strong": 25,
+          "danger": 40
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 1.5,
+          "common": 8,
+          "strong": 20,
+          "danger": 30
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_methadone",
@@ -26815,7 +29831,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 15,
+      "danger": 30,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_acetylfentanyl",
@@ -26884,7 +29908,31 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 25,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 15,
+          "danger": 25
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 15,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_dihydrocodeine",
@@ -26921,7 +29969,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ethylmorphine",
@@ -26955,7 +30011,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 50,
+      "strong": 100,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_fentanyl",
@@ -27027,7 +30091,38 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 93.8,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "µg",
+          "light": 10,
+          "common": 25,
+          "strong": 50,
+          "danger": 93.8
+        },
+        "sublingual": {
+          "unit": "µg",
+          "light": 10,
+          "common": 25,
+          "strong": 50,
+          "danger": 75
+        },
+        "transdermal": {
+          "unit": "µg",
+          "light": 12,
+          "common": 25,
+          "strong": 50,
+          "danger": 100
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_buprenorphine",
@@ -27102,7 +30197,31 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.2,
+      "common": 0.4,
+      "strong": 0.8,
+      "danger": 1.5,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 0.2,
+          "common": 0.4,
+          "strong": 0.8,
+          "danger": 1.5
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 4,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_hexen",
@@ -27177,7 +30296,31 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class1",
-    "zh_name": "N-乙基己卡西酮 (Hexen)"
+    "zh_name": "N-乙基己卡西酮 (Hexen)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 24,
+      "strong": 30,
+      "danger": 40,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 24,
+          "strong": 30,
+          "danger": 40
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 10,
+          "danger": 20
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_hydromorphone",
@@ -27265,7 +30408,38 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 8,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 4,
+          "danger": 8
+        },
+        "intravenous": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 4,
+          "danger": 6
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 4,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_methaqualone",
@@ -27326,7 +30500,31 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 300,
+      "strong": 500,
+      "danger": 750,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 150,
+          "common": 300,
+          "strong": 500,
+          "danger": 750
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 200,
+          "danger": 375
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_oxymorphone",
@@ -27383,7 +30581,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 30,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_demerol",
@@ -27423,7 +30629,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 500,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_tapentadol",
@@ -27463,7 +30677,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 75,
+      "danger": 150,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_dextropropoxyphene",
@@ -27503,7 +30725,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 65,
+      "strong": 100,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_pentedrone",
@@ -27572,7 +30802,31 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class1",
-    "zh_name": "戊卡西酮"
+    "zh_name": "戊卡西酮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 25,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 10,
+          "danger": 20
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 15,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_sufentanil",
@@ -27626,7 +30880,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 1,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_fenethylline",
@@ -27661,7 +30923,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 100,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_opium",
@@ -27713,7 +30983,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 175,
+      "danger": 280,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_apica",
@@ -27746,7 +31024,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1.5,
+      "strong": 2,
+      "danger": 4,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_cannabidiol",
@@ -27778,7 +31064,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_desomorphine",
@@ -27812,7 +31106,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 20,
+      "danger": 30,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_ephedrine",
@@ -27850,7 +31152,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 50,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_hexedrone",
@@ -27882,7 +31192,15 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class1",
-    "zh_name": "己卡西酮"
+    "zh_name": "己卡西酮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 70,
+      "strong": 100,
+      "danger": 125,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_parafluorobutyrfentanyl",
@@ -27918,7 +31236,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 300,
+      "common": 600,
+      "strong": 900,
+      "danger": 1440,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_acryl_fentanyl",
@@ -27954,7 +31280,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 5,
+      "common": 12.5,
+      "strong": 25,
+      "danger": 59.4,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dipipanone",
@@ -28006,7 +31340,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ethaqualone",
@@ -28040,7 +31382,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 175,
+      "strong": 300,
+      "danger": 562,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_isomethadone",
@@ -28071,7 +31421,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1.5,
+      "common": 2.5,
+      "strong": 7.5,
+      "danger": 18.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ketobemidone",
@@ -28109,7 +31467,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 5,
+      "strong": 10,
+      "danger": 16,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_methylmethaqualone",
@@ -28203,7 +31569,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 5,
+      "strong": 10,
+      "danger": 18.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ab_chminaca",
@@ -28239,7 +31613,15 @@
       }
     },
     "journal_group": "china_class1",
-    "zh_name": "AB-CHMINACA (合成大麻素)"
+    "zh_name": "AB-CHMINACA (合成大麻素)",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 50,
+      "common": 100,
+      "strong": 250,
+      "danger": 400,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_am_2201",
@@ -28312,7 +31694,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 3,
+      "strong": 10,
+      "danger": 16,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_buphedrone",
@@ -28353,7 +31743,15 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class1",
-    "zh_name": "丁卡西酮"
+    "zh_name": "丁卡西酮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 30,
+      "strong": 50,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_butyrfentanyl",
@@ -28391,7 +31789,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 400,
+      "common": 800,
+      "strong": 1500,
+      "danger": 3750,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_bzp",
@@ -28427,7 +31833,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 70,
+      "strong": 100,
+      "danger": 130,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_clonitazene",
@@ -28459,7 +31873,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 18.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_palfium",
@@ -28501,7 +31923,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 7.5,
+      "danger": 12.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_furanylfentanyl",
@@ -28554,7 +31984,31 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 300,
+      "common": 500,
+      "strong": 900,
+      "danger": 1440,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "µg",
+          "light": 200,
+          "common": 400,
+          "strong": 800,
+          "danger": 2000
+        },
+        "oral": {
+          "unit": "µg",
+          "light": 300,
+          "common": 500,
+          "strong": 900,
+          "danger": 1440
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_marinol",
@@ -28593,7 +32047,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_morpheridine",
@@ -28618,7 +32080,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 43.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_naphyrone",
@@ -28648,7 +32118,15 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class1",
-    "zh_name": "萘吡咯酮"
+    "zh_name": "萘吡咯酮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 35,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_nicomorphine",
@@ -28691,7 +32169,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_parafluorofentanyl",
@@ -28734,7 +32220,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 10,
+      "common": 25,
+      "strong": 40,
+      "danger": 81.2,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_phenmetrazine",
@@ -28775,7 +32269,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 12.5,
+      "common": 25,
+      "strong": 50,
+      "danger": 80,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_propoxyphene",
@@ -31172,7 +34674,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.05,
+      "common": 0.1,
+      "strong": 0.25,
+      "danger": 0.5,
+      "source": "FDA DailyMed SPL (Ultiva IV Anesthesia)"
+    }
   },
   {
     "drug_id": "journal_tfmpp",
@@ -31519,7 +35029,15 @@
     },
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
-    "zh_name": "AB-FUBINACA (合成大麻素)"
+    "zh_name": "AB-FUBINACA (合成大麻素)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 3,
+      "danger": 5,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_5f_akb48",
@@ -31576,7 +35094,15 @@
     },
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
-    "zh_name": "5F-AKB48 (合成大麻素)"
+    "zh_name": "5F-AKB48 (合成大麻素)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 4,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_5f_pb_22",
@@ -31624,7 +35150,31 @@
     },
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
-    "zh_name": "5F-PB-22 (合成大麻素)"
+    "zh_name": "5F-PB-22 (合成大麻素)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 3,
+      "strong": 5,
+      "danger": 8,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 3,
+          "strong": 5,
+          "danger": 8
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 1,
+          "common": 3,
+          "strong": 5,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_jwh_018",
@@ -31658,7 +35208,15 @@
     },
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
-    "zh_name": "JWH-018 (合成大麻素)"
+    "zh_name": "JWH-018 (合成大麻素)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 3,
+      "danger": 6.25,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_jwh_073",
@@ -31692,7 +35250,15 @@
     },
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
-    "zh_name": "JWH-073 (合成大麻素)"
+    "zh_name": "JWH-073 (合成大麻素)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 10,
+      "danger": 18.8,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_sts_135",
@@ -31726,7 +35292,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1.5,
+      "strong": 2,
+      "danger": 4,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_thj_018",
@@ -31759,7 +35333,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 3,
+      "danger": 5,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_thj_2201",
@@ -31792,7 +35374,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 5,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_adb_chminaca",

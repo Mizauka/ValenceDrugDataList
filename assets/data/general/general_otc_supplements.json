@@ -37,7 +37,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 150,
+      "danger": 300,
+      "max_daily": 300,
+      "source": "FDA DailyMed SPL (Benadryl)"
+    }
   },
   {
     "drug_id": "journal_5_htp",
@@ -74,7 +83,16 @@
       }
     },
     "zh_name": "5-羟色氨酸 (5-HTP)",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 300,
+      "danger": 600,
+      "max_daily": 400,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_melatonin",
@@ -115,7 +133,16 @@
         "total_h": 4.5
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 3,
+      "strong": 6,
+      "danger": 20,
+      "max_daily": 10,
+      "source": "AASM Clinical Guideline"
+    }
   },
   {
     "drug_id": "journal_l_theanine",
@@ -149,7 +176,16 @@
         "total_h": 4.5
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 400,
+      "danger": 1200,
+      "max_daily": 600,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_aspirin",
@@ -187,7 +223,16 @@
         "onset_h": 1
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 81,
+      "common": 325,
+      "strong": 650,
+      "danger": 4000,
+      "max_daily": 4000,
+      "source": "FDA DailyMed SPL (Aspirin)"
+    }
   },
   {
     "drug_id": "journal_dramamine",
@@ -223,7 +268,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 400,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL (Dimenhydrinate)"
+    }
   },
   {
     "drug_id": "journal_tyrosine",
@@ -260,7 +314,16 @@
       }
     },
     "ddi_class": "stimulant",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 1000,
+      "strong": 2000,
+      "danger": 6000,
+      "max_daily": 4000,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_ashwagandha",
@@ -294,7 +357,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 300,
+      "strong": 600,
+      "danger": 2000,
+      "max_daily": 1200,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_ibuprofen",
@@ -332,7 +404,16 @@
         "total_h": 5
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 400,
+      "strong": 800,
+      "danger": 3200,
+      "max_daily": 3200,
+      "source": "FDA DailyMed SPL (Ibuprofen)"
+    }
   },
   {
     "drug_id": "journal_naproxen",
@@ -367,7 +448,16 @@
         "total_h": 5
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 220,
+      "common": 500,
+      "strong": 1000,
+      "danger": 1500,
+      "max_daily": 1500,
+      "source": "FDA DailyMed SPL (Naproxen)"
+    }
   },
   {
     "drug_id": "journal_apap",
@@ -407,7 +497,16 @@
         "total_h": 5
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 325,
+      "common": 500,
+      "strong": 1000,
+      "danger": 4000,
+      "max_daily": 4000,
+      "source": "FDA DailyMed SPL (Acetaminophen)"
+    }
   },
   {
     "drug_id": "journal_yerba_mate",
@@ -446,7 +545,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 2000,
+      "strong": 5000,
+      "danger": 15000,
+      "source": "Herbal / Caffeine Equivalent Reference"
+    }
   },
   {
     "drug_id": "journal_alpha_gpc",
@@ -476,7 +583,16 @@
       }
     },
     "zh_name": "甘油磷酰胆碱 (Alpha-GPC)",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 300,
+      "strong": 600,
+      "danger": 1800,
+      "max_daily": 1200,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_choline_bitartrate",
@@ -510,7 +626,16 @@
       }
     },
     "zh_name": "酒石酸氢胆碱",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 1000,
+      "danger": 3500,
+      "max_daily": 3000,
+      "source": "NIH ODS Choline UL Reference"
+    }
   },
   {
     "drug_id": "journal_citicoline",
@@ -548,7 +673,16 @@
         "total_h": 66
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 1000,
+      "danger": 3000,
+      "max_daily": 2000,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_creatine",
@@ -581,7 +715,16 @@
         "total_h": 33
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 2,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "max_daily": 20,
+      "source": "ISSN Creatine Position Stand"
+    }
   },
   {
     "drug_id": "journal_n_acetylcysteine",
@@ -615,7 +758,16 @@
         "total_h": 4.5
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 600,
+      "common": 1200,
+      "strong": 2400,
+      "danger": 6000,
+      "max_daily": 3000,
+      "source": "FDA DailyMed SPL / Clinical Psychiatry NAC"
+    }
   },
   {
     "drug_id": "journal_sam_e",
@@ -647,7 +799,16 @@
       }
     },
     "zh_name": "S-腺苷甲硫氨酸 (SAM-e)",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 400,
+      "strong": 800,
+      "danger": 2400,
+      "max_daily": 1600,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_cyclizine",
@@ -688,7 +849,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 200,
+      "max_daily": 150,
+      "source": "BNF / EMC SmPC (Cyclizine)"
+    }
   },
   {
     "drug_id": "journal_doxylamine",
@@ -720,7 +890,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 12.5,
+      "common": 25,
+      "strong": 50,
+      "danger": 150,
+      "max_daily": 75,
+      "source": "FDA DailyMed SPL (Unisom)"
+    }
   },
   {
     "drug_id": "journal_gaba",
@@ -759,7 +938,16 @@
     },
     "ddi_class": "alcohol_ghb",
     "zh_name": "γ-氨基丁酸 (GABA)",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 1000,
+      "danger": 3000,
+      "max_daily": 3000,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_huperzine_a",
@@ -800,7 +988,16 @@
         "total_h": 9
       }
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "max_daily": 400,
+      "source": "Clinical Nootropic Reference"
+    }
   },
   {
     "drug_id": "journal_sulbutiamine",
@@ -838,7 +1035,16 @@
       }
     },
     "ddi_class": "stimulant",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 400,
+      "strong": 600,
+      "danger": 1200,
+      "max_daily": 600,
+      "source": "French SmPC (Arcalion)"
+    }
   },
   {
     "drug_id": "journal_cocoa",
@@ -862,7 +1068,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5000,
+      "common": 15000,
+      "strong": 30000,
+      "danger": 100000,
+      "source": "Dietary / Theobromine Reference"
+    }
   },
   {
     "drug_id": "journal_acetylcarnitine",
@@ -896,7 +1110,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 1000,
+      "strong": 2000,
+      "danger": 5000,
+      "max_daily": 3000,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_bilobalide",
@@ -931,7 +1154,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 5,
+      "strong": 15,
+      "danger": 50,
+      "source": "Ginkgo Biloba EGb 761 Constituent Reference"
+    }
   },
   {
     "drug_id": "journal_biotin",
@@ -966,7 +1197,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.3,
+      "common": 2.5,
+      "strong": 10,
+      "danger": 50,
+      "source": "NIH ODS Biotin Reference"
+    }
   },
   {
     "drug_id": "journal_buclizine",
@@ -996,7 +1235,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 200,
+      "max_daily": 150,
+      "source": "Clinical Antihistamine Reference"
+    }
   },
   {
     "drug_id": "journal_capsaicin",
@@ -1029,7 +1277,15 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 4,
+      "strong": 10,
+      "danger": 50,
+      "source": "Dietary / Topical Capsaicin Reference"
+    }
   },
   {
     "drug_id": "journal_choline",
@@ -1064,7 +1320,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 550,
+      "strong": 1500,
+      "danger": 3500,
+      "max_daily": 3500,
+      "source": "NIH ODS Choline AI / UL"
+    }
   },
   {
     "drug_id": "journal_curcumin",
@@ -1099,7 +1364,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 1500,
+      "danger": 4000,
+      "max_daily": 2000,
+      "source": "EFSA / Clinical Curcumin Reference"
+    }
   },
   {
     "drug_id": "journal_d_phenylalanine",
@@ -1129,7 +1403,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 1500,
+      "danger": 4000,
+      "max_daily": 3000,
+      "source": "Clinical Amino Acid Reference"
+    }
   },
   {
     "drug_id": "journal_deanol",
@@ -1163,7 +1446,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 250,
+      "strong": 500,
+      "danger": 1500,
+      "max_daily": 1000,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_docosahexaenoic_acid",
@@ -1197,7 +1489,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 1500,
+      "danger": 4000,
+      "max_daily": 3000,
+      "source": "FDA Omega-3 / AHA Reference"
+    }
   },
   {
     "drug_id": "journal_eicosapentaenoic_acid",
@@ -1231,7 +1532,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 1000,
+      "strong": 2000,
+      "danger": 5000,
+      "max_daily": 4000,
+      "source": "FDA Omega-3 / AHA Reference"
+    }
   },
   {
     "drug_id": "journal_ethyl_eicosapentaenoate",
@@ -1264,7 +1574,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1000,
+      "common": 2000,
+      "strong": 4000,
+      "danger": 8000,
+      "max_daily": 4000,
+      "source": "FDA DailyMed SPL (Vascepa)"
+    }
   },
   {
     "drug_id": "journal_honokiol",
@@ -1293,7 +1612,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 200,
+      "strong": 400,
+      "danger": 1200,
+      "source": "Magnolia Bark Extract Reference"
+    }
   },
   {
     "drug_id": "journal_l_menthol",
@@ -1328,7 +1655,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 30,
+      "strong": 100,
+      "danger": 500,
+      "source": "FDA OTC Monograph (Menthol)"
+    }
   },
   {
     "drug_id": "journal_meclizine",
@@ -1356,7 +1691,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 12.5,
+      "common": 25,
+      "strong": 50,
+      "danger": 150,
+      "max_daily": 100,
+      "source": "FDA DailyMed SPL (Meclizine)"
+    }
   },
   {
     "drug_id": "journal_noscapine",
@@ -1389,7 +1733,16 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 60,
+      "danger": 200,
+      "max_daily": 120,
+      "source": "European Antitussive Monograph"
+    }
   },
   {
     "drug_id": "journal_uridine",
@@ -1421,7 +1774,16 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 250,
+      "strong": 500,
+      "danger": 1500,
+      "max_daily": 1000,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_vitamin_b12",
@@ -1453,6 +1815,14 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "otc"
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 1,
+      "strong": 2,
+      "danger": 10,
+      "source": "FDA DailyMed SPL (Cyanocobalamin)"
+    }
   }
 ]

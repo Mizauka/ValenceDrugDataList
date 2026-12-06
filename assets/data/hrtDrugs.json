@@ -103,7 +103,58 @@
         "bioavailability": 0.05
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 6,
+      "danger": 12,
+      "max_daily": 8,
+      "source": "FDA DailyMed SPL / Endocrine Society GAHT Guideline",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 6,
+          "danger": 12,
+          "max_daily": 8
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 0.5,
+          "common": 2,
+          "strong": 4,
+          "danger": 8,
+          "max_daily": 6
+        },
+        "gel": {
+          "unit": "mg",
+          "light": 0.75,
+          "common": 1.5,
+          "strong": 3,
+          "danger": 6,
+          "max_daily": 4.5
+        },
+        "transdermal": {
+          "unit": "mg",
+          "light": 0.75,
+          "common": 1.5,
+          "strong": 3,
+          "danger": 6,
+          "max_daily": 4.5
+        },
+        "patchapply": {
+          "unit": "µg/d",
+          "light": 25,
+          "common": 100,
+          "strong": 200,
+          "danger": 400,
+          "max_daily": 200
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_eb",
@@ -173,7 +224,38 @@
         "k_clear": 0.41
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 5,
+      "danger": 10,
+      "source": "Chinese Pharmacopoeia / Clinical GAHT Reference",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 5,
+          "danger": 10
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 6,
+          "danger": 12
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 0.5,
+          "common": 2,
+          "strong": 4,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_ev",
@@ -261,7 +343,40 @@
         "total_h": 9
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 8,
+      "danger": 20,
+      "source": "FDA DailyMed SPL (Delestrogen) / UCSF GAHT Guideline",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 2,
+          "common": 4,
+          "strong": 10,
+          "danger": 20
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 6,
+          "danger": 12,
+          "max_daily": 8
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 0.5,
+          "common": 2,
+          "strong": 4,
+          "danger": 8,
+          "max_daily": 6
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_ec",
@@ -347,7 +462,38 @@
         "total_h": 180
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 5,
+      "strong": 8,
+      "danger": 15,
+      "source": "FDA DailyMed SPL (Depo-Estradiol) / UCSF GAHT Guideline",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 8,
+          "danger": 15
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 6,
+          "danger": 12
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 0.5,
+          "common": 2,
+          "strong": 4,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_en",
@@ -434,7 +580,38 @@
         "total_h": 204
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 8,
+      "danger": 16,
+      "source": "Clinical GAHT Pharmacokinetics Reference (Weekly Depot)",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 3,
+          "common": 5,
+          "strong": 8,
+          "danger": 16
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 6,
+          "danger": 12
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 0.5,
+          "common": 2,
+          "strong": 4,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_eu",
@@ -504,7 +681,38 @@
         "k_clear": 0.41
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 45,
+      "danger": 80,
+      "source": "Clinical GAHT Pharmacokinetics Reference (Monthly Depot)",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 45,
+          "danger": 80
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 6,
+          "danger": 12
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 0.5,
+          "common": 2,
+          "strong": 4,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_cpa",
@@ -548,7 +756,16 @@
         "total_h": 36
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 6.25,
+      "common": 12.5,
+      "strong": 25,
+      "danger": 100,
+      "max_daily": 50,
+      "source": "EMA PRAC / Endocrine Society GAHT Guideline (Meningioma Risk Limit)"
+    }
   },
   {
     "drug_id": "hrt_bica",
@@ -579,7 +796,16 @@
       "bioavailability": 1,
       "k_clear": 0.00498
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 150,
+      "max_daily": 150,
+      "source": "FDA DailyMed SPL (Casodex)"
+    }
   },
   {
     "drug_id": "hrt_t",
@@ -662,7 +888,48 @@
         "default_wear_h": 2160
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 150,
+      "max_daily": 100,
+      "source": "FDA DailyMed SPL (AndroGel / Natesto)",
+      "routes": {
+        "gel": {
+          "unit": "mg",
+          "light": 25,
+          "common": 50,
+          "strong": 100,
+          "danger": 150,
+          "max_daily": 100
+        },
+        "nasal": {
+          "unit": "mg",
+          "light": 11,
+          "common": 22,
+          "strong": 33,
+          "danger": 66,
+          "max_daily": 33
+        },
+        "pellet": {
+          "unit": "mg",
+          "light": 150,
+          "common": 300,
+          "strong": 450,
+          "danger": 900
+        },
+        "patchapply": {
+          "unit": "µg/d",
+          "light": 2000,
+          "common": 4000,
+          "strong": 6000,
+          "danger": 10000
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_tc",
@@ -718,7 +985,38 @@
         "default_wear_h": 2160
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "source": "FDA DailyMed SPL (Depo-Testosterone) / Endocrine Society",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 200,
+          "danger": 400
+        },
+        "sc": {
+          "unit": "mg",
+          "light": 50,
+          "common": 75,
+          "strong": 150,
+          "danger": 300
+        },
+        "pellet": {
+          "unit": "mg",
+          "light": 150,
+          "common": 300,
+          "strong": 450,
+          "danger": 900
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_te",
@@ -774,7 +1072,38 @@
         "default_wear_h": 2160
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "source": "FDA DailyMed SPL (Xyosted / Delatestryl) / Endocrine Society",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 200,
+          "danger": 400
+        },
+        "sc": {
+          "unit": "mg",
+          "light": 50,
+          "common": 75,
+          "strong": 100,
+          "danger": 250
+        },
+        "pellet": {
+          "unit": "mg",
+          "light": 150,
+          "common": 300,
+          "strong": 450,
+          "danger": 900
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_tu",
@@ -846,7 +1175,46 @@
         "k_clear": 0.5
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 750,
+      "strong": 1000,
+      "danger": 1500,
+      "source": "FDA DailyMed SPL (Aveed / Jatenzo)",
+      "routes": {
+        "injection": {
+          "unit": "mg",
+          "light": 500,
+          "common": 750,
+          "strong": 1000,
+          "danger": 1500
+        },
+        "sc": {
+          "unit": "mg",
+          "light": 500,
+          "common": 750,
+          "strong": 1000,
+          "danger": 1500
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 158,
+          "common": 237,
+          "strong": 396,
+          "danger": 800,
+          "max_daily": 792
+        },
+        "pellet": {
+          "unit": "mg",
+          "light": 150,
+          "common": 300,
+          "strong": 450,
+          "danger": 900
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_p4",
@@ -912,7 +1280,34 @@
         "total_h": 18
       }
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 300,
+      "danger": 600,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL (Prometrium)",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 100,
+          "common": 200,
+          "strong": 300,
+          "danger": 600,
+          "max_daily": 400
+        },
+        "rectal": {
+          "unit": "mg",
+          "light": 100,
+          "common": 200,
+          "strong": 300,
+          "danger": 600,
+          "max_daily": 400
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_spiro",
@@ -940,7 +1335,16 @@
     "parameters": {
       "bioavailability": 0.7
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "max_daily": 400,
+      "source": "FDA DailyMed SPL (Aldactone) / Endocrine Society GAHT"
+    }
   },
   {
     "drug_id": "hrt_mpa",
@@ -972,7 +1376,31 @@
     "parameters": {
       "bioavailability": 0.9
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 30,
+      "source": "FDA DailyMed SPL (Provera / Depo-Provera)",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 5,
+          "strong": 10,
+          "danger": 30
+        },
+        "injection": {
+          "unit": "mg",
+          "light": 100,
+          "common": 150,
+          "strong": 200,
+          "danger": 350
+        }
+      }
+    }
   },
   {
     "drug_id": "hrt_leup",
@@ -1005,7 +1433,15 @@
     "parameters": {
       "bioavailability": 0.9
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3.75,
+      "common": 7.5,
+      "strong": 22.5,
+      "danger": 45,
+      "source": "FDA DailyMed SPL (Lupron Depot)"
+    }
   },
   {
     "drug_id": "hrt_trip",
@@ -1035,7 +1471,15 @@
     "parameters": {
       "bioavailability": 0.9
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3.75,
+      "common": 3.75,
+      "strong": 11.25,
+      "danger": 22.5,
+      "source": "FDA DailyMed SPL (Trelstar)"
+    }
   },
   {
     "drug_id": "hrt_rlx",
@@ -1063,6 +1507,15 @@
     "parameters": {
       "bioavailability": 0.02
     },
-    "ddi_class": "hrt_endocrine"
+    "ddi_class": "hrt_endocrine",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 120,
+      "danger": 240,
+      "max_daily": 60,
+      "source": "FDA DailyMed SPL (Evista)"
+    }
   }
 ]

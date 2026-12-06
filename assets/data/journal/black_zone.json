@@ -35,7 +35,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
-    "zh_name": "去氯依替唑仑"
+    "zh_name": "去氯依替唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 6,
+      "danger": 12,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_diclazepam",
@@ -66,7 +74,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 3,
+      "danger": 4,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_flubromazepam",
@@ -97,7 +113,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
-    "zh_name": "氟溴西泮"
+    "zh_name": "氟溴西泮",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 8,
+      "danger": 12,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_metizolam",
@@ -133,7 +157,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
-    "zh_name": "美替唑仑"
+    "zh_name": "美替唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 6,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_pyrazolam",
@@ -164,7 +196,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
-    "zh_name": "吡唑仑"
+    "zh_name": "吡唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 0.75,
+      "strong": 1.5,
+      "danger": 3,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_flunitrazolam",
@@ -201,7 +241,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
-    "zh_name": "氟硝唑仑"
+    "zh_name": "氟硝唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.1,
+      "common": 0.2,
+      "strong": 0.3,
+      "danger": 0.5,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_meclonazepam",
@@ -233,7 +281,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1.5,
+      "common": 3,
+      "strong": 6,
+      "danger": 7.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_3_oh_phenazepam",
@@ -275,7 +331,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 2.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_bromazolam",
@@ -311,7 +375,15 @@
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
-    "zh_name": "溴唑仑"
+    "zh_name": "溴唑仑",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_cloniprazepam",
@@ -342,7 +414,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_desmethylflunitrazepam",
@@ -379,7 +459,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_fluclotizolam",
@@ -410,7 +498,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 250,
+      "common": 250,
+      "strong": 500,
+      "danger": 750,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_metaclazepam",
@@ -435,7 +531,15 @@
       "bioavailability": 0.75
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 9.38,
+      "common": 18.8,
+      "strong": 35,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_nitemazepam",
@@ -469,7 +573,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 1.5,
+      "strong": 3,
+      "danger": 6.25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_nitrazolam",
@@ -500,7 +612,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3.75,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_norflurazepam",
@@ -535,7 +655,15 @@
       }
     },
     "ddi_class": "benzodiazepine",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_chlorodiazepam",
@@ -2199,7 +2327,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 20,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 8,
+          "strong": 14,
+          "danger": 20
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 15,
+          "danger": 20
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_n_methylbisfluoromodafinil",
@@ -2228,7 +2380,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_methylamphetamine",
@@ -2257,7 +2417,15 @@
       "bioavailability": 0.7
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 30,
+      "strong": 50,
+      "danger": 87.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_methylmethylphenidate",
@@ -2314,7 +2482,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 40,
+      "strong": 60,
+      "danger": 90,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 45,
+          "danger": 70
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 25,
+          "common": 40,
+          "strong": 60,
+          "danger": 90
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_2_3_methylenedioxyamphetamine",
@@ -3145,7 +3337,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 80,
+      "danger": 120,
+      "source": "PsychonautWiki",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 20,
+          "common": 40,
+          "strong": 80,
+          "danger": 120
+        },
+        "rectal": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 30,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_kratom",
@@ -3182,7 +3398,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 2,
+      "common": 3,
+      "strong": 5,
+      "danger": 8,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_propylhexedrine",
@@ -3272,7 +3496,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 120,
+      "danger": 180,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_dpmp",
@@ -3336,7 +3568,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 6,
+      "danger": 8,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 0.5,
+          "common": 1.5,
+          "strong": 3.5,
+          "danger": 5
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 6,
+          "danger": 8
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_2_fa",
@@ -3375,7 +3631,15 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "black_zone",
-    "zh_name": "2-氟苯丙胺 (2-FA)"
+    "zh_name": "2-氟苯丙胺 (2-FA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 50,
+      "danger": 62.5,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_fma",
@@ -3439,7 +3703,31 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "black_zone",
-    "zh_name": "2-氟甲基苯丙胺 (2-FMA)"
+    "zh_name": "2-氟甲基苯丙胺 (2-FMA)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 50,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 30,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 30,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_fa",
@@ -3476,7 +3764,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 30,
+      "strong": 50,
+      "danger": 70,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_3_fpm",
@@ -3538,7 +3834,31 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "black_zone",
-    "zh_name": "3-氟苯吗啉 (3-FPM)"
+    "zh_name": "3-氟苯吗啉 (3-FPM)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 30,
+      "strong": 60,
+      "danger": 90,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 35,
+          "danger": 62.5
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 30,
+          "strong": 60,
+          "danger": 90
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_4_ctmp",
@@ -3574,7 +3894,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 6,
+      "danger": 8,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_isopropylphenidate",
@@ -3641,7 +3969,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 25,
+      "danger": 45,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 35
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 25,
+          "danger": 45
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_mpa",
@@ -3695,7 +4047,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 30,
+      "strong": 50,
+      "danger": 62.5,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 20,
+          "strong": 40,
+          "danger": 75
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 20,
+          "common": 30,
+          "strong": 50,
+          "danger": 62.5
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_u_47700",
@@ -3750,7 +4126,15 @@
     },
     "ddi_class": "opioid",
     "journal_group": "black_zone",
-    "zh_name": "U-47700"
+    "zh_name": "U-47700",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 4,
+      "common": 6,
+      "strong": 8,
+      "danger": 10,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_alpha_php",
@@ -3832,7 +4216,38 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 25,
+      "danger": 40,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 1,
+          "common": 5,
+          "strong": 15,
+          "danger": 31.2
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 25,
+          "danger": 40
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 10,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_a_pvp",
@@ -3917,7 +4332,38 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "black_zone",
-    "zh_name": "α-PVP (丧尸药/浴盐)"
+    "zh_name": "α-PVP (丧尸药/浴盐)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 25,
+      "danger": 40,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 1,
+          "common": 5,
+          "strong": 15,
+          "danger": 25
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 25,
+          "danger": 40
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 15,
+          "danger": 25
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_1_4_butanediol",
@@ -3957,7 +4403,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mL",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2.5,
+      "danger": 4,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_methyl_2_butanol",
@@ -3993,7 +4447,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mL",
+      "light": 1,
+      "common": 5,
+      "strong": 10,
+      "danger": 15,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_coluracetam",
@@ -4055,7 +4517,31 @@
       }
     },
     "journal_group": "black_zone",
-    "zh_name": "考拉西坦"
+    "zh_name": "考拉西坦",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 10,
+      "danger": 20,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 10,
+          "danger": 20
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 3,
+          "common": 5,
+          "strong": 10,
+          "danger": 20
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_fluoroethylphenidate",
@@ -4090,7 +4576,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 15,
+      "danger": 30,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_adrafinil",
@@ -4125,7 +4619,15 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "black_zone",
-    "zh_name": "阿德拉非尼"
+    "zh_name": "阿德拉非尼",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 150,
+      "common": 250,
+      "strong": 400,
+      "danger": 600,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_benzydamine",
@@ -4166,7 +4668,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 300,
+      "common": 500,
+      "strong": 1000,
+      "danger": 2000,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_bromantane",
@@ -4202,7 +4712,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 50,
+      "strong": 100,
+      "danger": 200,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_mcpp",
@@ -4240,7 +4758,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 50,
+      "strong": 120,
+      "danger": 150,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_nifoxipam",
@@ -4270,7 +4796,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1,
+      "danger": 2,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_phenibut",
@@ -4309,7 +4843,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3.5,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_prolintane",
@@ -4352,7 +4894,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 25,
+      "strong": 45,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_aminoindane",
@@ -4388,7 +4938,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 40,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_carisoprodol",
@@ -4427,7 +4985,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 325,
+      "strong": 500,
+      "danger": 750,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_cyclazodone",
@@ -4462,7 +5028,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 25,
+      "danger": 60,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_f_phenibut",
@@ -4496,7 +5070,15 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone",
-    "zh_name": "氟菲尼布特"
+    "zh_name": "氟菲尼布特",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 150,
+      "strong": 400,
+      "danger": 600,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_methylnaphthidate",
@@ -4554,7 +5136,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 15,
+      "strong": 30,
+      "danger": 50,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 4,
+          "common": 8,
+          "strong": 14,
+          "danger": 28
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 30,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_myristicin",
@@ -4591,7 +5197,15 @@
         "total_h": 42
       }
     },
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 200,
+      "strong": 500,
+      "danger": 800,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_rti_111",
@@ -4662,7 +5276,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 7.5,
+          "strong": 20,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_mephenaqualone",
@@ -4695,7 +5333,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1.5,
+      "strong": 2.5,
+      "danger": 4,
+      "source": "PsychonautWiki"
+    }
   },
   {
     "drug_id": "journal_2_ai",
@@ -4732,7 +5378,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 50,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2_mppp",
@@ -4793,7 +5447,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 188,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 15,
+          "common": 30,
+          "strong": 60,
+          "danger": 110
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 25,
+          "common": 50,
+          "strong": 100,
+          "danger": 188
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_cmc",
@@ -4850,7 +5528,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 60,
+      "strong": 100,
+      "danger": 160,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 20,
+          "common": 40,
+          "strong": 80,
+          "danger": 128
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 30,
+          "common": 60,
+          "strong": 100,
+          "danger": 160
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_3_fmc",
@@ -4879,7 +5581,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 100,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_benzylpiperidine",
@@ -4913,7 +5623,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 125,
+      "strong": 200,
+      "danger": 438,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_cmc",
@@ -4982,7 +5700,15 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 320,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_fmc",
@@ -5038,7 +5764,31 @@
       }
     },
     "ddi_class": "cannabis",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 250,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 25,
+          "common": 50,
+          "strong": 100,
+          "danger": 188
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 150,
+          "danger": 250
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_mec",
@@ -5092,7 +5842,31 @@
     },
     "ddi_class": "cannabis",
     "journal_group": "black_zone",
-    "zh_name": "4-甲基乙卡西酮 (4-MEC)"
+    "zh_name": "4-甲基乙卡西酮 (4-MEC)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 320,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 25,
+          "common": 40,
+          "strong": 100,
+          "danger": 188
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 200,
+          "danger": 320
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_5_methyl_bk_mdea",
@@ -5147,7 +5921,31 @@
       }
     },
     "ddi_class": "mdma_empathogen",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 250,
+      "danger": 500,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 30,
+          "common": 60,
+          "strong": 150,
+          "danger": 375
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 250,
+          "danger": 500
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_5_ppdi",
@@ -5178,7 +5976,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 50,
+      "danger": 87.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_amfonelicacid",
@@ -5219,7 +6025,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 4,
+      "strong": 10,
+      "danger": 16,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_datura",
@@ -5290,7 +6104,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mdphp",
@@ -5347,7 +6169,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 35,
+      "danger": 56,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 32
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 35,
+          "danger": 56
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_6_mddm",
@@ -5381,7 +6227,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 125,
+      "common": 187,
+      "strong": 375,
+      "danger": 600,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_afloqualone",
@@ -5413,7 +6267,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 75,
+      "strong": 100,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ah_7921",
@@ -5452,7 +6314,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 25,
+      "danger": 40,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_clomethiazole",
@@ -5484,7 +6354,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 150,
+      "strong": 200,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mebroqualone",
@@ -5552,7 +6430,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 8,
+      "strong": 15,
+      "danger": 24,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ic_26",
@@ -5583,7 +6469,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 35,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_mt_45",
@@ -5618,7 +6512,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 45,
+      "strong": 60,
+      "danger": 96,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_rilmazafone",
@@ -5653,7 +6555,15 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone",
-    "zh_name": "利马扎封"
+    "zh_name": "利马扎封",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_w_15",
@@ -5684,7 +6594,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2,
+      "common": 5,
+      "strong": 10,
+      "danger": 18.8,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2_mec",
@@ -5736,7 +6654,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 438,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 25,
+          "common": 50,
+          "strong": 100,
+          "danger": 312
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 200,
+          "danger": 438
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_2_mmc",
@@ -5790,7 +6732,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 50,
+      "strong": 100,
+      "danger": 160,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 40,
+          "danger": 64
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 20,
+          "common": 50,
+          "strong": 100,
+          "danger": 160
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_2_pa",
@@ -5826,7 +6792,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 125,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_2_pta",
@@ -5861,7 +6835,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_3_mec",
@@ -5914,7 +6896,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 175,
+      "danger": 312,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 25,
+          "common": 50,
+          "strong": 100,
+          "danger": 188
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 50,
+          "common": 100,
+          "strong": 175,
+          "danger": 312
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4_epd",
@@ -5952,7 +6958,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_fea",
@@ -5986,7 +7000,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 75,
+      "danger": 188,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4f_neb",
@@ -6039,7 +7061,31 @@
         "total_h": 1.25
       }
     },
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 75,
+      "common": 100,
+      "strong": 150,
+      "danger": 375,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 37.5,
+          "common": 75,
+          "strong": 150,
+          "danger": 240
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 75,
+          "common": 100,
+          "strong": 150,
+          "danger": 375
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_4f_php",
@@ -6069,7 +7115,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4f_pvp",
@@ -6104,7 +7158,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 31.2,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_bpdi",
@@ -6135,7 +7197,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 10,
+      "strong": 25,
+      "danger": 56.2,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_5_dbfpv",
@@ -6169,7 +7239,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 48,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_acetildenafil",
@@ -6198,7 +7276,15 @@
         "total_h": 5
       }
     },
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 50,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_aminotadalafil",
@@ -6226,7 +7312,15 @@
         "total_h": 6
       }
     },
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 37.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_chloral_betaine",
@@ -6298,7 +7392,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 75,
+      "danger": 120,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_crl_40_941",
@@ -6333,7 +7435,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 250,
+      "danger": 438,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_d2pm",
@@ -6368,7 +7478,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 20,
+      "strong": 35,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dehydroxyfluorafinil",
@@ -6402,7 +7520,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_diclofensine",
@@ -6434,7 +7560,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 40,
+      "strong": 60,
+      "danger": 75,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_dmaa",
@@ -6467,7 +7601,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 50,
+      "danger": 125,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_fasoracetam",
@@ -6498,7 +7640,15 @@
         "total_h": 6
       }
     },
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 16,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_fluorophenibut",
@@ -6533,7 +7683,15 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone",
-    "zh_name": "氟菲尼布特 (F-Phenibut)"
+    "zh_name": "氟菲尼布特 (F-Phenibut)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 312,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_glaucine",
@@ -6569,7 +7727,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_hdep_28",
@@ -6621,7 +7787,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 50,
+      "danger": 125,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 5,
+          "common": 15,
+          "strong": 35,
+          "danger": 75
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 15,
+          "common": 30,
+          "strong": 50,
+          "danger": 125
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_hdmp_28",
@@ -6655,7 +7845,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 15,
+      "strong": 30,
+      "danger": 62.5,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_homosildenafil",
@@ -6683,7 +7881,15 @@
         "total_h": 7
       }
     },
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 125,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_indapyrophenidone",
@@ -6735,7 +7941,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 60,
+      "danger": 90,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_isophenmetrazine",
@@ -6784,7 +7998,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 62.5,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 2,
+          "common": 5,
+          "strong": 20,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 5,
+          "common": 10,
+          "strong": 20,
+          "danger": 62.5
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_mbzp",
@@ -6819,7 +8057,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 80,
+      "strong": 120,
+      "danger": 160,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_methoxyacetyl_fentanyl",
@@ -6854,7 +8100,15 @@
       }
     },
     "ddi_class": "opioid",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.25,
+      "common": 0.5,
+      "strong": 1.5,
+      "danger": 2.4,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_neb",
@@ -6911,7 +8165,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 50,
+      "strong": 80,
+      "danger": 125,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 30,
+          "danger": 56.2
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 30,
+          "common": 50,
+          "strong": 80,
+          "danger": 125
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_nefiracetam",
@@ -6997,7 +8275,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 100,
+      "strong": 150,
+      "danger": 219,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 20,
+          "common": 30,
+          "strong": 50,
+          "danger": 80
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 100,
+          "common": 100,
+          "strong": 150,
+          "danger": 219
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_pfbt",
@@ -7031,7 +8333,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 50,
+      "strong": 70,
+      "danger": 138,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_picamilon",
@@ -7062,7 +8372,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 80,
+      "strong": 140,
+      "danger": 224,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_prl_8_53",
@@ -7103,7 +8421,15 @@
       }
     },
     "journal_group": "black_zone",
-    "zh_name": "PRL-8-53"
+    "zh_name": "PRL-8-53",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 3,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_propylphenidate",
@@ -7137,7 +8463,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 25,
+      "strong": 60,
+      "danger": 100,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pv_8",
@@ -7182,7 +8516,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 75,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_pyrophenidone",
@@ -7236,7 +8578,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 60,
+      "danger": 90,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_ronlax",
@@ -7272,7 +8622,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.5,
+      "common": 1,
+      "strong": 2,
+      "danger": 3.2,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_th_pvp",
@@ -7338,7 +8696,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 30,
+      "strong": 50,
+      "danger": 87.5,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 25,
+          "danger": 43.8
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 20,
+          "common": 30,
+          "strong": 50,
+          "danger": 87.5
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_thiopropamine",
@@ -7380,7 +8762,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 50,
+      "strong": 100,
+      "danger": 156,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_troparil",
@@ -7411,7 +8801,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 20,
+      "strong": 30,
+      "danger": 75,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_tuinal",
@@ -7485,7 +8883,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 80,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_bk_ivp",
@@ -7513,7 +8919,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 60,
+      "common": 100,
+      "strong": 150,
+      "danger": 250,
+      "source": "TripSit"
+    }
   },
   {
     "drug_id": "journal_4_bmc",
@@ -7843,7 +9257,31 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 25,
+      "strong": 50,
+      "danger": 70,
+      "source": "TripSit",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 35,
+          "danger": 50
+        },
+        "oral": {
+          "unit": "mg",
+          "light": 10,
+          "common": 25,
+          "strong": 50,
+          "danger": 70
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_poppers",
@@ -18549,7 +19987,31 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "journal_group": "black_zone"
+    "journal_group": "black_zone",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 60,
+      "source": "PsychonautWiki",
+      "routes": {
+        "insufflated": {
+          "unit": "mg",
+          "light": 10,
+          "common": 20,
+          "strong": 40,
+          "danger": 60
+        },
+        "smoked": {
+          "unit": "mg",
+          "light": 2.5,
+          "common": 7.5,
+          "strong": 20,
+          "danger": 50
+        }
+      }
+    }
   },
   {
     "drug_id": "journal_didiavalo",

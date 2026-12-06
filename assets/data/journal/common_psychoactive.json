@@ -43,7 +43,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 14,
+      "common": 28,
+      "strong": 56,
+      "danger": 85,
+      "source": "NIAAA Standard Drink Reference"
+    }
   },
   {
     "drug_id": "journal_caffeine",
@@ -127,7 +135,16 @@
       }
     },
     "ddi_class": "caffeine",
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 250,
+      "danger": 400,
+      "max_daily": 400,
+      "source": "FDA Caffeine Guidance"
+    }
   },
   {
     "drug_id": "journal_nicotine",
@@ -211,7 +228,15 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 8,
+      "source": "FDA NRT Monograph"
+    }
   },
   {
     "drug_id": "journal_piracetam",
@@ -249,7 +274,16 @@
         "total_h": 6
       }
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 1.2,
+      "common": 2.4,
+      "strong": 4.8,
+      "danger": 12,
+      "max_daily": 4.8,
+      "source": "UK EMC SmPC (Nootropil)"
+    }
   },
   {
     "drug_id": "journal_aniracetam",
@@ -279,7 +313,16 @@
         "total_h": 4
       }
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 500,
+      "common": 750,
+      "strong": 1500,
+      "danger": 3000,
+      "max_daily": 1500,
+      "source": "European SmPC (Draganon)"
+    }
   },
   {
     "drug_id": "journal_kava",
@@ -314,7 +357,16 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 70,
+      "common": 150,
+      "strong": 300,
+      "danger": 600,
+      "max_daily": 300,
+      "source": "WHO Kava Risk Assessment (Kavalactones)"
+    }
   },
   {
     "drug_id": "journal_blue_lotus",
@@ -353,7 +405,15 @@
         "total_h": 7
       }
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 1,
+      "common": 3,
+      "strong": 5,
+      "danger": 12,
+      "source": "Ethnobotanical Harm-Reduction Reference"
+    }
   },
   {
     "drug_id": "journal_omberacetam",
@@ -414,7 +474,16 @@
         "total_h": 3.5
       }
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 30,
+      "danger": 60,
+      "max_daily": 30,
+      "source": "Clinical Nootropic Monograph"
+    }
   },
   {
     "drug_id": "journal_oxiracetam",
@@ -452,7 +521,16 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 400,
+      "common": 800,
+      "strong": 1600,
+      "danger": 3200,
+      "max_daily": 2400,
+      "source": "Italian SmPC (Neuromet)"
+    }
   },
   {
     "drug_id": "journal_phenylpiracetam",
@@ -486,7 +564,16 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "common",
-    "zh_name": "苯吡拉西坦"
+    "zh_name": "苯吡拉西坦",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "max_daily": 300,
+      "source": "Clinical Nootropic Monograph"
+    }
   },
   {
     "drug_id": "journal_pramiracetam",
@@ -516,7 +603,16 @@
       }
     },
     "journal_group": "common",
-    "zh_name": "普拉西坦"
+    "zh_name": "普拉西坦",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 200,
+      "common": 400,
+      "strong": 800,
+      "danger": 1800,
+      "max_daily": 1200,
+      "source": "European SmPC (Pramistar)"
+    }
   },
   {
     "drug_id": "journal_theacrine",
@@ -573,7 +669,15 @@
       }
     },
     "ddi_class": "stimulant",
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "source": "Clinical Supplement Reference"
+    }
   },
   {
     "drug_id": "journal_noopept",
@@ -654,7 +758,16 @@
         "total_h": 4.5
       }
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 30,
+      "danger": 60,
+      "max_daily": 30,
+      "source": "Clinical Nootropic Monograph"
+    }
   },
   {
     "drug_id": "journal_theobromine",
@@ -688,7 +801,15 @@
         "total_h": 35
       }
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 250,
+      "strong": 500,
+      "danger": 1500,
+      "source": "Clinical Pharmacology Reference"
+    }
   },
   {
     "drug_id": "journal_kanna",
@@ -760,7 +881,15 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "common",
-    "zh_name": "松叶菊 (Kanna)"
+    "zh_name": "松叶菊 (Kanna)",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 150,
+      "danger": 400,
+      "source": "Clinical Sceletium Extract Reference"
+    }
   },
   {
     "drug_id": "journal_phenethylamine",
@@ -794,7 +923,15 @@
         "total_h": 2.5
       }
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 250,
+      "strong": 500,
+      "danger": 1000,
+      "source": "Harm-Reduction Reference"
+    }
   },
   {
     "drug_id": "journal_methylliberine",
@@ -825,6 +962,14 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "common"
+    "journal_group": "common",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 350,
+      "source": "Clinical Supplement Reference"
+    }
   }
 ]

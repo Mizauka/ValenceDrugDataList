@@ -214,4 +214,76 @@ void main() {
       }
     }
   });
+
+  test('all dosage_tiers and package insert shards satisfy strict clinical invariants', () {
+    final validDrugIds = <String>{};
+    var tieredCount = 0;
+
+    void checkTierMap(String label, Map<dynamic, dynamic> t) {
+      final light = (t['light'] as num?)?.toDouble();
+      final common = (t['common'] as num?)?.toDouble();
+      final strong = (t['strong'] as num?)?.toDouble();
+      final danger = (t['danger'] as num?)?.toDouble();
+      final unit = t['unit']?.toString().trim() ?? '';
+      expect(unit, isNotEmpty, reason: '$label missing dosage_tiers.unit');
+      expect(
+        light != null &&
+            common != null &&
+            strong != null &&
+            danger != null &&
+            light > 0 &&
+            common >= light &&
+            strong >= common &&
+            danger > strong,
+        isTrue,
+        reason: '$label invalid tier ordering: $light/$common/$strong/$danger',
+      );
+    }
+
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = raw as Map<dynamic, dynamic>;
+        final id = m['drug_id']?.toString() ?? '';
+        validDrugIds.add(id);
+        final dt = m['dosage_tiers'];
+        if (dt != null) {
+          expect(dt, isA<Map<dynamic, dynamic>>(), reason: '$id dosage_tiers must be a map');
+          final dtMap = dt as Map<dynamic, dynamic>;
+          checkTierMap(id, dtMap);
+          if (dtMap['routes'] is Map) {
+            (dtMap['routes'] as Map).forEach((rk, rv) {
+              expect(rv, isA<Map<dynamic, dynamic>>());
+              checkTierMap('$id[$rk]', rv as Map<dynamic, dynamic>);
+            });
+          }
+          tieredCount++;
+        }
+      }
+    }
+    expect(tieredCount, greaterThan(700));
+
+    var insertCount = 0;
+    for (final entry in ValenceDrugAssets.insertAssetsByShard.entries) {
+      final relPath = ValenceDrugAssets.relativePath(entry.value);
+      final file = File(relPath);
+      expect(file.existsSync(), isTrue, reason: 'Missing insert shard $relPath');
+      final decoded = jsonDecode(file.readAsStringSync());
+      expect(decoded, isA<Map<dynamic, dynamic>>(), reason: '$relPath must be a JSON object');
+      final shard = decoded as Map<dynamic, dynamic>;
+      shard.forEach((k, v) {
+        final id = k.toString();
+        expect(validDrugIds.contains(id), isTrue, reason: 'Orphan insert "$id" in $relPath');
+        expect(v, isA<Map<dynamic, dynamic>>());
+        final rec = v as Map<dynamic, dynamic>;
+        expect((rec['source']?.toString().trim() ?? ''), isNotEmpty, reason: 'Insert "$id" missing source');
+        insertCount++;
+      });
+    }
+    expect(insertCount, greaterThan(1000));
+  });
 }
