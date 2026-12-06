@@ -281,6 +281,23 @@ void main() {
         expect(v, isA<Map<dynamic, dynamic>>());
         final rec = v as Map<dynamic, dynamic>;
         expect((rec['source']?.toString().trim() ?? ''), isNotEmpty, reason: 'Insert "$id" missing source');
+        const contentFields = [
+          'boxed_warning',
+          'indications',
+          'dosage_and_administration',
+          'dosage_forms_and_strengths',
+          'contraindications',
+          'warnings',
+          'adverse_reactions',
+          'drug_interactions',
+          'overdosage',
+          'pharmacokinetics',
+          'harm_reduction_notes',
+        ];
+        final hasAnyContent = contentFields.any(
+          (f) => (rec[f]?.toString().trim() ?? '').isNotEmpty,
+        );
+        expect(hasAnyContent, isTrue, reason: 'Empty stub insert "$id" in $relPath');
         insertCount++;
       });
     }

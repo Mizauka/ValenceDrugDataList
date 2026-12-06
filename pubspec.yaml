@@ -1,6 +1,6 @@
 name: valence_drug_data_list
 description: Curated HRT, general medical, psychiatric, psychoactive journal drug catalog and DDI rule datasets for The Valence Project.
-version: 0.2.0-alpha.4
+version: 0.2.0-alpha.5
 repository: https://github.com/Mizauka/ValenceDrugDataList
 
 environment:
