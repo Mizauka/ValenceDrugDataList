@@ -4203,7 +4203,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",

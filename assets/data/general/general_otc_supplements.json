@@ -36,7 +36,7 @@
         "total_h": 6.5
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -267,7 +267,7 @@
         "total_h": 6.5
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -356,7 +356,6 @@
         "total_h": 9
       }
     },
-    "ddi_class": "alcohol_ghb",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -848,7 +847,7 @@
         "after_h": 14
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -889,7 +888,7 @@
         "total_h": 7
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -936,7 +935,6 @@
         "total_h": 6.5
       }
     },
-    "ddi_class": "alcohol_ghb",
     "zh_name": "γ-氨基丁酸 (GABA)",
     "general_group": "otc",
     "dosage_tiers": {
@@ -1234,7 +1232,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -1445,7 +1443,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -1611,7 +1608,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -1635,7 +1631,7 @@
       "(-)-menthyl alcohol",
       "薄荷腦"
     ],
-    "category": "Opioid",
+    "category": "Other",
     "model_type": "one_compartment",
     "depot_model": false,
     "estimated_pk": true,
@@ -1654,7 +1650,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -1690,7 +1685,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",

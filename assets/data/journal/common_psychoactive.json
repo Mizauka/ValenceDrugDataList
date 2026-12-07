@@ -42,7 +42,7 @@
         "total_h": 3.25
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "alcohol",
     "journal_group": "common",
     "dosage_tiers": {
       "unit": "g",
@@ -227,7 +227,6 @@
         "total_h": 2
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "common",
     "dosage_tiers": {
       "unit": "mg",
@@ -356,7 +355,6 @@
         "total_h": 4.5
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "common",
     "dosage_tiers": {
       "unit": "mg",
@@ -879,7 +877,6 @@
         "total_h": 2
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "common",
     "zh_name": "松叶菊 (Kanna)",
     "dosage_tiers": {

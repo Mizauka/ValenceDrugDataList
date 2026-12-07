@@ -21993,7 +21993,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "psychedelic",
     "journal_group": "china_class1"
   },
   {
@@ -32892,7 +32892,7 @@
       "Leritine®",
       "安尼勒立汀"
     ],
-    "category": "Depressant",
+    "category": "Opioid",
     "model_type": "one_compartment",
     "depot_model": false,
     "estimated_pk": true,
@@ -32911,7 +32911,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "opioid",
     "journal_group": "china_class1"
   },
   {
@@ -33969,7 +33969,7 @@
       "LY 109514",
       "LY-109514"
     ],
-    "category": "Depressant",
+    "category": "Cannabinoid",
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 372.5,
@@ -33987,7 +33987,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "cannabis",
     "journal_group": "china_class1"
   },
   {

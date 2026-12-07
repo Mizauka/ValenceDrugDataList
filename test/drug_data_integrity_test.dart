@@ -67,18 +67,33 @@ void main() {
     }
 
     expect(classIds, isNotEmpty);
+    expect(classIds.contains('alcohol'), isTrue);
+    expect(classIds.contains('alcohol_ghb'), isTrue);
     expect(classIds.contains('lithium'), isTrue);
     expect(classIds.contains('antipsychotic'), isTrue);
+    expect(classIds.contains('sedating_antidepressant'), isTrue);
+    expect(classIds.contains('mood_stabilizer_anticonvulsant'), isTrue);
+    expect(classIds.contains('gabapentinoid'), isTrue);
+    expect(classIds.contains('sedating_antihistamine'), isTrue);
     expect(interactions, isNotEmpty);
+    final seenPairKeys = <String>{};
     for (final r in interactions) {
       final a = r['a']?.toString() ?? '';
       final b = r['b']?.toString() ?? '';
       expect(classIds.contains(a), isTrue, reason: 'Unknown DDI class "$a"');
       expect(classIds.contains(b), isTrue, reason: 'Unknown DDI class "$b"');
       expect(a, isNot(equals(b)));
+      final sortedPair = ([a, b]..sort()).join('::');
+      expect(
+        seenPairKeys.add(sortedPair),
+        isTrue,
+        reason: 'Duplicate DDI interaction pair "$sortedPair"',
+      );
     }
 
     // Every non-empty ddi_class referenced by any drug dataset must exist
+    final allDrugsById = <String, Map<dynamic, dynamic>>{};
+    final alcoholClassDrugIds = <String>[];
     for (final assetPath in [
       ...ValenceDrugAssets.coreDrugAssets,
       ...ValenceDrugAssets.journalAssetsByGroupId.values,
@@ -87,31 +102,98 @@ void main() {
       final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
       for (final raw in list) {
         final m = raw as Map<dynamic, dynamic>;
+        final id = m['drug_id']?.toString() ?? '';
+        allDrugsById[id] = m;
         final cls = m['ddi_class']?.toString().trim() ?? '';
         if (cls.isNotEmpty) {
           expect(
             classIds.contains(cls),
             isTrue,
-            reason: 'Unknown ddi_class "$cls" on ${m['drug_id']} in $relPath',
+            reason: 'Unknown ddi_class "$cls" on $id in $relPath',
           );
+        }
+        if (cls == 'alcohol') {
+          alcoholClassDrugIds.add(id);
         }
       }
     }
 
-    // Spot-check psychiatric clinical safety metadata
-    final psychList = jsonDecode(
-      File(
-        ValenceDrugAssets.relativePath(ValenceDrugAssets.journalPrescription),
-      ).readAsStringSync(),
-    ) as List<dynamic>;
-    final byId = {
-      for (final item in psychList)
-        (item as Map)['drug_id']?.toString() ?? '': item,
-    };
-    expect(byId['journal_lithium']?['ddi_class'], 'lithium');
-    expect(byId['journal_risperidone']?['ddi_class'], 'antipsychotic');
-    expect(byId['journal_carbamazepin']?['ddi_class'], isNull);
-    expect(byId['journal_carbamazepin']?['pd_mode'], 'occupancy');
+    // Strict alcohol isolation: ONLY ethanol belongs to ddi_class == 'alcohol'
+    expect(alcoholClassDrugIds, equals(['journal_alcohol']));
+
+    // Spot-check psychiatric clinical safety metadata & mechanism classifications
+    expect(allDrugsById['journal_lithium']?['ddi_class'], 'lithium');
+    expect(allDrugsById['journal_risperidone']?['ddi_class'], 'antipsychotic');
+    expect(allDrugsById['journal_quetiapine']?['category'], 'Antipsychotic');
+    expect(allDrugsById['journal_quetiapine']?['ddi_class'], 'antipsychotic');
+    expect(allDrugsById['journal_trazodone']?['category'], 'Antidepressant');
+    expect(
+      allDrugsById['journal_trazodone']?['ddi_class'],
+      'sedating_antidepressant',
+    );
+    expect(
+      allDrugsById['journal_mirtazapine']?['ddi_class'],
+      'sedating_antidepressant',
+    );
+    expect(
+      allDrugsById['journal_valproic_acid']?['ddi_class'],
+      'mood_stabilizer_anticonvulsant',
+    );
+    expect(
+      allDrugsById['journal_lamotrigine']?['ddi_class'],
+      'mood_stabilizer_anticonvulsant',
+    );
+    expect(
+      allDrugsById['journal_carbamazepin']?['ddi_class'],
+      'mood_stabilizer_anticonvulsant',
+    );
+    expect(allDrugsById['journal_carbamazepin']?['pd_mode'], 'occupancy');
+    expect(allDrugsById['journal_pregabalin']?['ddi_class'], 'gabapentinoid');
+    expect(
+      allDrugsById['journal_diphenhydramine']?['ddi_class'],
+      'sedating_antihistamine',
+    );
+    expect(allDrugsById['journal_ghb']?['ddi_class'], 'alcohol_ghb');
+    expect(allDrugsById['journal_phenobarbital']?['ddi_class'], 'alcohol_ghb');
+
+    // Non-depressants / mild aids must never be tagged alcohol or alcohol_ghb
+    for (final nonDepId in [
+      'journal_nicotine',
+      'journal_melatonin',
+      'journal_propranolol',
+      'journal_flumazenil',
+      'journal_l_menthol',
+      'journal_atazanavir',
+    ]) {
+      final cls = allDrugsById[nonDepId]?['ddi_class'];
+      expect(cls, isNot('alcohol_ghb'), reason: '$nonDepId must not be alcohol_ghb');
+      expect(cls, isNot('alcohol'), reason: '$nonDepId must not be alcohol');
+    }
+
+    // Lithium + alcohol copy must stay isolated to alcohol, never lithium + valproate/trazodone
+    Map<String, dynamic>? findRule(String x, String y) {
+      for (final r in interactions) {
+        final a = r['a']?.toString();
+        final b = r['b']?.toString();
+        if ((a == x && b == y) || (a == y && b == x)) return r;
+      }
+      return null;
+    }
+
+    final liAlcohol = findRule('lithium', 'alcohol');
+    expect(liAlcohol, isNotNull);
+    expect(liAlcohol?['severity'], 'caution');
+    expect(liAlcohol?['zh_cn'].toString(), contains('饮酒'));
+
+    final liValproate = findRule('lithium', 'mood_stabilizer_anticonvulsant');
+    expect(liValproate, isNotNull);
+    expect(liValproate?['severity'], 'lowRisk');
+    expect(liValproate?['zh_cn'].toString(), isNot(contains('饮酒')));
+
+    final liTrazodone = findRule('lithium', 'sedating_antidepressant');
+    expect(liTrazodone, isNotNull);
+    expect(liTrazodone?['severity'], 'lowRisk');
+    expect(liTrazodone?['zh_cn'].toString(), isNot(contains('饮酒')));
   });
 
   test('all 2,970 drugs satisfy canonical model_type, routes, and PK parameter bounds', () {
@@ -182,7 +264,18 @@ void main() {
       }
     }
 
-    // Verify all DDI interactions have valid severities and 4-locale summaries
+    const validMechanisms = {
+      'cns_sedation',
+      'serotonin_toxicity',
+      'seizure_threshold',
+      'cardiovascular_stimulant',
+      'lithium_toxicity',
+      'metabolic_hepatic',
+      'psychedelic_modulation',
+      'other',
+    };
+
+    // Verify all DDI interactions have valid severities, mechanism, dose_weighted, and 4-locale summaries
     for (final assetPath in ValenceDrugAssets.ddiAssets) {
       final relPath = ValenceDrugAssets.relativePath(assetPath);
       final decoded = jsonDecode(File(relPath).readAsStringSync()) as Map<String, dynamic>;
@@ -190,6 +283,17 @@ void main() {
         final r = raw as Map<dynamic, dynamic>;
         final sev = r['severity']?.toString() ?? '';
         expect(validSeverities.contains(sev), isTrue, reason: 'Invalid severity "$sev" in $relPath');
+        final mech = r['mechanism']?.toString() ?? '';
+        expect(
+          validMechanisms.contains(mech),
+          isTrue,
+          reason: 'Invalid mechanism "$mech" for ${r['a']}+${r['b']} in $relPath',
+        );
+        expect(
+          r['dose_weighted'] is bool,
+          isTrue,
+          reason: 'Missing bool dose_weighted for ${r['a']}+${r['b']} in $relPath',
+        );
         for (final locKey in ['zh_cn', 'zh_tw', 'en', 'ja']) {
           expect(
             (r[locKey]?.toString().trim() ?? '').isNotEmpty,

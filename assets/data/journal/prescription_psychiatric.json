@@ -8,7 +8,7 @@
       "思樂康",
       "思乐康"
     ],
-    "category": "Depressant",
+    "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 383.5,
@@ -35,7 +35,7 @@
         "total_h": 16
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "antipsychotic",
     "journal_group": "prescription",
     "pd_mode": "acute_tolerance",
     "dosage_tiers": {
@@ -87,7 +87,7 @@
         "total_h": 11
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -129,7 +129,7 @@
         "total_h": 19
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -418,7 +418,7 @@
         "total_h": 4
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -434,7 +434,7 @@
     "drug_id": "journal_trazodone",
     "name": "Trazodone",
     "zh_name": "曲唑酮",
-    "category": "Depressant",
+    "category": "Antidepressant",
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 371.9,
@@ -458,7 +458,7 @@
         "total_h": 8
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -907,7 +907,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "prescription",
     "zh_name": "阿巴氯芬酯"
   },
@@ -1257,7 +1257,7 @@
       "ka": 1.4,
       "bioavailability": 0.98
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -1441,7 +1441,7 @@
       "ka": 1.4,
       "bioavailability": 0.8
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -1656,7 +1656,7 @@
         "total_h": 8
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -1730,7 +1730,7 @@
         "total_h": 6.5
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -1809,7 +1809,8 @@
       "danger": 1600,
       "max_daily": 1200,
       "source": "FDA DailyMed SPL (Tegretol)"
-    }
+    },
+    "ddi_class": "mood_stabilizer_anticonvulsant"
   },
   {
     "drug_id": "journal_gabapentin_enacarbil",
@@ -1838,7 +1839,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "prescription",
     "zh_name": "加巴喷丁酯",
     "dosage_tiers": {
@@ -1971,7 +1972,6 @@
         "total_h": 7
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -2062,7 +2062,6 @@
         "total_h": 5
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -2578,7 +2577,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "zh_name": "布瓦西坦",
     "dosage_tiers": {
@@ -2775,7 +2774,7 @@
   {
     "drug_id": "journal_carpipramine",
     "name": "Carpipramine",
-    "category": "Depressant",
+    "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
     "estimated_pk": true,
@@ -2794,7 +2793,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "antipsychotic",
     "journal_group": "prescription",
     "zh_name": "卡匹帕明"
   },
@@ -3011,7 +3010,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -3131,7 +3130,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -3429,7 +3427,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "zh_name": "醋酸艾司利卡西平",
     "dosage_tiers": {
@@ -3471,7 +3469,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -3504,7 +3502,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -3532,7 +3530,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "zh_name": "依替福辛"
   },
@@ -3563,7 +3560,8 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "zh_name": "依托哌酮"
+    "zh_name": "依托哌酮",
+    "ddi_class": "sedating_antidepressant"
   },
   {
     "drug_id": "journal_felbamate",
@@ -3594,7 +3592,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "zh_name": "非尔氨酯",
     "dosage_tiers": {
@@ -3707,7 +3705,7 @@
   {
     "drug_id": "journal_flupentixol_decanoate",
     "name": "Flupentixol decanoate",
-    "category": "Depressant",
+    "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 588.8,
@@ -3725,7 +3723,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "antipsychotic",
     "journal_group": "prescription",
     "zh_name": "癸酸氟哌噻吨"
   },
@@ -3880,7 +3878,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -4158,7 +4156,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -4196,7 +4194,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -4321,7 +4318,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -4608,7 +4605,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -4696,7 +4693,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -4796,7 +4793,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "prescription",
     "zh_name": "米罗巴林",
     "dosage_tiers": {
@@ -5075,7 +5072,7 @@
       "ka": 1.4,
       "bioavailability": 0.95
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -5180,7 +5177,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -5461,7 +5458,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -5494,7 +5491,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -5958,7 +5955,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -6076,7 +6072,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "zh_name": "卢非酰胺",
     "dosage_tiers": {
@@ -6190,7 +6186,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "prescription"
+    "journal_group": "prescription",
+    "ddi_class": "sedating_antidepressant"
   },
   {
     "drug_id": "journal_solriamfetol",
@@ -6263,7 +6260,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -6299,7 +6296,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "zh_name": "舒噻嗪",
     "dosage_tiers": {
@@ -6379,7 +6376,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -6413,7 +6409,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -6457,7 +6452,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -6648,7 +6642,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "zh_name": "噻加宾",
     "dosage_tiers": {
@@ -6891,7 +6885,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription"
   },
   {
@@ -6924,7 +6918,7 @@
       "ka": 1.4,
       "bioavailability": 0.95
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -6968,7 +6962,7 @@
       "ka": 1.4,
       "bioavailability": 0.95
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -7037,7 +7031,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -7156,7 +7150,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",

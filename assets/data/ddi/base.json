@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "journal_only_classes": [],
   "classes": [
     {
@@ -11,12 +11,20 @@
       "examples": "雌二醇 · 睾酮 · 醋酸环丙孕酮 · 螺内酯"
     },
     {
+      "id": "alcohol",
+      "zh_cn": "酒精 (乙醇)",
+      "zh_tw": "酒精 (乙醇)",
+      "en": "Alcohol (Ethanol)",
+      "ja": "アルコール (エタノール)",
+      "examples": "乙醇 · 啤酒 · 葡萄酒 · 烈酒"
+    },
+    {
       "id": "alcohol_ghb",
-      "zh_cn": "酒精 / GHB / 中枢抑制剂",
-      "zh_tw": "酒精 / GHB / 中樞抑制劑",
-      "en": "Alcohol / GHB / Depressants",
-      "ja": "アルコール / GHB / 中枢抑制薬",
-      "examples": "乙醇 · GHB · GBL · 普瑞巴林"
+      "zh_cn": "GHB / 巴比妥 / 强中枢抑制剂",
+      "zh_tw": "GHB / 巴比妥 / 強中樞抑制劑",
+      "en": "GHB / Barbiturates / Strong Depressants",
+      "ja": "GHB / バルビツール酸系 / 強中枢抑制薬",
+      "examples": "GHB · GBL · 1,4-BDO · 苯巴比妥 · 水合氯醛 · 丙泊酚"
     },
     {
       "id": "benzodiazepine",
@@ -28,11 +36,19 @@
     },
     {
       "id": "ssri",
-      "zh_cn": "SSRI / 血清素能抗抑郁药",
-      "zh_tw": "SSRI / 血清素能抗抑鬱藥",
+      "zh_cn": "SSRI / SNRI 抗抑郁药",
+      "zh_tw": "SSRI / SNRI 抗抑鬱藥",
       "en": "SSRIs / SNRIs",
       "ja": "SSRI / SNRI 抗うつ薬",
       "examples": "氟西汀 · 舍曲林 · 艾司西酞普兰 · 文拉法辛"
+    },
+    {
+      "id": "sedating_antidepressant",
+      "zh_cn": "镇静性抗抑郁药 (SARI / NaSSA)",
+      "zh_tw": "鎮靜性抗抑鬱藥 (SARI / NaSSA)",
+      "en": "Sedating Antidepressants (SARI / NaSSA)",
+      "ja": "鎮静系抗うつ薬 (SARI / NaSSA)",
+      "examples": "曲唑酮 · 米氮平 · 奈法唑酮 · 米安色林"
     },
     {
       "id": "maoi",
@@ -59,23 +75,68 @@
       "examples": "碳酸锂 · 锂盐制剂"
     },
     {
+      "id": "mood_stabilizer_anticonvulsant",
+      "zh_cn": "抗癫痫 / 心境稳定剂",
+      "zh_tw": "抗癲癇 / 心境穩定劑",
+      "en": "Anticonvulsants / Mood Stabilizers",
+      "ja": "抗てんかん薬 / 気分安定薬",
+      "examples": "丙戊酸钠 · 拉莫三嗪 · 卡马西平 · 奥卡西平 · 托吡酯"
+    },
+    {
+      "id": "gabapentinoid",
+      "zh_cn": "加巴喷丁类 / GABA-B 激动剂",
+      "zh_tw": "加巴噴丁類 / GABA-B 激動劑",
+      "en": "Gabapentinoids / GABA-B Agonists",
+      "ja": "ガバペンチノイド / GABA-B 作動薬",
+      "examples": "普瑞巴林 · 加巴喷丁 · 巴氯芬 · 菲尼布特"
+    },
+    {
+      "id": "sedating_antihistamine",
+      "zh_cn": "镇静抗组胺 / 中枢肌松药",
+      "zh_tw": "鎮靜抗組胺 / 中樞肌鬆藥",
+      "en": "Sedating Antihistamines / Muscle Relaxants",
+      "ja": "鎮静性抗ヒスタミン薬 / 中枢性筋弛緩薬",
+      "examples": "苯海拉明 · 异丙嗪 · 羟嗪 · 多西拉敏 · 替扎尼定"
+    },
+    {
       "id": "antipsychotic",
       "zh_cn": "抗精神病药 (D2 拮抗/部分激动)",
       "zh_tw": "抗精神病藥 (D2 拮抗/部分激動)",
       "en": "Antipsychotics",
       "ja": "抗精神病薬",
-      "examples": "利培酮 · 奥氮平 · 阿立哌唑 · 氯氮平 · 氟哌啶醇"
+      "examples": "利培酮 · 奥氮平 · 喹硫平 · 阿立哌唑 · 氯氮平 · 氟哌啶醇"
     }
   ],
   "interactions": [
     {
       "a": "benzodiazepine",
+      "b": "alcohol",
+      "severity": "danger",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "high_lethality_pair": true,
+      "zh_cn": "苯二氮䓬与酒精协同增强 GABA-A 抑制，易引发断片、共济失调、呼吸抑制与意识丧失。",
+      "zh_tw": "苯二氮䓬與酒精協同增強 GABA-A 抑制，易引發斷片、共濟失調、呼吸抑制與意識喪失。",
+      "en": "Benzodiazepines and alcohol synergistically enhance GABA-A inhibition, risking blackouts, ataxia, and respiratory depression.",
+      "ja": "ベンゾジアゼピンとアルコールの相乗的な GABA-A 抑制により、記憶欠損・運動失調・呼吸抑制の危険が高まります。",
+      "sources": [
+        "FDA Prescribing Information: Benzodiazepines & Alcohol",
+        "Stockley's Drug Interactions",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "benzodiazepine",
       "b": "alcohol_ghb",
       "severity": "danger",
-      "zh_cn": "GABA 能抑制叠加可引发断片、呼吸抑制与不可预测昏迷。",
-      "zh_tw": "GABA 能抑制疊加可引發斷片、呼吸抑制與不可預測昏迷。",
-      "en": "Synergistic GABAergic sedation leading to blackouts, respiratory depression, and coma.",
-      "ja": "GABA 作動性鎮静が重なり、記憶欠損・呼吸抑制・予測不能な昏睡を引き起こす恐れがあります。",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "high_lethality_pair": true,
+      "zh_cn": "GABA 能强抑制叠加可引发断片、呼吸抑制与不可预测昏迷。",
+      "zh_tw": "GABA 能強抑制疊加可引發斷片、呼吸抑制與不可預測昏迷。",
+      "en": "Synergistic potent GABAergic sedation leading to blackouts, respiratory depression, and coma.",
+      "ja": "強い GABA 作動性鎮静が重なり、記憶欠損・呼吸抑制・予測不能な昏睡を引き起こす恐れがあります。",
       "sources": [
         "FDA Prescribing Information: Benzodiazepines & CNS Depressants",
         "Stockley's Drug Interactions",
@@ -84,9 +145,45 @@
       "reviewed_at": "2026-12"
     },
     {
+      "a": "alcohol",
+      "b": "alcohol_ghb",
+      "severity": "danger",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "high_lethality_pair": true,
+      "zh_cn": "酒精与 GHB / 巴比妥类等强抑制剂联用极易导致深度昏迷、呕吐误吸与致命呼吸抑制。",
+      "zh_tw": "酒精與 GHB / 巴比妥類等強抑制劑聯用極易導致深度昏迷、嘔吐誤吸與致命呼吸抑制。",
+      "en": "Alcohol combined with GHB, barbiturates, or strong depressants carries extreme risk of coma, aspiration, and fatal respiratory arrest.",
+      "ja": "アルコールと GHB・バルビツール酸系など強い抑制薬の併用は、昏睡・誤嚥・致死的呼吸停止の危険が極めて高いです。",
+      "sources": [
+        "FDA Prescribing Information: Barbiturates & Sodium Oxybate (Alcohol Contraindication)",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "gabapentinoid",
+      "b": "alcohol_ghb",
+      "severity": "danger",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "high_lethality_pair": true,
+      "zh_cn": "加巴喷丁类 / GABA-B 激动剂与 GHB、巴比妥等强抑制剂联用会显著加重呼吸抑制与昏迷风险。",
+      "zh_tw": "加巴噴丁類 / GABA-B 激動劑與 GHB、巴比妥等強抑制劑聯用會顯著加重呼吸抑制與昏迷風險。",
+      "en": "Gabapentinoids or GABA-B agonists with GHB/barbiturates markedly heighten CNS and respiratory depression risk.",
+      "ja": "ガバペンチノイド／GABA-B 作動薬と GHB・バルビツール酸系の併用は呼吸抑制や昏睡のリスクを著しく高めます。",
+      "sources": [
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
       "a": "ssri",
       "b": "maoi",
       "severity": "danger",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
       "zh_cn": "禁忌联用：极易诱发致命性血清素综合征（高热、震颤、高血压危象与意识障碍）。",
       "zh_tw": "禁忌聯用：極易誘發致命性血清素症候群（高熱、震顫、高血壓危象與意識障礙）。",
       "en": "Contraindicated: severe risk of fatal serotonin syndrome (hyperthermia, tremor, hypertensive crisis).",
@@ -99,9 +196,170 @@
       "reviewed_at": "2026-12"
     },
     {
+      "a": "sedating_antidepressant",
+      "b": "maoi",
+      "severity": "danger",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "禁忌联用：曲唑酮 / 米氮平等抗抑郁药与 MAOI 合用可诱发严重血清素综合征与血压异常。",
+      "zh_tw": "禁忌聯用：曲唑酮 / 米氮平等抗抑鬱藥與 MAOI 合用可誘發嚴重血清素症候群與血壓異常。",
+      "en": "Contraindicated: combining trazodone or mirtazapine with MAOIs risks severe serotonin syndrome and hypertensive reactions.",
+      "ja": "併用禁忌：トラゾドンやミルタザピンと MAOI の併用は重篤なセロトニン症候群や血圧異常の危険があります。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Mirtazapine MAOI Contraindication",
+        "Boyer & Shannon, N Engl J Med 2005"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "饮酒会加重抗精神病药引起的嗜睡、体位性低血压与运动协调障碍，建议避免饮酒。",
+      "zh_tw": "飲酒會加重抗精神病藥引起的嗜睡、體位性低血壓與運動協調障礙，建議避免飲酒。",
+      "en": "Alcohol compounds antipsychotic sedation, orthostatic hypotension, and impaired motor coordination.",
+      "ja": "飲酒は抗精神病薬による眠気・起立性低血圧・運動協調障害を強めるため避けてください。",
+      "sources": [
+        "FDA Prescribing Information: Atypical & Typical Antipsychotics",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "与强中枢抑制剂联用会加重深度镇静、体位性低血压与呼吸抑制风险。",
+      "zh_tw": "與強中樞抑制劑聯用會加重深度鎮靜、體位性低血壓與呼吸抑制風險。",
+      "en": "Compounding heavy sedation, orthostatic hypotension, and respiratory depression with potent depressants.",
+      "ja": "強い中枢抑制薬との併用により深い鎮静・起立性低血圧・呼吸抑制のリスクが高まります。",
+      "sources": [
+        "FDA Prescribing Information: Atypical & Typical Antipsychotics",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "饮酒会加重丙戊酸/抗癫痫药的中枢镇静与肝脏代谢负担，并可能诱发情绪或发作波动。",
+      "zh_tw": "飲酒會加重丙戊酸／抗癲癇藥的中樞鎮靜與肝臟代謝負擔，並可能誘發情緒或發作波動。",
+      "en": "Alcohol intensifies sedation and hepatic load with valproate/anticonvulsants and can destabilize mood or seizure control.",
+      "ja": "飲酒はバルプロ酸や抗てんかん薬の鎮静・肝負荷を増やし、気分や発作の安定性を損ねる恐れがあります。",
+      "sources": [
+        "FDA Prescribing Information: Valproate / Carbamazepine / Lamotrigine",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "与强中枢抑制剂联用可明显加重嗜睡、共济失调与呼吸抑制风险。",
+      "zh_tw": "與強中樞抑制劑聯用可明顯加重嗜睡、共濟失調與呼吸抑制風險。",
+      "en": "Potent depressants substantially heighten sedation, ataxia, and respiratory depression with anticonvulsants.",
+      "ja": "強い中枢抑制薬との併用で眠気・運動失調・呼吸抑制のリスクが大きく増します。",
+      "sources": [
+        "FDA Prescribing Information: CNS Depressant Precautions",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "sedating_antidepressant",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "镇静性抗抑郁药（如曲唑酮/米氮平）与强中枢抑制剂叠加会加重深度镇静与体位性低血压。",
+      "zh_tw": "鎮靜性抗抑鬱藥（如曲唑酮／米氮平）與強中樞抑制劑疊加會加重深度鎮靜與體位性低血壓。",
+      "en": "Sedating antidepressants with potent CNS depressants compound heavy sedation and orthostatic hypotension.",
+      "ja": "鎮静系抗うつ薬と強い中枢抑制薬の併用は深い鎮静と起立性低血圧を強めます。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Mirtazapine",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "gabapentinoid",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "加巴喷丁类 / 巴氯芬与酒精叠加会明显加重头晕、共济失调与呼吸抑制风险。",
+      "zh_tw": "加巴噴丁類 / 巴氯芬與酒精疊加會明顯加重頭暈、共濟失調與呼吸抑制風險。",
+      "en": "Gabapentinoids or baclofen with alcohol markedly worsen dizziness, ataxia, and respiratory depression risk.",
+      "ja": "ガバペンチノイド／バクロフェンと飲酒の併用はめまい・運動失調・呼吸抑制のリスクを高めます。",
+      "sources": [
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "sedating_antihistamine",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "镇静抗组胺/肌松药与强中枢抑制剂叠加会加重意识模糊、嗜睡与低通气风险。",
+      "zh_tw": "鎮靜抗組胺／肌鬆藥與強中樞抑制劑疊加會加重意識模糊、嗜睡與低通氣風險。",
+      "en": "Sedating antihistamines or muscle relaxants with potent depressants worsen heavy sedation and confusion.",
+      "ja": "鎮静性抗ヒスタミン薬・筋弛緩薬と強い抑制薬の併用は意識混濁や強い鎮静を招きます。",
+      "sources": [
+        "Stockley's Drug Interactions (CNS Depressants & Antihistamines)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lithium",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "lithium_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "饮酒引起的脱水与电解质波动可能升高血锂浓度并加重中枢镇静，建议避免或严格限制饮酒。",
+      "zh_tw": "飲酒引起的脫水與電解質波動可能升高血鋰濃度並加重中樞鎮靜，建議避免或嚴格限制飲酒。",
+      "en": "Alcohol-induced dehydration can elevate serum lithium levels and compound CNS sedation.",
+      "ja": "飲酒による脱水と電解質変動が血中リチウム濃度を上昇させ、中枢鎮静を強めることがあります。",
+      "sources": [
+        "FDA Prescribing Information: Lithium Carbonate",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lithium",
+      "b": "caffeine",
+      "severity": "caution",
+      "mechanism": "lithium_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "咖啡因可增加锂盐经肾尿排泄并降低血锂浓度；若突然大幅减少或停用咖啡因，则可能反向升高血锂水平。",
+      "zh_tw": "咖啡因可增加鋰鹽經腎尿排泄並降低血鋰濃度；若突然大幅減少或停用咖啡因，則可能反向升高血鋰水平。",
+      "en": "Caffeine increases renal lithium excretion and can lower serum levels; abrupt caffeine cessation may rebound serum lithium upward.",
+      "ja": "カフェインはリチウムの腎排泄を促進して血中濃度を低下させる一方、急な中断により血中リチウム濃度が上昇することがあります。",
+      "sources": [
+        "Chinese Pharmacopoeia 2025 / Lithium Carbonate Sustained-Release Package Insert",
+        "Stockley's Drug Interactions (Lithium & Xanthines)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
       "a": "caffeine",
       "b": "maoi",
       "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": false,
       "zh_cn": "叠加交感兴奋与升压反应，可能引起心悸、焦虑与血压升高。",
       "zh_tw": "疊加交感興奮與升壓反應，可能引起心悸、焦慮與血壓升高。",
       "en": "Additive sympathetic stimulation and pressor response; may elevate blood pressure and heart rate.",
@@ -114,8 +372,10 @@
     },
     {
       "a": "hrt_endocrine",
-      "b": "alcohol_ghb",
+      "b": "alcohol",
       "severity": "caution",
+      "mechanism": "metabolic_hepatic",
+      "dose_weighted": false,
       "zh_cn": "长期或过量饮酒增加口服雌激素/抗雄药物的肝脏首过代谢负担。",
       "zh_tw": "長期或過量飲酒增加口服雌激素/抗雄藥物的肝臟首過代謝負擔。",
       "en": "Heavy alcohol increases hepatic workload alongside oral estrogens or antiandrogens.",
@@ -127,9 +387,289 @@
       "reviewed_at": "2026-12"
     },
     {
+      "a": "antipsychotic",
+      "b": "maoi",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": false,
+      "zh_cn": "可能加重体位性低血压、镇静与锥体外系反应，联用需严格遵医嘱监测。",
+      "zh_tw": "可能加重體位性低血壓、鎮靜與錐體外系反應，聯用需嚴格遵醫囑監測。",
+      "en": "May intensify orthostatic hypotension, sedation, and extrapyramidal effects; monitor carefully.",
+      "ja": "起立性低血圧・鎮静・錐体外路症状が増強されることがあり、慎重な観察が必要です。",
+      "sources": [
+        "Stockley's Drug Interactions (Antipsychotics & MAOIs)",
+        "FDA Prescribing Information: MAOIs"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "benzodiazepine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "常规处方剂量下可能轻中度叠加嗜睡与体位性低血压；高剂量或联用氯氮平时需留意呼吸与循环状态。",
+      "zh_tw": "常規處方劑量下可能輕中度疊加嗜睡與體位性低血壓；高劑量或聯用氯氮平時需留意呼吸與循環狀態。",
+      "en": "Additive drowsiness and orthostatic hypotension; generally manageable at routine doses, monitor closely with clozapine or high doses.",
+      "ja": "眠気や起立性低血圧が重なることがあります。通常用量では管理可能ですが、クロザピンや高用量時は特に留意してください。",
+      "sources": [
+        "FDA Prescribing Information: Antipsychotics & Benzodiazepines",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "mood_stabilizer_anticonvulsant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "临床常用双相联合方案；常规剂量下主要留意嗜睡、头晕或体位性低血压，按医嘱复查血药浓度与肝功。",
+      "zh_tw": "臨床常用雙相聯合方案；常規劑量下主要留意嗜睡、頭暈或體位性低血壓，按醫囑複查血藥濃度與肝功。",
+      "en": "Common clinical bipolar regimen; watch for mild-to-moderate drowsiness or orthostatic dizziness and follow routine lab monitoring.",
+      "ja": "双極性障害で一般的な併用です。通常用量では眠気・ふらつきに留意し、定期的な血中濃度・肝機能検査を行ってください。",
+      "sources": [
+        "CANMAT / ISBD Bipolar Disorder Guidelines",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "抗精神病药与曲唑酮/米氮平在 α1/H1 拮抗上叠加，常规剂量下请留意嗜睡与起身时的体位性低血压。",
+      "zh_tw": "抗精神病藥與曲唑酮／米氮平在 α1/H1 拮抗上疊加，常規劑量下請留意嗜睡與起身時的體位性低血壓。",
+      "en": "Additive H1/alpha-1 antagonism with trazodone or mirtazapine; watch for drowsiness and orthostatic dizziness when standing.",
+      "ja": "H1・α1 遮断作用が重なるため、通常用量でも眠気や起立時のふらつきに留意してください。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Atypical Antipsychotics",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能轻中度叠加嗜睡、头晕或平衡感下降，高剂量时请避免驾驶或饮酒。",
+      "zh_tw": "可能輕中度疊加嗜睡、頭暈或平衡感下降，高劑量時請避免駕駛或飲酒。",
+      "en": "May add drowsiness, dizziness, or mild balance impairment; avoid alcohol or driving at higher doses.",
+      "ja": "眠気・めまい・ふらつきが重なることがあります。高用量時は運転や飲酒を避けてください。",
+      "sources": [
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "antipsychotic",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "抗组胺/抗胆碱及镇静作用叠加，易引起嗜睡、口干或起立头晕。",
+      "zh_tw": "抗組胺／抗膽鹼及鎮靜作用疊加，易引起嗜睡、口乾或起立頭暈。",
+      "en": "Additive antihistaminergic/anticholinergic sedation, dry mouth, and orthostatic dizziness.",
+      "ja": "抗ヒスタミン・抗コリン作用と鎮静が重なり、眠気や口渇・立ちくらみが出やすくなります。",
+      "sources": [
+        "Stockley's Drug Interactions (Antipsychotics & Antihistamines)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "benzodiazepine",
+      "b": "mood_stabilizer_anticonvulsant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "常规处方剂量下可能轻度叠加嗜睡或头晕，请注意起夜安全与避免饮酒；切勿擅自停用处方药。",
+      "zh_tw": "常規處方劑量下可能輕度疊加嗜睡或頭暈，請注意起夜安全與避免飲酒；切勿擅自停用處方藥。",
+      "en": "Mild additive drowsiness or dizziness at prescribed doses; avoid alcohol and do not stop prescribed doses abruptly.",
+      "ja": "処方用量では軽度の眠気やめまいが重なることがあります。飲酒を避け、自己判断で中止しないでください。",
+      "sources": [
+        "FDA Prescribing Information: Valproate & Benzodiazepines",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "benzodiazepine",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "睡前常规低剂量联用（如小剂量曲唑酮/米氮平 + 苯二氮䓬）常见轻中度嗜睡与体位性低血压，请避免饮酒并留意次日晨起清醒度。",
+      "zh_tw": "睡前常規低劑量聯用（如小劑量曲唑酮／米氮平 + 苯二氮䓬）常見輕中度嗜睡與體位性低血壓，請避免飲酒並留意次日晨起清醒度。",
+      "en": "Bedtime combination (e.g. low-dose trazodone/mirtazapine + benzodiazepine) adds drowsiness and orthostatic dizziness; avoid alcohol and check next-morning alertness.",
+      "ja": "就寝前の併用では眠気や起立性低血圧が重なりやすくなります。飲酒を避け、翌朝の眠気にも留意してください。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Benzodiazepines",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "benzodiazepine",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "镇静与共济失调叠加；常规剂量下留意嗜睡与头晕，大剂量联用会显著增加呼吸抑制风险。",
+      "zh_tw": "鎮靜與共濟失調疊加；常規劑量下留意嗜睡與頭暈，大劑量聯用會顯著增加呼吸抑制風險。",
+      "en": "Additive sedation and dizziness; manageable at low prescribed doses, but higher doses elevate respiratory depression risk.",
+      "ja": "鎮静とふらつきが重なります。通常用量では眠気に留意し、高用量併用は呼吸抑制リスクが増すため避けてください。",
+      "sources": [
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "benzodiazepine",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "叠加嗜睡、反应变慢与头晕，睡前联用后次日驾驶需留意残留困倦。",
+      "zh_tw": "疊加嗜睡、反應變慢與頭暈，睡前聯用後次日駕駛需留意殘留睏倦。",
+      "en": "Additive drowsiness and slowed reaction time; watch for next-day grogginess before driving.",
+      "ja": "眠気や反応速度の低下が重なります。翌日の運転や危険作業時の残存眠気に注意してください。",
+      "sources": [
+        "Stockley's Drug Interactions (Benzodiazepines & Sedating Antihistamines)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "常规处方剂量下多可耐受，主要留意轻度嗜睡或体位性低血压；避免叠加酒精。",
+      "zh_tw": "常規處方劑量下多可耐受，主要留意輕度嗜睡或體位性低血壓；避免疊加酒精。",
+      "en": "Usually well tolerated at prescribed doses; watch for mild drowsiness or orthostatic dizziness and avoid alcohol.",
+      "ja": "通常用量では概ね忍容良好ですが、軽度の眠気や立ちくらみに留意し飲酒を避けてください。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Valproate",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能轻度叠加头晕、困倦与步态不稳，调量期间留意体感变化。",
+      "zh_tw": "可能輕度疊加頭暈、睏倦與步態不穩，調量期間留意體感變化。",
+      "en": "May mildly compound dizziness, drowsiness, or unsteadiness during titration.",
+      "ja": "めまいや眠気・ふらつきが軽度に重なることがあるため、用量調整中は体調変化に留意してください。",
+      "sources": [
+        "Stockley's Drug Interactions (Anticonvulsants & Gabapentinoids)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能叠加嗜睡与注意力下降，避免高剂量同服或驾车。",
+      "zh_tw": "可能疊加嗜睡與注意力下降，避免高劑量同服或駕車。",
+      "en": "Additive drowsiness and reduced alertness; avoid driving if sedated.",
+      "ja": "眠気や注意力の低下が重なることがあるため、眠気がある時の運転は避けてください。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "sedating_antidepressant",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "饮酒会加重曲唑酮/米氮平引起的嗜睡、头晕与体位性低血压。",
+      "zh_tw": "飲酒會加重曲唑酮／米氮平引起的嗜睡、頭暈與體位性低血壓。",
+      "en": "Alcohol intensifies drowsiness, dizziness, and orthostatic hypotension from trazodone or mirtazapine.",
+      "ja": "飲酒はトラゾドンやミルタザピンによる眠気・めまい・起立性低血圧を強めます。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Mirtazapine"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "sedating_antidepressant",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "轻中度叠加嗜睡、头晕与起立时血压波动，建议起身放缓并避免饮酒。",
+      "zh_tw": "輕中度疊加嗜睡、頭暈與起立時血壓波動，建議起身放緩並避免飲酒。",
+      "en": "Additive drowsiness, dizziness, and orthostatic lightheadedness; rise slowly and avoid alcohol.",
+      "ja": "眠気・めまい・起立時のふらつきが重なりやすいため、ゆっくり立ち上がり飲酒は避けてください。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "sedating_antidepressant",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "H1 拮抗镇静作用叠加，易引起明显困倦、口干与起立头晕。",
+      "zh_tw": "H1 拮抗鎮靜作用疊加，易引起明顯睏倦、口乾與起立頭暈。",
+      "en": "Additive H1-mediated drowsiness, dry mouth, and orthostatic lightheadedness.",
+      "ja": "H1 遮断による眠気や口渇・立ちくらみが重なりやすくなります。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "gabapentinoid",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "叠加头晕与嗜睡，注意平衡感并避免驾车或饮酒。",
+      "zh_tw": "疊加頭暈與嗜睡，注意平衡感並避免駕車或飲酒。",
+      "en": "Additive dizziness and drowsiness; avoid driving or alcohol.",
+      "ja": "めまいと眠気が重なるため、運転や飲酒は控えてください。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "sedating_antihistamine",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "饮酒会加重第一代抗组胺/肌松药的困倦、注意力下降与协调障碍。",
+      "zh_tw": "飲酒會加重第一代抗組胺／肌鬆藥的睏倦、注意力下降與協調障礙。",
+      "en": "Alcohol intensifies sedation and motor impairment from first-generation antihistamines or muscle relaxants.",
+      "ja": "飲酒により抗ヒスタミン薬や筋弛緩薬の眠気・集中力低下が強まります。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
       "a": "benzodiazepine",
       "b": "caffeine",
       "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": false,
       "zh_cn": "咖啡因可部分拮抗苯二氮䓬的镇静嗜睡效果，注意避免因清醒感而误判药效后重复补服。",
       "zh_tw": "咖啡因可部分拮抗苯二氮䓬的鎮靜嗜睡效果，注意避免因清醒感而誤判藥效後重複補服。",
       "en": "Caffeine may partially mask benzodiazepine sedation; avoid re-dosing due to perceived alertness.",
@@ -144,6 +684,8 @@
       "a": "hrt_endocrine",
       "b": "caffeine",
       "severity": "lowRisk",
+      "mechanism": "metabolic_hepatic",
+      "dose_weighted": false,
       "zh_cn": "雌激素可轻度抑制 CYP1A2 代谢，可能略微延长咖啡因在体内的停留时间。",
       "zh_tw": "雌激素可輕度抑制 CYP1A2 代謝，可能略微延長咖啡因在體內的停留時間。",
       "en": "Estrogens mildly inhibit CYP1A2 and may slightly prolong caffeine clearance.",
@@ -156,71 +698,33 @@
     },
     {
       "a": "lithium",
-      "b": "alcohol_ghb",
-      "severity": "caution",
-      "zh_cn": "饮酒引起的脱水与电解质波动可能升高血锂浓度并加重中枢镇静。",
-      "zh_tw": "飲酒引起的脫水與電解質波動可能升高血鋰濃度並加重中樞鎮靜。",
-      "en": "Alcohol-induced dehydration can elevate serum lithium levels and compound CNS sedation.",
-      "ja": "飲酒による脱水と電解質変動が血中リチウム濃度を上昇させ、中枢鎮静を強めることがあります。",
+      "b": "mood_stabilizer_anticonvulsant",
+      "severity": "lowRisk",
+      "mechanism": "lithium_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "双相情感障碍常用联合心境稳定方案；常规剂量下通常耐受良好，按医嘱定期监测血锂浓度、丙戊酸血药浓度、肝功与震颤表现即可。",
+      "zh_tw": "雙相情感障礙常用聯合心境穩定方案；常規劑量下通常耐受良好，按醫囑定期監測血鋰濃度、丙戊酸血藥濃度、肝功與震顫表現即可。",
+      "en": "Standard bipolar combination therapy; generally well tolerated with routine lithium/valproate serum levels, liver function, and tremor monitoring.",
+      "ja": "双極性障害で一般的な気分安定薬の併用です。定期的な血中リチウム・バルプロ酸濃度や肝機能・振戦の経過観察を行ってください。",
       "sources": [
-        "FDA Prescribing Information: Lithium Carbonate",
+        "CANMAT / ISBD Bipolar Disorder Guidelines",
         "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology"
       ],
       "reviewed_at": "2026-12"
     },
     {
       "a": "lithium",
-      "b": "caffeine",
-      "severity": "caution",
-      "zh_cn": "咖啡因可增加锂盐经肾尿排泄并降低血锂浓度；若突然大幅减少或停用咖啡因，则可能反向升高血锂水平。",
-      "zh_tw": "咖啡因可增加鋰鹽經腎尿排泄並降低血鋰濃度；若突然大幅減少或停用咖啡因，則可能反向升高血鋰水平。",
-      "en": "Caffeine increases renal lithium excretion and can lower serum levels; abrupt caffeine cessation may rebound serum lithium upward.",
-      "ja": "カフェインはリチウムの腎排泄を促進して血中濃度を低下させる一方、急な中断により血中リチウム濃度が上昇することがあります。",
+      "b": "sedating_antidepressant",
+      "severity": "lowRisk",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "常规低剂量联用（如小剂量曲唑酮睡前助眠）多耐受良好；高剂量或调整方案时留意嗜睡或罕见血清素能反应。",
+      "zh_tw": "常規低劑量聯用（如小劑量曲唑酮睡前助眠）多耐受良好；高劑量或調整方案時留意嗜睡或罕見血清素能反應。",
+      "en": "Routine low-dose combination (e.g. bedtime trazodone for sleep) is typically well tolerated; watch for drowsiness or rare serotonergic symptoms at higher doses.",
+      "ja": "就寝前の低用量トラゾドン等の併用は通常忍容良好です。高用量時や増量時は眠気や稀なセロトニン症状に留意してください。",
       "sources": [
-        "Chinese Pharmacopoeia 2025 / Lithium Carbonate Sustained-Release Package Insert",
-        "Stockley's Drug Interactions (Lithium & Xanthines)"
-      ],
-      "reviewed_at": "2026-12"
-    },
-    {
-      "a": "antipsychotic",
-      "b": "alcohol_ghb",
-      "severity": "unsafe",
-      "zh_cn": "加重深度镇静、体位性低血压、运动障碍与呼吸抑制风险。",
-      "zh_tw": "加重深度鎮靜、體位性低血壓、運動障礙與呼吸抑制風險。",
-      "en": "Compounding heavy sedation, hypotension, impaired motor control, and respiratory depression.",
-      "ja": "強い鎮静・低血圧・運動障害・呼吸抑制のリスクが増大します。",
-      "sources": [
-        "FDA Prescribing Information: Atypical & Typical Antipsychotics",
-        "Stockley's Drug Interactions"
-      ],
-      "reviewed_at": "2026-12"
-    },
-    {
-      "a": "antipsychotic",
-      "b": "benzodiazepine",
-      "severity": "caution",
-      "zh_cn": "镇静与低血压叠加；氯氮平或高剂量抗精神病药合并苯二氮䓬需特别留意呼吸与循环监测。",
-      "zh_tw": "鎮靜與低血壓疊加；氯氮平或高劑量抗精神病藥合併苯二氮䓬需特別留意呼吸與循環監測。",
-      "en": "Additive sedation and hypotension; monitor closely with clozapine or high-dose regimens.",
-      "ja": "鎮静と低血圧が重なります。クロザピンや高用量併用時は呼吸・循環状態に特に注意してください。",
-      "sources": [
-        "FDA Boxed Warning / Clozapine & Olanzapine CNS/Cardiorespiratory Precautions",
-        "Stockley's Drug Interactions"
-      ],
-      "reviewed_at": "2026-12"
-    },
-    {
-      "a": "antipsychotic",
-      "b": "maoi",
-      "severity": "caution",
-      "zh_cn": "可能加重体位性低血压、镇静与锥体外系反应，联用需严格遵医嘱监测。",
-      "zh_tw": "可能加重體位性低血壓、鎮靜與錐體外系反應，聯用需嚴格遵醫囑監測。",
-      "en": "May intensify orthostatic hypotension, sedation, and extrapyramidal effects; monitor carefully.",
-      "ja": "起立性低血圧・鎮静・錐体外路症状が増強されることがあり、慎重な観察が必要です。",
-      "sources": [
-        "Stockley's Drug Interactions (Antipsychotics & MAOIs)",
-        "FDA Prescribing Information: MAOIs"
+        "Stockley's Drug Interactions (Lithium & Antidepressants)",
+        "FDA Prescribing Information: Trazodone"
       ],
       "reviewed_at": "2026-12"
     }

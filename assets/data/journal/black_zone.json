@@ -792,7 +792,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone"
   },
   {
@@ -2093,7 +2093,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -4711,7 +4710,6 @@
         "total_h": 8
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone",
     "dosage_tiers": {
       "unit": "mg",
@@ -4795,7 +4793,7 @@
         "total_h": 42.5
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
     "dosage_tiers": {
       "unit": "mg",
@@ -4842,7 +4840,7 @@
         "total_h": 13
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone",
     "dosage_tiers": {
       "unit": "g",
@@ -5068,7 +5066,7 @@
         "total_h": 7
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone",
     "zh_name": "氟菲尼布特",
     "dosage_tiers": {
@@ -6066,7 +6064,6 @@
         "comeup_h": 1.5
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -6553,7 +6550,7 @@
         "total_h": 7
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
     "zh_name": "利马扎封",
     "dosage_tiers": {
@@ -7681,7 +7678,7 @@
         "total_h": 10
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone",
     "zh_name": "氟菲尼布特 (F-Phenibut)",
     "dosage_tiers": {
@@ -8371,7 +8368,6 @@
         "total_h": 3
       }
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone",
     "dosage_tiers": {
       "unit": "mg",
@@ -8621,7 +8617,7 @@
         "total_h": 12
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone",
     "dosage_tiers": {
       "unit": "mg",
@@ -10174,7 +10170,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone",
     "zh_name": "帕戈克隆"
   },
@@ -10248,7 +10244,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone"
   },
   {
@@ -10450,7 +10446,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -10591,7 +10586,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -10674,7 +10668,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -11747,7 +11741,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -12906,7 +12899,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -13303,7 +13295,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -13489,7 +13480,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -13842,7 +13833,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -13919,7 +13909,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -14199,7 +14189,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "opioid",
     "journal_group": "black_zone"
   },
   {
@@ -14280,7 +14270,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -14434,7 +14423,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -14737,7 +14726,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -14844,7 +14832,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "cannabis",
     "journal_group": "black_zone"
   },
   {
@@ -14930,7 +14918,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -14955,7 +14942,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -15144,7 +15130,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -15222,7 +15208,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone"
   },
   {
@@ -15277,7 +15263,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -15650,7 +15635,7 @@
     "aliases": [
       "CGS-13429"
     ],
-    "category": "Depressant",
+    "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 296.37,
@@ -15668,7 +15653,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "antipsychotic",
     "journal_group": "black_zone"
   },
   {
@@ -15753,7 +15738,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "black_zone"
   },
   {
@@ -15836,7 +15821,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -16150,7 +16134,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -16362,7 +16345,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -16390,7 +16372,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -16525,7 +16506,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -16707,7 +16688,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -16868,7 +16849,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -17008,7 +16988,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone",
     "zh_name": "毕兹 (BZ/奎宁环酯)"
   },
@@ -17119,7 +17098,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -17256,7 +17235,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -17313,7 +17292,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "black_zone"
   },
   {
@@ -17652,7 +17631,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -17819,7 +17797,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -18634,7 +18612,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -18659,7 +18636,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -19479,7 +19455,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -19777,7 +19752,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -20065,7 +20039,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -20382,7 +20355,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -20599,7 +20571,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -20759,7 +20731,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -20956,7 +20928,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -21381,7 +21352,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -21431,7 +21401,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -21588,7 +21557,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -22121,7 +22089,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -22232,7 +22199,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "black_zone"
   },
   {
@@ -22313,7 +22280,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -22339,7 +22306,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -22710,7 +22677,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "black_zone"
   },
   {
@@ -22811,7 +22778,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -22889,7 +22855,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -22945,7 +22911,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -23025,7 +22990,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -23244,7 +23208,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -23318,7 +23282,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -23762,7 +23725,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -23877,7 +23839,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -23902,7 +23863,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -23979,7 +23940,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -24193,7 +24154,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -24282,7 +24242,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -24471,7 +24430,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -25066,7 +25024,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "black_zone"
   },
   {
@@ -25094,7 +25052,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone"
   },
   {
@@ -25124,7 +25082,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -25253,7 +25211,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -25278,7 +25236,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -25335,7 +25292,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -25398,7 +25354,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -25503,7 +25458,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -25746,7 +25700,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -26075,7 +26029,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -26204,7 +26157,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -26385,7 +26337,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -26809,7 +26760,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -26913,7 +26864,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -26943,7 +26894,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -27001,7 +26951,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -27104,7 +27054,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -27182,7 +27131,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "opioid",
     "journal_group": "black_zone"
   },
   {
@@ -27851,7 +27800,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -27876,7 +27825,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -28011,7 +27960,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -28264,7 +28213,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -28371,7 +28320,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -28402,7 +28350,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -29426,7 +29373,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -30391,7 +30337,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -30416,7 +30361,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -30493,7 +30437,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -30569,7 +30513,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -30594,7 +30537,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -30701,7 +30644,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -30814,7 +30757,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -31454,7 +31397,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -31479,7 +31421,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -31645,7 +31586,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -31765,7 +31706,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -32010,7 +31950,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -32177,7 +32116,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -32388,7 +32327,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -32599,7 +32538,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -32624,7 +32563,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone"
   },
   {
@@ -32679,7 +32618,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -32738,7 +32676,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -32999,7 +32936,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "black_zone"
   },
   {
@@ -33111,7 +33048,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "black_zone"
   },
   {
@@ -33203,7 +33140,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -33413,7 +33349,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -33438,7 +33373,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -33591,7 +33526,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -33624,7 +33558,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -33679,7 +33612,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -33903,7 +33835,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -34026,7 +33957,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -34251,7 +34181,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -34309,7 +34239,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -34367,7 +34296,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -34668,7 +34597,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -34751,7 +34680,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -35347,7 +35276,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -35396,7 +35324,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -35425,7 +35352,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -35450,7 +35376,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -35499,7 +35424,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -35524,7 +35448,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -36262,7 +36185,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -36340,7 +36262,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -36609,7 +36530,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -36641,7 +36562,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -36691,7 +36611,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -36716,7 +36635,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -36947,7 +36865,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -37188,7 +37105,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -37213,7 +37129,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -37363,7 +37278,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -37694,7 +37608,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -37832,7 +37746,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -37857,7 +37770,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -37882,7 +37795,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -37961,7 +37874,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -38169,7 +38081,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -38558,7 +38470,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "sedating_antihistamine",
     "journal_group": "black_zone"
   },
   {
@@ -38596,7 +38508,7 @@
       "TOR895",
       "Torecan®"
     ],
-    "category": "Depressant",
+    "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
     "estimated_pk": true,
@@ -38615,7 +38527,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "antipsychotic",
     "journal_group": "black_zone"
   },
   {
@@ -38640,7 +38552,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "opioid",
     "journal_group": "black_zone"
   },
   {
@@ -38877,7 +38789,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "gabapentinoid",
     "journal_group": "black_zone"
   },
   {
@@ -38952,7 +38864,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -38977,7 +38888,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -39004,7 +38914,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -39134,7 +39043,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
@@ -39163,7 +39072,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -39787,7 +39695,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -40015,7 +39922,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -40079,7 +39985,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -40235,7 +40140,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
     "journal_group": "black_zone"
   },
   {
@@ -40285,7 +40189,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "benzodiazepine",
     "journal_group": "black_zone"
   },
   {
