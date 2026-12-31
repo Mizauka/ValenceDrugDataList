@@ -50,6 +50,13 @@
       "max_single": 800,
       "danger_single": 1200,
       "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -100,9 +107,18 @@
       "strong": 60,
       "danger": 100,
       "max_daily": 80,
-      "source": "FDA DailyMed SPL (Lioresal)"
+      "source": "FDA DailyMed SPL (Lioresal)",
+      "scope": "daily",
+      "estimated": true
     },
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_mirtazapine",
@@ -144,7 +160,16 @@
       "strong": 45,
       "danger": 75,
       "max_daily": 45,
-      "source": "FDA DailyMed SPL (Remeron)"
+      "source": "FDA DailyMed SPL (Remeron)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -185,9 +210,18 @@
       "strong": 10,
       "danger": 25,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Haldol)"
+      "source": "FDA DailyMed SPL (Haldol)",
+      "scope": "daily",
+      "estimated": true
     },
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_risperidone",
@@ -251,6 +285,13 @@
       "molecular_weight": 426.48,
       "potency_ratio": 1.0,
       "ddi_class": "antipsychotic"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -294,9 +335,18 @@
       "strong": 40,
       "danger": 60,
       "max_daily": 40,
-      "source": "FDA DailyMed SPL (Celexa)"
+      "source": "FDA DailyMed SPL (Celexa)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_atomoxetine",
@@ -333,7 +383,7 @@
         "total_h": 10
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "nonstimulant_adhd",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -342,9 +392,17 @@
       "strong": 100,
       "danger": 140,
       "max_daily": 100,
-      "source": "FDA DailyMed SPL (Strattera)"
+      "source": "FDA DailyMed SPL (Strattera)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_bupropion",
@@ -392,7 +450,7 @@
         "total_h": 16
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "nonstimulant_adhd",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -402,9 +460,10 @@
       "strong": 450,
       "danger": 600,
       "max_daily": 450,
-      "source": "FDA DailyMed SPL (Wellbutrin)"
+      "source": "FDA DailyMed SPL (Wellbutrin)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
     "active_metabolite": {
       "name": "Hydroxybupropion",
       "zh_name": "羟基安非他酮",
@@ -414,6 +473,13 @@
       "molecular_weight": 255.74,
       "potency_ratio": 0.5,
       "ddi_class": "stimulant"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -460,9 +526,17 @@
       "strong": 100,
       "danger": 200,
       "max_daily": 100,
-      "source": "FDA DailyMed SPL (Atarax / Vistaril)"
+      "source": "FDA DailyMed SPL (Atarax / Vistaril)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_trazodone",
@@ -501,9 +575,17 @@
       "strong": 300,
       "danger": 600,
       "max_daily": 400,
-      "source": "FDA DailyMed SPL (Desyrel)"
+      "source": "FDA DailyMed SPL (Desyrel)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_viloxazine",
@@ -539,7 +621,7 @@
         "total_h": 4.5
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "nonstimulant_adhd",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -548,9 +630,17 @@
       "strong": 600,
       "danger": 900,
       "max_daily": 600,
-      "source": "FDA DailyMed SPL (Qelbree)"
+      "source": "FDA DailyMed SPL (Qelbree)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_buspirone",
@@ -587,9 +677,18 @@
       "strong": 45,
       "danger": 75,
       "max_daily": 60,
-      "source": "FDA DailyMed SPL (BuSpar)"
+      "source": "FDA DailyMed SPL (BuSpar)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class": "serotonin_1a_agonist",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_lithium",
@@ -634,10 +733,19 @@
       "strong": 1500,
       "danger": 2100,
       "max_daily": 1800,
-      "source": "FDA DailyMed SPL / Chinese Pharmacopoeia 2025"
+      "source": "FDA DailyMed SPL / Chinese Pharmacopoeia 2025",
+      "scope": "daily",
+      "estimated": true
     },
     "group_id": "Li",
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_escitalopram",
@@ -680,9 +788,18 @@
       "strong": 20,
       "danger": 35,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Lexapro)"
+      "source": "FDA DailyMed SPL (Lexapro)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_fluoxetine",
@@ -724,7 +841,9 @@
       "strong": 60,
       "danger": 100,
       "max_daily": 80,
-      "source": "FDA DailyMed SPL (Prozac)"
+      "source": "FDA DailyMed SPL (Prozac)",
+      "scope": "daily",
+      "estimated": true
     },
     "ddi_washout_h": 840.0,
     "active_metabolite": {
@@ -737,7 +856,13 @@
       "potency_ratio": 1.0,
       "ddi_class": "ssri"
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_fluvoxamine",
@@ -779,9 +904,17 @@
       "strong": 200,
       "danger": 350,
       "max_daily": 300,
-      "source": "FDA DailyMed SPL (Luvox)"
+      "source": "FDA DailyMed SPL (Luvox)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_paroxetine",
@@ -830,7 +963,13 @@
       "danger_single": 90,
       "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_sertraline",
@@ -872,9 +1011,17 @@
       "strong": 200,
       "danger": 300,
       "max_daily": 200,
-      "source": "FDA DailyMed SPL (Zoloft)"
+      "source": "FDA DailyMed SPL (Zoloft)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_hydroxybupropion",
@@ -906,9 +1053,16 @@
     },
     "journal_group": "prescription",
     "estimated_pk": true,
-    "ddi_class": "stimulant",
+    "ddi_class": "nonstimulant_adhd",
     "tiers_not_applicable": "metabolite_no_dosing",
-    "tiers_note": "Active metabolite of bupropion; not dosed as a drug in its own right, so no independent dosing ladder exists."
+    "tiers_note": "Active metabolite of bupropion; not dosed as a drug in its own right, so no independent dosing ladder exists.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_amitriptyline",
@@ -945,9 +1099,10 @@
       "strong": 150,
       "danger": 300,
       "max_daily": 150,
-      "source": "FDA DailyMed SPL (Elavil)"
+      "source": "FDA DailyMed SPL (Elavil)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
     "active_metabolite": {
       "name": "Nortriptyline",
       "zh_name": "去甲替林",
@@ -957,6 +1112,13 @@
       "molecular_weight": 263.4,
       "potency_ratio": 1.0,
       "ddi_class": "sedating_antidepressant"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -985,7 +1147,14 @@
     "journal_group": "prescription",
     "zh_name": "阿巴氯芬酯",
     "tiers_not_applicable": "research_no_dosing",
-    "tiers_note": "Investigational arbaclofen prodrug; no approved product or verifiable human dosing regimen found in round-2 review, so no ladder is asserted."
+    "tiers_note": "Investigational arbaclofen prodrug; no approved product or verifiable human dosing regimen found in round-2 review, so no ladder is asserted.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_aripiprazole",
@@ -1024,10 +1193,18 @@
       "strong": 20,
       "danger": 35,
       "max_daily": 30,
-      "source": "FDA DailyMed SPL (Abilify)"
+      "source": "FDA DailyMed SPL (Abilify)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_aripiprazole_lauroxil",
@@ -1066,7 +1243,16 @@
       "common": 882,
       "strong": 1760,
       "danger": 2650,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1107,9 +1293,18 @@
       "strong": 400,
       "danger": 1000,
       "max_daily": 800,
-      "source": "FDA DailyMed SPL (Thorazine)"
+      "source": "FDA DailyMed SPL (Thorazine)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_clomipramine",
@@ -1154,7 +1349,13 @@
       "danger_single": 375,
       "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_desvenlafaxine",
@@ -1200,7 +1401,13 @@
       "danger_single": 600,
       "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_duloxetine",
@@ -1244,7 +1451,14 @@
       "danger_single": 180,
       "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "VdF",
+    "vd_basis_note": "Label apparent Vd 1640L/70=23.4 = Vd/F.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_haloperidol_decanoate",
@@ -1277,7 +1491,16 @@
       "common": 100,
       "strong": 200,
       "danger": 300,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1317,9 +1540,10 @@
       "strong": 150,
       "danger": 300,
       "max_daily": 200,
-      "source": "FDA DailyMed SPL (Tofranil)"
+      "source": "FDA DailyMed SPL (Tofranil)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
     "active_metabolite": {
       "name": "Desipramine",
       "zh_name": "地昔帕明",
@@ -1329,6 +1553,13 @@
       "molecular_weight": 266.4,
       "potency_ratio": 1.0,
       "ddi_class": "sedating_antidepressant"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1377,7 +1608,13 @@
       "max_single": 200,
       "danger_single": 400
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_lithium_carbonate",
@@ -1429,11 +1666,21 @@
       "strong": 1500,
       "danger": 2100,
       "max_daily": 1800,
-      "source": "FDA DailyMed SPL / Chinese Pharmacopoeia 2025"
+      "source": "FDA DailyMed SPL / Chinese Pharmacopoeia 2025",
+      "scope": "daily",
+      "estimated": true
     },
     "group_id": "Li",
     "equivalence_factor": 0.1879,
-    "alias_of": "journal_lithium"
+    "alias_of": "journal_lithium",
+    "vd_basis": "unknown",
+    "alias_note": "equivalence_factor retained: salt-to-Li conversion vs canonical.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nortriptyline",
@@ -1472,9 +1719,17 @@
       "strong": 150,
       "danger": 200,
       "max_daily": 150,
-      "source": "FDA DailyMed SPL (Pamelor)"
+      "source": "FDA DailyMed SPL (Pamelor)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_olanzapine",
@@ -1526,7 +1781,16 @@
       "strong": 20,
       "danger": 30,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Zyprexa)"
+      "source": "FDA DailyMed SPL (Zyprexa)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1555,7 +1819,7 @@
       "ka": 2.112,
       "bioavailability": 0.8
     },
-    "ddi_class": "enzyme_inducing_anticonvulsant",
+    "ddi_class": "enzyme_inducer_moderate",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -1570,7 +1834,13 @@
       "max_single": 200,
       "danger_single": 400
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_trimipramine",
@@ -1608,9 +1878,18 @@
       "strong": 200,
       "danger": 300,
       "max_daily": 200,
-      "source": "FDA DailyMed SPL (Surmontil)"
+      "source": "FDA DailyMed SPL (Surmontil)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_venlafaxine",
@@ -1662,6 +1941,13 @@
       "molecular_weight": 263.37,
       "potency_ratio": 1.0,
       "ddi_class": "ssri"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1706,9 +1992,17 @@
       "strong": 40,
       "danger": 60,
       "max_daily": 40,
-      "source": "FDA DailyMed SPL (Viibryd)"
+      "source": "FDA DailyMed SPL (Viibryd)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_vortioxetine",
@@ -1751,9 +2045,18 @@
       "strong": 20,
       "danger": 30,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Trintellix)"
+      "source": "FDA DailyMed SPL (Trintellix)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_gabapentin",
@@ -1805,7 +2108,14 @@
       "max_single": 1200,
       "danger_single": 3600
     },
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pregabalin",
@@ -1883,7 +2193,13 @@
       "max_single": 300,
       "danger_single": 600
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_benzoctamine",
@@ -1920,6 +2236,13 @@
       "source": "Clinical literature (Tacitin)",
       "estimated": true,
       "max_daily": 80
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -1963,10 +2286,11 @@
       "strong": 800,
       "danger": 1600,
       "max_daily": 1200,
-      "source": "FDA DailyMed SPL (Tegretol)"
+      "source": "FDA DailyMed SPL (Tegretol)",
+      "scope": "daily",
+      "estimated": true
     },
     "ddi_class": "enzyme_inducing_anticonvulsant",
-    "estimated_pk": true,
     "active_metabolite": {
       "name": "Carbamazepine-10,11-epoxide",
       "zh_name": "卡马西平-10,11-环氧化物",
@@ -1976,6 +2300,13 @@
       "molecular_weight": 252.27,
       "potency_ratio": 1.0,
       "ddi_class": "mood_stabilizer_anticonvulsant"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2014,7 +2345,16 @@
       "common": 600,
       "strong": 1200,
       "danger": 1800,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2062,6 +2402,13 @@
       "source": "Historical European references (Agedal)",
       "estimated": true,
       "max_daily": 150
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -2101,7 +2448,6 @@
         "total_h": 27
       }
     },
-    "ddi_class": "dissociative",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -2110,7 +2456,17 @@
       "strong": 20,
       "danger": 40,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Namenda)"
+      "source": "FDA DailyMed SPL (Namenda)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2157,10 +2513,18 @@
       "strong": 400,
       "danger": 800,
       "max_daily": 600,
-      "source": "FDA DailyMed SPL (Catapres)"
+      "source": "FDA DailyMed SPL (Catapres)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "hypotensive_agent"
+    "ddi_class": "hypotensive_agent",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tianeptine",
@@ -2201,9 +2565,18 @@
       "strong": 37.5,
       "danger": 100,
       "max_daily": 37.5,
-      "source": "EMA / French SmPC (Stablon)"
+      "source": "EMA / French SmPC (Stablon)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class": "opioid"
+    "ddi_class": "opioid",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_propranolol",
@@ -2254,8 +2627,14 @@
       "max_single": 80,
       "danger_single": 320
     },
-    "estimated_pk": true,
-    "ddi_class": "hypotensive_agent"
+    "ddi_class": "hypotensive_agent",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_prochlorperazine",
@@ -2299,10 +2678,19 @@
       "strong": 40,
       "danger": 60,
       "max_daily": 40,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "antipsychotic"
+    "ddi_class": "antipsychotic",
+    "vd_basis": "Vz",
+    "vd_basis_note": "IV study Vd 12.9L/kg, CL 0.98L/kg/h (Isah 1991).",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_noctec",
@@ -2347,9 +2735,18 @@
       "common": 200,
       "strong": 500,
       "danger": 1250,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_moclobemide",
@@ -2393,10 +2790,19 @@
       "strong": 600,
       "danger": 900,
       "max_daily": 600,
-      "source": "UK EMC SmPC (Manerix)"
+      "source": "UK EMC SmPC (Manerix)",
+      "scope": "daily",
+      "estimated": true
     },
     "ddi_washout_h": 24.0,
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_z_thiothixene",
@@ -2439,6 +2845,13 @@
       "max_daily": 60,
       "max_single": 20,
       "danger_single": 60
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -2479,10 +2892,18 @@
       "strong": 1998,
       "danger": 3000,
       "max_daily": 1998,
-      "source": "FDA DailyMed SPL (Campral)"
+      "source": "FDA DailyMed SPL (Campral)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_acetophenazine",
@@ -2519,6 +2940,13 @@
       "source": "WHO ATC/DDD N05AB07 (DDD 50mg) / FDA label (Tindal)",
       "estimated": true,
       "max_daily": 80
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -2552,9 +2980,18 @@
       "strong": 50,
       "danger": 100,
       "max_daily": 50,
-      "source": "EMA EPAR (Valdoxan)"
+      "source": "EMA EPAR (Valdoxan)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_amisulpride",
@@ -2599,7 +3036,13 @@
       "max_single": 600,
       "danger_single": 1200
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_asenapine",
@@ -2635,9 +3078,17 @@
       "strong": 20,
       "danger": 30,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Saphris)"
+      "source": "FDA DailyMed SPL (Saphris)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_benperidol",
@@ -2667,7 +3118,6 @@
     },
     "journal_group": "prescription",
     "ddi_class": "antipsychotic",
-    "estimated_pk": true,
     "dosage_tiers": {
       "unit": "mg",
       "light": 0.25,
@@ -2678,6 +3128,13 @@
       "source": "BNF / POMH Ready Reckoner (benperidol)",
       "estimated": true,
       "max_daily": 1.5
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2718,6 +3175,13 @@
       "source": "PMDA Japan SmPC (Alnert)",
       "estimated": true,
       "max_daily": 150
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2761,7 +3225,15 @@
       "danger_single": 36,
       "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "V1",
+    "vd_basis_note": "V1/F=9500L popPK (Wen 2013, ka=3.02 matches); 9500/67kg=142. Not Vss.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_brexpiprazole",
@@ -2798,9 +3270,17 @@
       "strong": 4,
       "danger": 8,
       "max_daily": 4,
-      "source": "FDA DailyMed SPL (Rexulti)"
+      "source": "FDA DailyMed SPL (Rexulti)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_brivaracetam",
@@ -2839,9 +3319,17 @@
       "strong": 200,
       "danger": 300,
       "max_daily": 200,
-      "source": "FDA DailyMed SPL (Briviact)"
+      "source": "FDA DailyMed SPL (Briviact)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_bromperidol",
@@ -2879,6 +3367,13 @@
       "source": "PMDA Japan / European SmPC (Impromen); JP CPZ-equivalent 2mg",
       "estimated": true,
       "max_daily": 18
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -2892,7 +3387,6 @@
     "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": true,
-    "estimated_pk": true,
     "molecular_weight": 574.6,
     "dose_unit": "mg",
     "routes": [
@@ -2923,6 +3417,13 @@
       "source": "LAI antipsychotic PK review table: bromperidol decanoate 40-300mg/4 weeks IM",
       "max_single": 300,
       "danger_single": 450
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2960,6 +3461,13 @@
       "source": "WHO ATC/DDD N05AB09 (DDD 10mg)",
       "estimated": true,
       "max_daily": 40
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -2997,6 +3505,13 @@
       "source": "Historical European references (Evadyne)",
       "estimated": true,
       "max_daily": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3036,9 +3551,18 @@
       "strong": 6,
       "danger": 12,
       "max_daily": 6,
-      "source": "FDA DailyMed SPL (Vraylar)"
+      "source": "FDA DailyMed SPL (Vraylar)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_carphenazine",
@@ -3083,6 +3607,13 @@
       "source": "FDA label (Proketazine, historical)",
       "estimated": true,
       "max_daily": 200
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3120,6 +3651,13 @@
       "source": "JP CPZ-equivalent 100mg / clinical literature",
       "estimated": true,
       "max_daily": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3167,7 +3705,13 @@
       "max_single": 200,
       "danger_single": 600
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_clocapramine",
@@ -3204,6 +3748,13 @@
       "source": "PMDA Japan SmPC (Clofekton); JP CPZ-equivalent 40mg",
       "estimated": true,
       "max_daily": 150
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3220,7 +3771,6 @@
     "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 401,
     "dose_unit": "mg",
     "routes": [
@@ -3246,7 +3796,16 @@
       "strong": 100,
       "danger": 200,
       "max_daily": 150,
-      "source": "European SmPC (Clopixol)"
+      "source": "European SmPC (Clopixol)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3289,6 +3848,13 @@
       "scope": "single",
       "max_single": 120,
       "danger_single": 360
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3332,7 +3898,6 @@
       "max_single": 450,
       "danger_single": 900
     },
-    "estimated_pk": true,
     "active_metabolite": {
       "name": "Norclozapine",
       "zh_name": "去甲氯氮平",
@@ -3342,6 +3907,13 @@
       "molecular_weight": 312.8,
       "potency_ratio": 0.3,
       "ddi_class": "antipsychotic"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3351,7 +3923,6 @@
     "category": "Depressant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 209.28,
     "dose_unit": "mg",
     "routes": [
@@ -3376,7 +3947,16 @@
       "strong": 80,
       "danger": 160,
       "max_daily": 80,
-      "source": "NMPA China SmPC (Crisugabalin)"
+      "source": "NMPA China SmPC (Crisugabalin)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3419,7 +3999,14 @@
       "max_single": 200,
       "danger_single": 600
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_dapoxetine",
@@ -3460,9 +4047,18 @@
       "strong": 60,
       "danger": 120,
       "max_daily": 60,
-      "source": "EMA / NMPA SmPC (Priligy)"
+      "source": "EMA / NMPA SmPC (Priligy)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class": "ssri"
+    "ddi_class": "ssri",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_daridorexant",
@@ -3500,10 +4096,18 @@
       "strong": 25,
       "danger": 75,
       "max_daily": 25,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "z_drug"
+    "ddi_class": "orexin_antagonist",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_demexiptiline",
@@ -3531,7 +4135,14 @@
     "estimated_pk": true,
     "ddi_class": "sedating_antidepressant",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_deprenyl",
@@ -3550,7 +4161,6 @@
     "category": "Antidepressant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 187.28,
     "dose_unit": "mg",
     "routes": [
@@ -3575,9 +4185,18 @@
       "strong": 10,
       "danger": 20,
       "max_daily": 10,
-      "source": "FDA DailyMed SPL (Selegiline / Eldepryl)"
+      "source": "FDA DailyMed SPL (Selegiline / Eldepryl)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_washout_h": 336.0
+    "ddi_washout_h": 336.0,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_desipramine",
@@ -3619,9 +4238,17 @@
       "common": 100,
       "strong": 200,
       "danger": 300,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_dibenzepin",
@@ -3661,6 +4288,13 @@
       "source": "Historical European references (Noveril)",
       "estimated": true,
       "max_daily": 720
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -3703,10 +4337,19 @@
       "strong": 500,
       "danger": 750,
       "max_daily": 500,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "cyp_inhibitor"
+    "ddi_class": "cyp_inhibitor",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_dothiepin",
@@ -3745,10 +4388,18 @@
       "strong": 150,
       "danger": 300,
       "max_daily": 150,
-      "source": "UK EMC SmPC (Dosulepin)"
+      "source": "UK EMC SmPC (Dosulepin)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_droperidol",
@@ -3785,7 +4436,16 @@
       "common": 2.5,
       "strong": 5,
       "danger": 7.5,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -3814,7 +4474,7 @@
       "ka": 1.4618,
       "bioavailability": 0.8
     },
-    "ddi_class": "enzyme_inducing_anticonvulsant",
+    "ddi_class": "enzyme_inducer_moderate",
     "journal_group": "prescription",
     "zh_name": "醋酸艾司利卡西平",
     "dosage_tiers": {
@@ -3823,9 +4483,17 @@
       "common": 400,
       "strong": 800,
       "danger": 1200,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ethosuximide",
@@ -3859,7 +4527,6 @@
     },
     "ddi_class": "mood_stabilizer_anticonvulsant",
     "journal_group": "prescription",
-    "estimated_pk": true,
     "dosage_tiers": {
       "unit": "mg",
       "light": 500,
@@ -3870,6 +4537,13 @@
       "source": "FDA DailyMed SPL (Zarontin)",
       "estimated": true,
       "max_daily": 1500
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3915,6 +4589,13 @@
       "source": "FDA label (Peganone)",
       "estimated": true,
       "max_daily": 3000
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -3956,7 +4637,14 @@
       "estimated": true,
       "max_daily": 200
     },
-    "ddi_class": "benzodiazepine"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_etoperidone",
@@ -3968,7 +4656,6 @@
     "category": "Antidepressant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 377.9,
     "dose_unit": "mg",
     "routes": [
@@ -3988,7 +4675,14 @@
     "zh_name": "依托哌酮",
     "ddi_class": "sedating_antidepressant",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_felbamate",
@@ -4028,9 +4722,17 @@
       "common": 2400,
       "strong": 4800,
       "danger": 7200,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_femoxetine",
@@ -4058,7 +4760,14 @@
     "estimated_pk": true,
     "ddi_class": "ssri",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: never marketed; no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: never marketed; no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_flibanserin",
@@ -4097,10 +4806,18 @@
       "common": 100,
       "strong": 200,
       "danger": 300,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_flupentixol",
@@ -4135,7 +4852,6 @@
     },
     "journal_group": "prescription",
     "ddi_class": "antipsychotic",
-    "estimated_pk": true,
     "is_parent": true,
     "dosage_tiers": {
       "unit": "mg",
@@ -4147,6 +4863,13 @@
       "source": "UK EMC SmPC (Depixol)",
       "estimated": true,
       "max_daily": 18
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4185,6 +4908,13 @@
       "source": "LAI review / Depixol SmPC: 10-200mg IM q2-4 weeks",
       "max_single": 200,
       "danger_single": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4230,6 +4960,13 @@
       "source": "FDA DailyMed SPL (Prolixin)",
       "estimated": true,
       "max_daily": 40
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4268,6 +5005,13 @@
       "source": "FDA DailyMed SPL: Prolixin Decanoate 12.5-100mg IM q2-5 weeks",
       "max_single": 100,
       "danger_single": 150
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4309,6 +5053,13 @@
       "source": "LAI review: fluphenazine enanthate 12.5-100mg IM q1-4 weeks",
       "max_single": 100,
       "danger_single": 150
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4356,6 +5107,13 @@
       "source": "LAI review: fluspirilene (Imap) 2-12mg IM weekly",
       "max_single": 12,
       "danger_single": 18
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4400,8 +5158,18 @@
       "common": 300,
       "strong": 600,
       "danger": 1500,
-      "source": "FDA DailyMed SPL (Cerebyx PE)"
-    }
+      "source": "FDA DailyMed SPL (Cerebyx PE)",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_ganaxolone",
@@ -4409,7 +5177,6 @@
     "category": "Antidepressant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 332.5,
     "dose_unit": "mg",
     "routes": [
@@ -4434,9 +5201,18 @@
       "strong": 600,
       "danger": 900,
       "max_daily": 600,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class": "benzodiazepine"
+    "ddi_class": "neurosteroid_gaba",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_gepirone",
@@ -4468,10 +5244,18 @@
       "strong": 72.6,
       "danger": 109,
       "max_daily": 72.6,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class": "serotonin_1a_agonist",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_guanfacine",
@@ -4507,10 +5291,18 @@
       "common": 3,
       "strong": 6,
       "danger": 9,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "hypotensive_agent"
+    "ddi_class": "hypotensive_agent",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_iloperidone",
@@ -4546,9 +5338,17 @@
       "common": 6,
       "strong": 12,
       "danger": 18,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_indeloxazine",
@@ -4587,7 +5387,14 @@
       "max_single": 20,
       "danger_single": 60
     },
-    "ddi_class": "snri"
+    "ddi_class": "snri",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_iprindole",
@@ -4630,6 +5437,13 @@
       "source": "Historical European references (Prondol)",
       "estimated": true,
       "max_daily": 90
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4667,10 +5481,19 @@
       "strong": 60,
       "danger": 180,
       "max_daily": 60,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
     "ddi_washout_h": 336.0,
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_lacosamide",
@@ -4713,9 +5536,17 @@
       "strong": 200,
       "danger": 600,
       "max_daily": 200,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_lemborexant",
@@ -4751,10 +5582,18 @@
       "strong": 10,
       "danger": 15,
       "max_daily": 10,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "z_drug"
+    "ddi_class": "orexin_antagonist",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_levomepromazine",
@@ -4795,9 +5634,17 @@
       "strong": 200,
       "danger": 500,
       "max_daily": 300,
-      "source": "UK EMC SmPC (Nozinan)"
+      "source": "UK EMC SmPC (Nozinan)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_levosulpiride",
@@ -4810,7 +5657,6 @@
     "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 341.4,
     "dose_unit": "mg",
     "routes": [
@@ -4840,6 +5686,13 @@
       "scope": "single",
       "max_single": 100,
       "danger_single": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4873,7 +5726,7 @@
       "ka": 2.385,
       "bioavailability": 0.75
     },
-    "ddi_class": "enzyme_inducing_anticonvulsant",
+    "ddi_class": "enzyme_inducer_moderate",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -4887,6 +5740,13 @@
       "max_daily": 2000,
       "max_single": 1000,
       "danger_single": 1500
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4926,10 +5786,19 @@
       "strong": 210,
       "danger": 420,
       "max_daily": 210,
-      "source": "UK EMC SmPC (Lofepramine)"
+      "source": "UK EMC SmPC (Lofepramine)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_loxapine",
@@ -4969,9 +5838,17 @@
       "common": 10,
       "strong": 20,
       "danger": 30,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_lumateperone",
@@ -4986,7 +5863,6 @@
     "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 393.5,
     "dose_unit": "mg",
     "routes": [
@@ -5010,7 +5886,16 @@
       "common": 42,
       "strong": 84,
       "danger": 126,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -5052,7 +5937,16 @@
       "strong": 80,
       "danger": 120,
       "max_daily": 80,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -5092,7 +5986,14 @@
       "max_single": 300,
       "danger_single": 1000
     },
-    "ddi_class": "stimulant"
+    "ddi_class": "nonstimulant_adhd",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_melitracen",
@@ -5125,9 +6026,18 @@
       "strong": 40,
       "danger": 80,
       "max_daily": 40,
-      "source": "European / NMPA SmPC (Deanxit component)"
+      "source": "European / NMPA SmPC (Deanxit component)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_melperone",
@@ -5163,9 +6073,17 @@
       "strong": 300,
       "danger": 600,
       "max_daily": 400,
-      "source": "German BfArM SmPC (Eunerpan)"
+      "source": "German BfArM SmPC (Eunerpan)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_mephenytoin",
@@ -5206,6 +6124,13 @@
       "source": "FDA label (Mesantoin, historical)",
       "estimated": true,
       "max_daily": 600
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -5249,6 +6174,13 @@
       "source": "FDA label (Serentil, withdrawn)",
       "estimated": true,
       "max_daily": 400
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -5277,7 +6209,14 @@
     "estimated_pk": true,
     "ddi_class": "sedating_antidepressant",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_methsuximide",
@@ -5322,6 +6261,13 @@
       "source": "FDA DailyMed SPL (Celontin)",
       "estimated": true,
       "max_daily": 1200
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -5364,9 +6310,17 @@
       "common": 100,
       "strong": 200,
       "danger": 300,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_minaprine",
@@ -5407,6 +6361,13 @@
       "source": "Historical European references (Cantor)",
       "estimated": true,
       "max_daily": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -5445,7 +6406,16 @@
       "strong": 30,
       "danger": 60,
       "max_daily": 30,
-      "source": "PMDA Japan SmPC (Tarlige)"
+      "source": "PMDA Japan SmPC (Tarlige)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -5481,9 +6451,18 @@
       "common": 50,
       "strong": 75,
       "danger": 150,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_mosapramine",
@@ -5520,6 +6499,13 @@
       "source": "PMDA Japan SmPC (Cremin); JP CPZ-equivalent 33mg",
       "estimated": true,
       "max_daily": 225
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -5559,10 +6545,18 @@
       "common": 2.7,
       "strong": 5.4,
       "danger": 8.1,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class": "opioid_antagonist",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_naltrexone",
@@ -5603,10 +6597,19 @@
       "strong": 100,
       "danger": 200,
       "max_daily": 100,
-      "source": "FDA DailyMed SPL (ReVia)"
+      "source": "FDA DailyMed SPL (ReVia)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class": "opioid_antagonist",
+    "vd_basis": "Vz",
+    "vd_basis_note": "Label IV Vd 1350L/70=19.3; terminal Vz (not Vss stated).",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nomifensine",
@@ -5639,8 +6642,7 @@
     },
     "journal_group": "prescription",
     "zh_name": "诺米芬辛",
-    "estimated_pk": true,
-    "ddi_class": "stimulant",
+    "ddi_class": "nonstimulant_adhd",
     "dosage_tiers": {
       "unit": "mg",
       "light": 50,
@@ -5651,6 +6653,13 @@
       "source": "FDA label (Merital, withdrawn)",
       "estimated": true,
       "max_daily": 200
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -5683,10 +6692,19 @@
       "strong": 200,
       "danger": 400,
       "max_daily": 300,
-      "source": "German BfArM SmPC (Insidon)"
+      "source": "German BfArM SmPC (Insidon)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_oxaflozane",
@@ -5725,7 +6743,14 @@
       "max_single": 100,
       "danger_single": 200
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_oxcarbazepine",
@@ -5757,7 +6782,7 @@
       "ka": 0.4867,
       "bioavailability": 0.95
     },
-    "ddi_class": "enzyme_inducing_anticonvulsant",
+    "ddi_class": "enzyme_inducer_moderate",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -5772,7 +6797,13 @@
       "max_single": 1200,
       "danger_single": 2400
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_oxypertine",
@@ -5812,6 +6843,13 @@
       "scope": "daily",
       "source": "WHO ATC/DDD N05AE01 (DDD 120mg)",
       "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -5845,7 +6883,16 @@
       "common": 78,
       "strong": 156,
       "danger": 234,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -5888,6 +6935,13 @@
       "source": "FDA label (Paradione, historical)",
       "estimated": true,
       "max_daily": 1200
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -5921,7 +6975,16 @@
       "common": 20,
       "strong": 40,
       "danger": 80,
-      "source": "Chinese Pharmacopoeia / European SmPC (Weekly)"
+      "source": "Chinese Pharmacopoeia / European SmPC (Weekly)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -5959,6 +7022,13 @@
       "source": "WHO ATC/DDD N05AB10 (DDD 100mg) / German SmPC (Taxilan)",
       "estimated": true,
       "max_daily": 400
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -6005,6 +7075,13 @@
       "source": "UK EMC SmPC (Neulactil) / BNF",
       "estimated": true,
       "max_daily": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -6049,7 +7126,15 @@
       "max_single": 16,
       "danger_single": 48
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "VdF",
+    "vd_basis_note": "Oral mean Vd 1733L/70=24.8 apparent Vd/F; CL/F 425L/h.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_perphenazine",
@@ -6097,8 +7182,14 @@
       "max_single": 16,
       "danger_single": 64
     },
-    "estimated_pk": true,
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_perphenazine_enantate",
@@ -6110,7 +7201,6 @@
     "category": "Antipsychotic",
     "model_type": "one_compartment",
     "depot_model": true,
-    "estimated_pk": true,
     "molecular_weight": 516.1,
     "dose_unit": "mg",
     "routes": [
@@ -6141,6 +7231,13 @@
       "source": "LAI review: perphenazine enanthate 25-200mg IM q2 weeks",
       "max_single": 200,
       "danger_single": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -6180,10 +7277,19 @@
       "strong": 75,
       "danger": 120,
       "max_daily": 90,
-      "source": "FDA DailyMed SPL (Nardil)"
+      "source": "FDA DailyMed SPL (Nardil)",
+      "scope": "daily",
+      "estimated": true
     },
     "ddi_washout_h": 336.0,
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phensuximide",
@@ -6227,6 +7333,13 @@
       "source": "FDA label (Milontin, historical)",
       "estimated": true,
       "max_daily": 3000
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -6268,10 +7381,18 @@
       "strong": 500,
       "danger": 800,
       "max_daily": 600,
-      "source": "FDA DailyMed SPL (Dilantin)"
+      "source": "FDA DailyMed SPL (Dilantin)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pimavanserin",
@@ -6300,16 +7421,25 @@
       "bioavailability": 0.75
     },
     "journal_group": "prescription",
-    "ddi_class": "antipsychotic",
+    "ddi_class": "qt_prolonging",
     "dosage_tiers": {
       "unit": "mg",
       "light": 10,
       "common": 34,
       "strong": 68,
       "danger": 102,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pimozide",
@@ -6351,9 +7481,18 @@
       "strong": 8,
       "danger": 12,
       "max_daily": 10,
-      "source": "FDA DailyMed SPL (Orap)"
+      "source": "FDA DailyMed SPL (Orap)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pipamperone",
@@ -6396,9 +7535,18 @@
       "strong": 240,
       "danger": 480,
       "max_daily": 360,
-      "source": "German BfArM SmPC (Dipiperon)"
+      "source": "German BfArM SmPC (Dipiperon)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pipofezine",
@@ -6437,6 +7585,13 @@
       "max_daily": 400,
       "max_single": 150,
       "danger_single": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -6479,7 +7634,16 @@
       "common": 50,
       "strong": 100,
       "danger": 150,
-      "source": "Piportil L4 SmPC: test 25mg, maintenance 50-100mg q4w"
+      "source": "Piportil L4 SmPC: test 25mg, maintenance 50-100mg q4w",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -6520,6 +7684,13 @@
       "source": "Russian SmPC (Pirazidol)",
       "estimated": true,
       "max_daily": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -6556,13 +7727,22 @@
       "strong": 35.6,
       "danger": 71.2,
       "max_daily": 35.6,
-      "source": "FDA DailyMed SPL (Wakix)"
+      "source": "FDA DailyMed SPL (Wakix)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "stimulant",
+    "ddi_class": "wakefulness_agent",
     "secondary_ddi_classes": [
-      "enzyme_inducing_anticonvulsant"
-    ]
+      "enzyme_inducer_moderate"
+    ],
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_primidone",
@@ -6609,10 +7789,16 @@
       "max_single": 250,
       "danger_single": 2000
     },
-    "estimated_pk": true,
     "secondary_ddi_classes": [
       "alcohol_ghb"
-    ]
+    ],
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_promazine",
@@ -6648,7 +7834,15 @@
       "scope": "daily",
       "source": "BNF / POMH Ready Reckoner (promazine)",
       "estimated": true,
-      "max_daily": 800
+      "max_daily": 800,
+      "danger_single": 800
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -6677,7 +7871,14 @@
     "zh_name": "丙吡西平",
     "ddi_class": "sedating_antidepressant",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_prothipendyl",
@@ -6714,6 +7915,13 @@
       "source": "German SmPC (Dominal)",
       "estimated": true,
       "max_daily": 320
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -6752,10 +7960,18 @@
       "strong": 60,
       "danger": 90,
       "max_daily": 60,
-      "source": "FDA DailyMed SPL (Vivactil)"
+      "source": "FDA DailyMed SPL (Vivactil)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_quinupramine",
@@ -6783,7 +7999,14 @@
     "estimated_pk": true,
     "ddi_class": "sedating_antidepressant",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: circulating 75-150 mg/day figures trace to apparently auto-generated formulary sites inconsistent with potency and were rejected; no verifiable dosing source. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: circulating 75-150 mg/day figures trace to apparently auto-generated formulary sites inconsistent with potency and were rejected; no verifiable dosing source. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_ramelteon",
@@ -6821,9 +8044,18 @@
       "strong": 16,
       "danger": 32,
       "max_daily": 8,
-      "source": "FDA DailyMed SPL (Rozerem)"
+      "source": "FDA DailyMed SPL (Rozerem)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_rasagiline",
@@ -6866,10 +8098,18 @@
       "strong": 2,
       "danger": 4,
       "max_daily": 1,
-      "source": "FDA DailyMed SPL (Azilect)"
+      "source": "FDA DailyMed SPL (Azilect)",
+      "scope": "daily",
+      "estimated": true
     },
     "ddi_washout_h": 336.0,
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_remoxipride",
@@ -6903,7 +8143,6 @@
     "journal_group": "prescription",
     "zh_name": "瑞莫必利",
     "ddi_class": "antipsychotic",
-    "estimated_pk": true,
     "dosage_tiers": {
       "unit": "mg",
       "light": 150,
@@ -6914,6 +8153,13 @@
       "source": "WHO ATC/DDD N05AL04 (DDD 300mg) / European SmPC (Roxiam, withdrawn)",
       "estimated": true,
       "max_daily": 600
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -6945,7 +8191,7 @@
       "ka": 0.3295,
       "bioavailability": 0.85
     },
-    "ddi_class": "enzyme_inducing_anticonvulsant",
+    "ddi_class": "enzyme_inducer_moderate",
     "journal_group": "prescription",
     "zh_name": "卢非酰胺",
     "dosage_tiers": {
@@ -6955,9 +8201,17 @@
       "strong": 3200,
       "danger": 4800,
       "max_daily": 3200,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_safinamide",
@@ -6997,10 +8251,18 @@
       "strong": 150,
       "danger": 300,
       "max_daily": 100,
-      "source": "FDA DailyMed SPL (Xadago)"
+      "source": "FDA DailyMed SPL (Xadago)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "maoi"
+    "ddi_class": "maoi",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_sertindole",
@@ -7036,9 +8298,18 @@
       "strong": 20,
       "danger": 32,
       "max_daily": 24,
-      "source": "EMA SmPC (Serdolect)"
+      "source": "EMA SmPC (Serdolect)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_setiptiline",
@@ -7075,6 +8346,13 @@
       "source": "PMDA Japan SmPC (Tecipul)",
       "estimated": true,
       "max_daily": 6
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -7106,7 +8384,7 @@
       "ka": 1.445,
       "bioavailability": 0.95
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "nonstimulant_adhd",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -7115,9 +8393,17 @@
       "strong": 150,
       "danger": 300,
       "max_daily": 150,
-      "source": "FDA DailyMed SPL (Sunosi)"
+      "source": "FDA DailyMed SPL (Sunosi)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_stiripentol",
@@ -7158,7 +8444,16 @@
       "strong": 1500,
       "danger": 3500,
       "max_daily": 3000,
-      "source": "FDA DailyMed SPL (Diacomit)"
+      "source": "FDA DailyMed SPL (Diacomit)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -7195,9 +8490,18 @@
       "strong": 600,
       "danger": 1200,
       "max_daily": 600,
-      "source": "German BfArM SmPC (Ospolot)"
+      "source": "German BfArM SmPC (Ospolot)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_sultopride",
@@ -7230,9 +8534,18 @@
       "strong": 1200,
       "danger": 2400,
       "max_daily": 1600,
-      "source": "French SmPC (Barnetil)"
+      "source": "French SmPC (Barnetil)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_suvorexant",
@@ -7274,9 +8587,18 @@
       "strong": 20,
       "danger": 40,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Belsomra)"
+      "source": "FDA DailyMed SPL (Belsomra)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class": "z_drug"
+    "ddi_class": "orexin_antagonist",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tandospirone",
@@ -7308,10 +8630,19 @@
       "strong": 60,
       "danger": 100,
       "max_daily": 60,
-      "source": "PMDA Japan SmPC (Sediel)"
+      "source": "PMDA Japan SmPC (Sediel)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class": "serotonin_1a_agonist",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_tasimelteon",
@@ -7353,10 +8684,18 @@
       "strong": 40,
       "danger": 80,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Hetlioz)"
+      "source": "FDA DailyMed SPL (Hetlioz)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_teniloxazine",
@@ -7386,7 +8725,7 @@
     },
     "journal_group": "prescription",
     "zh_name": "替尼洛嗪",
-    "ddi_class": "stimulant",
+    "ddi_class": "nonstimulant_adhd",
     "dosage_tiers": {
       "unit": "mg",
       "light": 80,
@@ -7399,6 +8738,13 @@
       "max_daily": 160,
       "max_single": 80,
       "danger_single": 160
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -7430,7 +8776,14 @@
     "zh_name": "噻泽西姆",
     "ddi_class_status": "none_confirmed",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_thiopropazate",
@@ -7470,6 +8823,13 @@
       "source": "WHO ATC/DDD N05AB05 (DDD 60mg)",
       "estimated": true,
       "max_daily": 60
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -7507,6 +8867,13 @@
       "source": "WHO ATC/DDD N05AB08 (DDD 75mg) / French SmPC (Majeptil)",
       "estimated": true,
       "max_daily": 75
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -7550,7 +8917,14 @@
       "max_single": 200,
       "danger_single": 800
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tiagabine",
@@ -7590,9 +8964,17 @@
       "strong": 32,
       "danger": 64,
       "max_daily": 56,
-      "source": "FDA DailyMed SPL (Gabitril)"
+      "source": "FDA DailyMed SPL (Gabitril)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tiapride",
@@ -7625,9 +9007,18 @@
       "strong": 400,
       "danger": 800,
       "max_daily": 600,
-      "source": "European SmPC (Tiapridal)"
+      "source": "European SmPC (Tiapridal)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tofisopam",
@@ -7663,10 +9054,20 @@
       "strong": 200,
       "danger": 400,
       "max_daily": 300,
-      "source": "European / PMDA SmPC (Grandaxin)"
+      "source": "European / PMDA SmPC (Grandaxin)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "VdF",
+    "vd_basis_note": "Oral apparent Vd 524-5154L; stored 24L/kg within range, Vd/F.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_toloxatone",
@@ -7675,7 +9076,6 @@
     "category": "Antidepressant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 207.23,
     "dose_unit": "mg",
     "routes": [
@@ -7703,6 +9103,13 @@
       "source": "French SmPC (Humoryl)",
       "estimated": true,
       "max_daily": 600
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -7749,7 +9156,14 @@
       "max_single": 10,
       "danger_single": 40
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_trifluperidol",
@@ -7786,6 +9200,13 @@
       "source": "Historical European references (Triperidol)",
       "estimated": true,
       "max_daily": 8
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -7831,6 +9252,13 @@
       "source": "FDA label (Vesprin, historical) / WHO DDD 100mg",
       "estimated": true,
       "max_daily": 150
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -7878,6 +9306,13 @@
       "source": "FDA label (Tridione, historical)",
       "estimated": true,
       "max_daily": 1200
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -7920,9 +9355,17 @@
       "strong": 1500,
       "danger": 2500,
       "max_daily": 2000,
-      "source": "FDA DailyMed SPL (Depakote)"
+      "source": "FDA DailyMed SPL (Depakote)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_valpromide",
@@ -7939,7 +9382,6 @@
     "category": "Depressant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 143.23,
     "dose_unit": "mg",
     "routes": [
@@ -7965,7 +9407,16 @@
       "strong": 1200,
       "danger": 2400,
       "max_daily": 1800,
-      "source": "European SmPC (Depamide)"
+      "source": "European SmPC (Depamide)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -8003,6 +9454,13 @@
       "source": "EMA SmPC (Agreal, withdrawn)",
       "estimated": true,
       "max_daily": 100
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -8044,9 +9502,17 @@
       "strong": 3000,
       "danger": 4500,
       "max_daily": 3000,
-      "source": "FDA DailyMed SPL (Sabril)"
+      "source": "FDA DailyMed SPL (Sabril)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_zimelidine",
@@ -8092,6 +9558,13 @@
       "source": "Historical European references (Zelmid, withdrawn)",
       "estimated": true,
       "max_daily": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -8135,7 +9608,16 @@
       "strong": 160,
       "danger": 240,
       "max_daily": 160,
-      "source": "FDA DailyMed SPL (Geodon)"
+      "source": "FDA DailyMed SPL (Geodon)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -8183,7 +9665,14 @@
       "danger_single": 900,
       "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_zotepine",
@@ -8219,9 +9708,18 @@
       "strong": 300,
       "danger": 450,
       "max_daily": 300,
-      "source": "PMDA / European SmPC (Zoleptil)"
+      "source": "PMDA / European SmPC (Zoleptil)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_zuranolone",
@@ -8259,9 +9757,18 @@
       "strong": 75,
       "danger": 150,
       "max_daily": 50,
-      "source": "FDA DailyMed SPL (Zurzuvae)"
+      "source": "FDA DailyMed SPL (Zurzuvae)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "benzodiazepine"
+    "ddi_class": "neurosteroid_gaba",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   }
 ]

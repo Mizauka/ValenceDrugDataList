@@ -152,9 +152,18 @@
           "danger": 400,
           "max_daily": 200
         }
-      }
+      },
+      "scope": "daily",
+      "estimated": true
     },
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "hrt_eb",
@@ -205,8 +214,18 @@
           "strong": 5,
           "danger": 10
         }
-      }
-    }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_ev",
@@ -325,8 +344,18 @@
           "danger": 8,
           "max_daily": 6
         }
-      }
-    }
+      },
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_ec",
@@ -393,8 +422,18 @@
           "strong": 8,
           "danger": 15
         }
-      }
-    }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_en",
@@ -462,8 +501,18 @@
           "strong": 8,
           "danger": 16
         }
-      }
-    }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_eu",
@@ -514,8 +563,18 @@
           "strong": 45,
           "danger": 80
         }
-      }
-    }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_cpa",
@@ -567,7 +626,16 @@
       "strong": 25,
       "danger": 100,
       "max_daily": 50,
-      "source": "EMA PRAC / Endocrine Society GAHT Guideline (Meningioma Risk Limit)"
+      "source": "EMA PRAC / Endocrine Society GAHT Guideline (Meningioma Risk Limit)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -612,6 +680,13 @@
       "max_single": 150,
       "danger_single": 225,
       "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -735,9 +810,18 @@
           "strong": 6000,
           "danger": 10000
         }
-      }
+      },
+      "scope": "daily",
+      "estimated": true
     },
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "hrt_tc",
@@ -804,8 +888,18 @@
           "strong": 150,
           "danger": 300
         }
-      }
-    }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_te",
@@ -872,8 +966,18 @@
           "strong": 100,
           "danger": 250
         }
-      }
-    }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_tu",
@@ -964,8 +1068,18 @@
           "danger": 800,
           "max_daily": 792
         }
-      }
-    }
+      },
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_p4",
@@ -998,7 +1112,7 @@
     ],
     "parameters": {
       "half_life": 6,
-      "volume_of_distribution": 17,
+      "volume_of_distribution": 0.33,
       "ka": 0.8,
       "bioavailability": 0.05,
       "k_clear": 0.1155
@@ -1058,7 +1172,17 @@
           "danger": 600,
           "max_daily": 400
         }
-      }
+      },
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "Vz",
+    "vd_basis_note": "Apparent Vd 17-29L total (not L/kg); numeric fix below.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1100,7 +1224,15 @@
       "max_single": 400,
       "danger_single": 600,
       "estimated": true
-    }
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_mpa",
@@ -1155,8 +1287,18 @@
           "strong": 200,
           "danger": 350
         }
-      }
-    }
+      },
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_leup",
@@ -1196,8 +1338,18 @@
       "common": 7.5,
       "strong": 22.5,
       "danger": 45,
-      "source": "FDA DailyMed SPL (Lupron Depot)"
-    }
+      "source": "FDA DailyMed SPL (Lupron Depot)",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_trip",
@@ -1234,8 +1386,18 @@
       "common": 3.75,
       "strong": 11.25,
       "danger": 22.5,
-      "source": "FDA DailyMed SPL (Trelstar)"
-    }
+      "source": "FDA DailyMed SPL (Trelstar)",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": true
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "hrt_rlx",
@@ -1271,7 +1433,17 @@
       "strong": 120,
       "danger": 240,
       "max_daily": 60,
-      "source": "FDA DailyMed SPL (Evista)"
-    }
+      "source": "FDA DailyMed SPL (Evista)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": true
+    },
+    "estimated_pk": true
   }
 ]

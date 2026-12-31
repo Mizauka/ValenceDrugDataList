@@ -38,7 +38,7 @@
         "total_h": 7.5
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "wakefulness_agent",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -47,12 +47,21 @@
       "strong": 300,
       "danger": 450,
       "max_daily": 400,
-      "source": "FDA DailyMed SPL (Provigil)"
+      "source": "FDA DailyMed SPL (Provigil)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
     "secondary_ddi_classes": [
-      "enzyme_inducing_anticonvulsant"
-    ]
+      "enzyme_inducer_moderate"
+    ],
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_armodafinil",
@@ -91,7 +100,7 @@
         "total_h": 11.5
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "wakefulness_agent",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -100,12 +109,21 @@
       "strong": 250,
       "danger": 400,
       "max_daily": 250,
-      "source": "FDA DailyMed SPL (Nuvigil)"
+      "source": "FDA DailyMed SPL (Nuvigil)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
     "secondary_ddi_classes": [
-      "enzyme_inducing_anticonvulsant"
-    ]
+      "enzyme_inducer_moderate"
+    ],
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_dextromethorphan",
@@ -156,7 +174,9 @@
       "common": 150,
       "strong": 400,
       "danger": 700,
-      "source": "FDA OTC Monograph / PsychonautWiki"
+      "source": "FDA OTC Monograph / PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
     "active_metabolite": {
       "name": "Dextrorphan",
@@ -167,6 +187,13 @@
       "molecular_weight": 257.37,
       "potency_ratio": 1.2,
       "ddi_class": "dissociative"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -216,7 +243,16 @@
       "strong": 15,
       "danger": 30,
       "max_daily": 10,
-      "source": "FDA DailyMed SPL (Ambien)"
+      "source": "FDA DailyMed SPL (Ambien)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -261,9 +297,18 @@
       "strong": 15,
       "danger": 22.5,
       "max_daily": 7.5,
-      "source": "UK EMC SmPC (Zimovane)"
+      "source": "UK EMC SmPC (Zimovane)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tramadol",
@@ -328,7 +373,15 @@
       "molecular_weight": 249.35,
       "potency_ratio": 3.0,
       "ddi_class": "opioid"
-    }
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_alprazolam",
@@ -387,7 +440,16 @@
       "strong": 1.5,
       "danger": 3,
       "max_daily": 4,
-      "source": "FDA DailyMed SPL (Xanax)"
+      "source": "FDA DailyMed SPL (Xanax)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -435,7 +497,16 @@
       "strong": 1.5,
       "danger": 3,
       "max_daily": 4,
-      "source": "FDA DailyMed SPL (Klonopin)"
+      "source": "FDA DailyMed SPL (Klonopin)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -494,6 +565,13 @@
       "molecular_weight": 270.71,
       "potency_ratio": 0.75,
       "ddi_class": "benzodiazepine"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -557,9 +635,17 @@
       "strong": 2.5,
       "danger": 5,
       "max_daily": 6,
-      "source": "FDA DailyMed SPL (Ativan)"
+      "source": "FDA DailyMed SPL (Ativan)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_etizolam",
@@ -611,7 +697,16 @@
       "common": 1,
       "strong": 2,
       "danger": 5,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -666,6 +761,13 @@
       "scope": "single",
       "max_single": 6,
       "danger_single": 18
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -710,7 +812,16 @@
       "strong": 2,
       "danger": 4,
       "max_daily": 2,
-      "source": "European SmPC (Rohypnol)"
+      "source": "European SmPC (Rohypnol)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -814,7 +925,16 @@
       "common": 7.5,
       "strong": 15,
       "danger": 30,
-      "source": "FDA DailyMed SPL / EMA SmPC"
+      "source": "FDA DailyMed SPL / EMA SmPC",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -862,9 +982,18 @@
       "strong": 20,
       "danger": 40,
       "max_daily": 20,
-      "source": "FDA DailyMed SPL (Zaleplon)"
+      "source": "FDA DailyMed SPL (Zaleplon)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_temazepam",
@@ -909,7 +1038,16 @@
       "strong": 30,
       "danger": 60,
       "max_daily": 30,
-      "source": "FDA DailyMed SPL (Restoril)"
+      "source": "FDA DailyMed SPL (Restoril)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -984,9 +1122,18 @@
       "common": 100,
       "strong": 200,
       "danger": 500,
-      "source": "FDA DailyMed SPL (Nembutal)"
+      "source": "FDA DailyMed SPL (Nembutal)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phenobarbital",
@@ -1036,11 +1183,20 @@
       "strong": 120,
       "danger": 300,
       "max_daily": 200,
-      "source": "FDA DailyMed SPL (Phenobarbital)"
+      "source": "FDA DailyMed SPL (Phenobarbital)",
+      "scope": "daily",
+      "estimated": true
     },
     "secondary_ddi_classes": [
       "alcohol_ghb"
-    ]
+    ],
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_amobarbital",
@@ -1088,9 +1244,17 @@
       "common": 50,
       "strong": 75,
       "danger": 188,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_brotizolam",
@@ -1135,7 +1299,16 @@
       "common": 200,
       "strong": 400,
       "danger": 640,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1185,7 +1358,13 @@
       "danger_single": 60,
       "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_clorazepate",
@@ -1235,8 +1414,14 @@
       "max_single": 15,
       "danger_single": 90
     },
-    "estimated_pk": true,
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_delorazepam",
@@ -1278,9 +1463,18 @@
       "common": 0.5,
       "strong": 1.5,
       "danger": 2,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_estazolam",
@@ -1329,9 +1523,18 @@
       "strong": 2,
       "danger": 4,
       "max_daily": 2,
-      "source": "FDA DailyMed SPL (ProSom)"
+      "source": "FDA DailyMed SPL (ProSom)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_flurazepam",
@@ -1374,9 +1577,17 @@
       "strong": 45,
       "danger": 90,
       "max_daily": 30,
-      "source": "FDA DailyMed SPL (Dalmane)"
+      "source": "FDA DailyMed SPL (Dalmane)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_flutazolam",
@@ -1419,9 +1630,18 @@
       "common": 5,
       "strong": 10,
       "danger": 16,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_flutoprazepam",
@@ -1463,9 +1683,18 @@
       "common": 1.5,
       "strong": 3,
       "danger": 6.25,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_halazepam",
@@ -1507,9 +1736,18 @@
       "common": 20,
       "strong": 40,
       "danger": 100,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_librium",
@@ -1558,7 +1796,14 @@
       "danger_single": 100
     },
     "group_id": "chlordiazepoxide",
-    "alias_of": "journal_chlordiazepoxide"
+    "alias_of": "journal_chlordiazepoxide",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nimetazepam",
@@ -1601,9 +1846,18 @@
       "common": 5,
       "strong": 10,
       "danger": 25,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nitrazepam",
@@ -1651,9 +1905,17 @@
       "strong": 10,
       "danger": 20,
       "max_daily": 10,
-      "source": "UK EMC SmPC (Mogadon)"
+      "source": "UK EMC SmPC (Mogadon)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_oxazepam",
@@ -1700,9 +1962,17 @@
       "strong": 30,
       "danger": 75,
       "max_daily": 120,
-      "source": "FDA DailyMed SPL (Serax)"
+      "source": "FDA DailyMed SPL (Serax)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phenazepam",
@@ -1745,7 +2015,16 @@
       "common": 1,
       "strong": 2,
       "danger": 2.5,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1793,9 +2072,18 @@
       "common": 10,
       "strong": 20,
       "danger": 32,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_adinazolam",
@@ -1839,9 +2127,17 @@
       "common": 15,
       "strong": 30,
       "danger": 62.5,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_bentazepam",
@@ -1884,9 +2180,18 @@
       "common": 30,
       "strong": 50,
       "danger": 93.8,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_camazepam",
@@ -1932,9 +2237,18 @@
       "common": 20,
       "strong": 40,
       "danger": 64,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_cinolazepam",
@@ -1978,9 +2292,18 @@
       "common": 30,
       "strong": 60,
       "danger": 150,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_clotiazepam",
@@ -2027,9 +2350,17 @@
       "common": 5,
       "strong": 10,
       "danger": 18.8,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_cloxazolam",
@@ -2068,9 +2399,18 @@
       "common": 3,
       "strong": 6,
       "danger": 15,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ketazolam",
@@ -2109,9 +2449,17 @@
       "common": 15,
       "strong": 30,
       "danger": 75,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_loprazolam",
@@ -2153,9 +2501,18 @@
       "common": 0.5,
       "strong": 1.5,
       "danger": 3.75,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_lormetazepam",
@@ -2199,9 +2556,17 @@
       "common": 1,
       "strong": 2,
       "danger": 3.2,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_medazepam",
@@ -2250,9 +2615,18 @@
       "common": 10,
       "strong": 20,
       "danger": 32,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_mexazolam",
@@ -2297,9 +2671,18 @@
       "common": 0.5,
       "strong": 1.5,
       "danger": 2.5,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nordazepam",
@@ -2343,9 +2726,18 @@
       "common": 5,
       "strong": 15,
       "danger": 37.5,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_oxazolam",
@@ -2388,9 +2780,18 @@
       "common": 10,
       "strong": 15,
       "danger": 37.5,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pinazepam",
@@ -2432,9 +2833,18 @@
       "common": 5,
       "strong": 10,
       "danger": 25,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_quazepam",
@@ -2477,9 +2887,18 @@
       "strong": 30,
       "danger": 60,
       "max_daily": 15,
-      "source": "FDA DailyMed SPL (Doral)"
+      "source": "FDA DailyMed SPL (Doral)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tetrazepam",
@@ -2518,9 +2937,18 @@
       "common": 50,
       "strong": 100,
       "danger": 250,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_zolazepam",
@@ -2620,9 +3048,18 @@
           "strong": 10,
           "danger": 25
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_chlordiazepoxide",
@@ -2671,9 +3108,19 @@
       "strong": 30,
       "danger": 100,
       "max_daily": 100,
-      "source": "FDA DailyMed SPL (Chlordiazepoxide)"
+      "source": "FDA DailyMed SPL (Chlordiazepoxide)",
+      "scope": "single",
+      "max_single": 25,
+      "danger_single": 100
     },
-    "group_id": "chlordiazepoxide"
+    "group_id": "chlordiazepoxide",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_clobenzorex",
@@ -2720,6 +3167,13 @@
       "source": "Mexican SmPC (Asenlix)",
       "estimated": true,
       "max_daily": 30
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -2751,14 +3205,24 @@
     "zh_name": "氯拉卓酸二钾",
     "dosage_tiers": {
       "unit": "mg",
-      "light": 15,
-      "common": 30,
-      "strong": 90,
-      "danger": 135,
+      "light": 7.5,
+      "common": 15,
+      "strong": 30,
+      "danger": 90,
       "max_daily": 90,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL (Tranxene)",
+      "scope": "single",
+      "max_single": 15,
+      "danger_single": 90
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "alias_of": "journal_clorazepate",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_fludiazepam",
@@ -2796,7 +3260,16 @@
       "strong": 1,
       "danger": 2,
       "max_daily": 1.5,
-      "source": "PMDA Japan SmPC (Erispan)"
+      "source": "PMDA Japan SmPC (Erispan)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -2835,7 +3308,16 @@
       "strong": 10,
       "danger": 20,
       "max_daily": 10,
-      "source": "PMDA Japan SmPC (Somelin)"
+      "source": "PMDA Japan SmPC (Somelin)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -2881,9 +3363,17 @@
       "strong": 3,
       "danger": 6,
       "max_daily": 3,
-      "source": "FDA DailyMed SPL (Lunesta)"
+      "source": "FDA DailyMed SPL (Lunesta)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phentermine",
@@ -2922,9 +3412,17 @@
       "strong": 37.5,
       "danger": 75,
       "max_daily": 37.5,
-      "source": "FDA DailyMed SPL (Adipex-P)"
+      "source": "FDA DailyMed SPL (Adipex-P)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_allobarbital",
@@ -2966,9 +3464,18 @@
       "common": 1000,
       "strong": 1500,
       "danger": 2500,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_barbital",
@@ -3010,9 +3517,18 @@
       "common": 300,
       "strong": 600,
       "danger": 1500,
-      "source": "Pharmacopoeia Reference (Barbital)"
+      "source": "Pharmacopoeia Reference (Barbital)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_placdyl",
@@ -3058,9 +3574,18 @@
       "common": 200,
       "strong": 500,
       "danger": 938,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_glutethimide",
@@ -3108,9 +3633,18 @@
       "common": 500,
       "strong": 750,
       "danger": 1200,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_hexobarbital",
@@ -3153,9 +3687,17 @@
       "common": 15,
       "strong": 20,
       "danger": 37.5,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_methyprylon",
@@ -3196,9 +3738,18 @@
       "common": 200,
       "strong": 300,
       "danger": 480,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pemoline",
@@ -3237,9 +3788,18 @@
       "common": 20,
       "strong": 40,
       "danger": 64,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pentazocine",
@@ -3307,9 +3867,17 @@
       "common": 10,
       "strong": 30,
       "danger": 48,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tilidine",
@@ -3354,9 +3922,17 @@
       "common": 50,
       "strong": 100,
       "danger": 160,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_amfecloral",
@@ -3391,7 +3967,14 @@
     "journal_group": "china_class2",
     "estimated_pk": true,
     "tiers_not_applicable": "combination_no_dosing",
-    "tiers_note": "Historical amphetamine + chloral hydrate combination product; no verifiable independent dosing basis found, so no ladder is asserted."
+    "tiers_note": "Historical amphetamine + chloral hydrate combination product; no verifiable independent dosing basis found, so no ladder is asserted.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_thiopental",
@@ -3421,7 +4004,7 @@
         "total_h": 8
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "general_anesthetic",
     "journal_group": "china_class2",
     "zh_name": "硫喷妥钠",
     "estimated_pk": true,
@@ -3436,6 +4019,13 @@
       "source": "Pentothal USPI / SmPC: induction 3-5mg/kg IV (70kg=210-350mg)",
       "max_single": 350,
       "danger_single": 700
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3467,7 +4057,14 @@
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_aprobarbital",
@@ -3512,6 +4109,13 @@
       "estimated": true,
       "max_daily": 160,
       "danger_single": 320
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3558,7 +4162,14 @@
       "danger_single": 150
     },
     "estimated_pk": true,
-    "ddi_class": "stimulant"
+    "ddi_class": "stimulant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_brallobarbital",
@@ -3586,7 +4197,14 @@
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_butabarbital",
@@ -3625,9 +4243,18 @@
       "strong": 100,
       "danger": 250,
       "max_daily": 120,
-      "source": "FDA DailyMed SPL (Butisol)"
+      "source": "FDA DailyMed SPL (Butisol)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_butalbital",
@@ -3673,7 +4300,14 @@
       "max_single": 100,
       "danger_single": 300
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_butethal",
@@ -3716,6 +4350,13 @@
       "source": "Historical butobarbital (Soneryl) hypnotic dose 100-200mg",
       "max_single": 200,
       "danger_single": 400
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3757,9 +4398,18 @@
       "common": 1,
       "strong": 2,
       "danger": 3,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_cyclobarbital",
@@ -3800,6 +4450,13 @@
       "source": "PMDA Japan SmPC (Adorm) / historical references",
       "estimated": true,
       "danger_single": 500
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3836,9 +4493,18 @@
       "strong": 20,
       "danger": 40,
       "max_daily": 120,
-      "source": "NMPA China SmPC (Dezocine)"
+      "source": "NMPA China SmPC (Dezocine)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ethinamate",
@@ -3885,6 +4551,13 @@
       "estimated": true,
       "max_daily": 1000,
       "danger_single": 2000
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3917,7 +4590,7 @@
       "ka": 60.0,
       "bioavailability": 1.0
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "general_anesthetic",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -3930,7 +4603,15 @@
       "source": "FDA DailyMed SPL: Amidate (etomidate) 0.2-0.3mg/kg IV, range 0.2-0.6",
       "max_single": 42,
       "danger_single": 42
-    }
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_fenproporex",
@@ -3971,6 +4652,13 @@
       "source": "Systematic review of obesity trials (Paumgartten 2016)",
       "estimated": true,
       "max_daily": 33.6
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4015,6 +4703,13 @@
       "source": "Historical heptabarbital (Medomin) hypnotic dose 200-400mg",
       "max_single": 400,
       "danger_single": 800
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4053,6 +4748,13 @@
       "source": "INCB S-DDD lefetamine 75mg; Santenol 50mg tablets / 60mg IM",
       "max_single": 60,
       "danger_single": 120
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4096,6 +4798,13 @@
       "source": "FDA label (Sanorex, historical)",
       "estimated": true,
       "max_daily": 3
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4133,6 +4842,13 @@
       "source": "INCB S-DDD / historical SmPC",
       "estimated": true,
       "max_daily": 60
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4177,7 +4893,14 @@
       "max_single": 200,
       "danger_single": 600
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_meprobamate",
@@ -4215,9 +4938,18 @@
       "common": 1200,
       "strong": 2400,
       "danger": 3600,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_metharbital",
@@ -4259,6 +4991,13 @@
       "source": "FDA label (Gemonil, historical)",
       "estimated": true,
       "max_daily": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4278,7 +5017,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
@@ -4286,10 +5025,10 @@
       "half_life": 1.5,
       "volume_of_distribution": 1.1,
       "k_clear": 0.462098,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "general_anesthetic",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -4302,6 +5041,13 @@
       "source": "FDA DailyMed SPL: Brevital (methohexital) induction ~1-1.5mg/kg IV",
       "max_single": 105,
       "danger_single": 210
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4339,9 +5085,17 @@
       "strong": 20,
       "danger": 40,
       "max_daily": 160,
-      "source": "FDA DailyMed SPL (Nubain)"
+      "source": "FDA DailyMed SPL (Nubain)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_perampanel",
@@ -4375,7 +5129,7 @@
       "ka": 6.968,
       "bioavailability": 1.0
     },
-    "ddi_class": "enzyme_inducing_anticonvulsant",
+    "ddi_class": "enzyme_inducer_moderate",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -4384,9 +5138,17 @@
       "strong": 6,
       "danger": 18,
       "max_daily": 6,
-      "source": "FDA DailyMed SPL"
+      "source": "FDA DailyMed SPL",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phendimetrazine",
@@ -4428,7 +5190,14 @@
       "danger_single": 210
     },
     "estimated_pk": true,
-    "ddi_class": "stimulant"
+    "ddi_class": "stimulant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phetharbital",
@@ -4456,7 +5225,14 @@
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
     "tiers_status": "no_verifiable_data",
-    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_proxibarbal",
@@ -4499,6 +5275,13 @@
       "max_daily": 750,
       "max_single": 250,
       "danger_single": 500
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4543,6 +5326,13 @@
       "source": "Historical toxicology references (Sandoptal)",
       "estimated": true,
       "danger_single": 400
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4570,7 +5360,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "general_anesthetic",
     "journal_group": "china_class2",
     "zh_name": "硫戊巴比妥",
     "estimated_pk": true,
@@ -4585,6 +5375,13 @@
       "source": "Historical Surital (thiamylal) induction 3-5mg/kg IV, equipotent to thiopental",
       "max_single": 350,
       "danger_single": 700
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4622,6 +5419,13 @@
       "source": "Historical references (Delvinal)",
       "estimated": true,
       "danger_single": 400
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4664,6 +5468,13 @@
       "source": "WHO ATC/DDD N05CA08: vinylbital DDD 0.15g oral; INCB S-DDD 150mg",
       "max_single": 150,
       "danger_single": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   }
 ]

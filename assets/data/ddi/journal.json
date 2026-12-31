@@ -8,7 +8,11 @@
     "opioid",
     "psychedelic",
     "stimulant",
-    "tramadol"
+    "tramadol",
+    "sympathomimetic",
+    "nonstimulant_adhd",
+    "wakefulness_agent",
+    "mild_stimulant"
   ],
   "classes": [
     {
@@ -37,11 +41,11 @@
     },
     {
       "id": "stimulant",
-      "zh_cn": "兴奋剂",
-      "zh_tw": "興奮劑",
-      "en": "Stimulants",
-      "ja": "精神刺激薬",
-      "examples": "苯丙胺 · 哌甲酯 · 可卡因 · 莫达非尼"
+      "zh_cn": "经典兴奋剂 (苯丙胺/哌甲酯/可卡因类)",
+      "zh_tw": "經典興奮劑 (苯丙胺/哌甲酯/可卡因類)",
+      "en": "Classic Stimulants (Amphetamine/Methylphenidate/Cocaine)",
+      "ja": "古典的刺激薬 (アンフェタミン/メチルフェニデート/コカイン)",
+      "examples": "苯丙胺 · 哌甲酯 · 利右苯丙胺 · 可卡因 · 芬特明"
     },
     {
       "id": "mdma_empathogen",
@@ -74,6 +78,38 @@
       "en": "Tramadol",
       "ja": "トラマドール",
       "examples": "曲马多（阿片 + SNRI 降癫痫阈值）"
+    },
+    {
+      "id": "sympathomimetic",
+      "zh_cn": "拟交感 / 儿茶酚胺类",
+      "zh_tw": "擬交感 / 兒茶酚胺類",
+      "en": "Sympathomimetics / Catecholamines",
+      "ja": "交感神経作動薬 / カテコールアミン",
+      "examples": "肾上腺素 · 伪麻黄碱 · 麻黄碱 · 去氧肾上腺素 · 屈昔多巴"
+    },
+    {
+      "id": "nonstimulant_adhd",
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI)",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI)",
+      "examples": "阿托莫西汀 · 维洛沙嗪 · 安非他酮 · 索安非托"
+    },
+    {
+      "id": "wakefulness_agent",
+      "zh_cn": "促醒药 (莫达非尼类)",
+      "zh_tw": "促醒藥 (莫達非尼類)",
+      "en": "Wakefulness Agents (Modafinil-like)",
+      "ja": "覚醒促進薬 (モダフィニル系)",
+      "examples": "莫达非尼 · 阿莫达非尼 · 替洛利生"
+    },
+    {
+      "id": "mild_stimulant",
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類",
+      "en": "Mild Stimulants / Xanthines & Nootropics",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬",
+      "examples": "尼古丁 · 茶碱 · 可可碱 · 苯吡拉西坦 · 巴拉圭冬青"
     }
   ],
   "interactions": [
@@ -93,7 +129,8 @@
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "opioid",
@@ -110,7 +147,8 @@
         "WHO Guidelines on community management of opioid overdose (2014, updated 2025)",
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "opioid",
@@ -128,7 +166,8 @@
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "opioid",
@@ -144,7 +183,8 @@
         "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352:1112-1120. doi:10.1056/NEJMra041867",
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -160,7 +200,8 @@
         "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352:1112-1120. doi:10.1056/NEJMra041867",
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -176,7 +217,8 @@
         "FDA Drug Monograph: Dextromethorphan & MAOI Contraindication",
         "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -193,7 +235,8 @@
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings",
         "FDA DailyMed SPL: Paxil (paroxetine) - MAOI contraindication, serotonergic drugs"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -210,7 +253,8 @@
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)",
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "mdma_empathogen",
@@ -226,7 +270,8 @@
         "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352:1112-1120. doi:10.1056/NEJMra041867",
         "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "stimulant",
@@ -242,7 +287,8 @@
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
         "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -258,7 +304,8 @@
         "FDA Prescribing Information: Tramadol & MAOI Contraindication",
         "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -275,7 +322,8 @@
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)",
         "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -291,7 +339,8 @@
       "sources": [
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -308,7 +357,8 @@
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)",
         "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -323,7 +373,8 @@
       "sources": [
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -339,7 +390,8 @@
         "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352:1112-1120. doi:10.1056/NEJMra041867",
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -355,7 +407,8 @@
         "FDA Prescribing Information: Tramadol & SSRIs/SNRIs",
         "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "opioid",
@@ -372,7 +425,8 @@
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "alcohol",
@@ -388,7 +442,8 @@
       "sources": [
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": true
     },
     {
       "a": "alcohol_ghb",
@@ -405,7 +460,8 @@
         "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "gabapentinoid",
@@ -423,7 +479,8 @@
         "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
         "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "gabapentinoid",
@@ -439,7 +496,8 @@
       "sources": [
         "FDA Drug Safety Communication: Gabapentinoids & Opioids (2019)"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "sedating_antidepressant",
@@ -457,7 +515,8 @@
         "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
         "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "sedating_antidepressant",
@@ -475,7 +534,8 @@
         "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
         "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -490,7 +550,8 @@
       "sources": [
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -506,7 +567,8 @@
         "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -522,7 +584,8 @@
         "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -537,7 +600,8 @@
       "sources": [
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "opioid",
@@ -553,7 +617,8 @@
         "CDC opioid overdose prevention guidance: polysubstance use (stimulant + opioid)",
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "tramadol",
@@ -569,7 +634,8 @@
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "alcohol",
@@ -586,7 +652,8 @@
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "alcohol_ghb",
@@ -602,7 +669,8 @@
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "stimulant",
@@ -618,38 +686,41 @@
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "benzodiazepine",
       "b": "dissociative",
-      "severity": "unsafe",
+      "severity": "caution",
       "mechanism": "cns_sedation",
       "dose_weighted": true,
-      "zh_cn": "双重镇静易造成深度意识丧失、记忆缺失与气道保护减弱。",
-      "zh_tw": "雙重鎮靜易造成深度意識喪失、記憶缺失與氣道保護減弱。",
-      "en": "Increased sedation, amnesia, and impaired airway protection.",
-      "ja": "二重の鎮静により深い意識消失・健忘・気道防御反射の低下を招きやすくなります。",
+      "zh_cn": "双重镇静易造成深度意识丧失、记忆缺失与气道保护减弱。（第四轮收窄适用面: 氯胺酮/PCP 激越时苯二氮䓬为临床处置; 非医疗场景镇静叠加）",
+      "zh_tw": "雙重鎮靜易造成深度意識喪失、記憶缺失與氣道保護減弱。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Increased sedation, amnesia, and impaired airway protection. (Round-4 scope narrowing: benzodiazepines are clinical management for ketamine/PCP agitation)",
+      "ja": "二重の鎮静により深い意識消失・健忘・気道防御反射の低下を招きやすくなります。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "psychedelic",
       "b": "cannabis",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "psychedelic_modulation",
       "dose_weighted": false,
-      "zh_cn": "大麻可不可预测地剧烈放大致幻强度，易诱发焦虑、思维循环与惊恐。",
-      "zh_tw": "大麻可不可預測地劇烈放大致幻強度，易誘發焦慮、思維循環與驚恐。",
-      "en": "Unpredictably intensifies psychedelic effects; frequent trigger for anxiety or thought loops.",
-      "ja": "大麻が幻覚作用を予測不能に増幅し、強い不安や思考ループ・パニックの引き金になりやすいです。",
+      "zh_cn": "大麻可不可预测地剧烈放大致幻强度，易诱发焦虑、思维循环与惊恐。（第四轮收窄适用面: 效应增强为主, 精神风险个体差异大）",
+      "zh_tw": "大麻可不可預測地劇烈放大致幻強度，易誘發焦慮、思維循環與驚恐。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Unpredictably intensifies psychedelic effects; frequent trigger for anxiety or thought loops. (Round-4 scope narrowing: effect potentiation, individual variation)",
+      "ja": "大麻が幻覚作用を予測不能に増幅し、強い不安や思考ループ・パニックの引き金になりやすいです。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": true
     },
     {
       "a": "psychedelic",
@@ -665,7 +736,8 @@
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "mdma_empathogen",
@@ -681,7 +753,8 @@
         "Hernandez-Lopez C et al. MDMA-ethanol interaction. J Pharmacol Exp Ther 2002;300:236-244",
         "EMA SmPC: estradiol - CYP1A2/CYP3A4 pharmacokinetic interactions; FDA DailyMed SPL: Estrace (estradiol)"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "mdma_empathogen",
@@ -696,7 +769,8 @@
       "sources": [
         "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "mdma_empathogen",
@@ -712,7 +786,8 @@
         "Liechti ME et al. Citalopram attenuation of MDMA effects. Neuropsychopharmacology 2000;22:513-521",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "stimulant",
@@ -728,7 +803,8 @@
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "dxm",
@@ -743,23 +819,25 @@
       "sources": [
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": true
     },
     {
       "a": "hrt_endocrine",
       "b": "stimulant",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "cardiovascular_stimulant",
       "dose_weighted": false,
-      "zh_cn": "注意心率血压变化；大剂量口服雌激素合并血管收缩/吸烟因素需留意血栓风险。",
-      "zh_tw": "注意心率血壓變化；大劑量口服雌激素合併血管收縮/吸煙因素需留意血栓風險。",
-      "en": "Monitor blood pressure and heart rate; watch thrombotic risk factors with oral estrogen.",
-      "ja": "心拍数と血圧の変動に注意し、高用量経口エストロゲン使用時は血栓リスク要因にも留意してください。",
+      "zh_cn": "注意心率血压变化；大剂量口服雌激素合并血管收缩/吸烟因素需留意血栓风险。（第四轮收窄适用面: 仅经典兴奋剂, 心血管证据弱）",
+      "zh_tw": "注意心率血壓變化；大劑量口服雌激素合併血管收縮/吸煙因素需留意血栓風險。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Monitor blood pressure and heart rate; watch thrombotic risk factors with oral estrogen. (Round-4 scope narrowing: classic stimulants only, weak CV evidence)",
+      "ja": "心拍数と血圧の変動に注意し、高用量経口エストロゲン使用時は血栓リスク要因にも留意してください。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "Endocrine Society Clinical Practice Guideline (Cardiovascular Monitoring)",
         "FDA Prescribing Information: Oral Estrogens & Sympathomimetics"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "sedating_antidepressant",
@@ -774,12 +852,13 @@
       "sources": [
         "FDA Prescribing Information: Opioids & Sedating Antidepressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "mood_stabilizer_anticonvulsant",
       "b": "opioid",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "cns_sedation",
       "dose_weighted": true,
       "zh_cn": "可能轻中度叠加嗜睡与头晕，高剂量阿片联用时需留意呼吸状态。",
@@ -790,7 +869,8 @@
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "sedating_antihistamine",
@@ -806,7 +886,8 @@
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "psychedelic",
@@ -821,7 +902,8 @@
       "sources": [
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": true
     },
     {
       "a": "psychedelic",
@@ -836,7 +918,8 @@
       "sources": [
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": true
     },
     {
       "a": "cannabis",
@@ -851,7 +934,8 @@
       "sources": [
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": true
     },
     {
       "a": "psychedelic",
@@ -867,7 +951,8 @@
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity",
         "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "lithium",
@@ -882,7 +967,8 @@
       "sources": [
         "Nayak SM et al. Classic psychedelic coadministration with lithium, but not lamotrigine, is associated with seizures. Pharmacopsychiatry 2021;54:240-245. doi:10.1055/a-1524-2794"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "lithium",
@@ -897,7 +983,8 @@
       "sources": [
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "lithium",
@@ -914,7 +1001,8 @@
         "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings",
         "FDA DailyMed SPL: Lithobid (lithium carbonate) - Drug Interactions & toxicity warnings"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "lithium",
@@ -930,24 +1018,26 @@
         "Nayak SM et al. Classic psychedelic coadministration with lithium, but not lamotrigine, is associated with seizures. Pharmacopsychiatry 2021;54:240-245. doi:10.1055/a-1524-2794",
         "FDA DailyMed SPL: Lithobid (lithium carbonate) - Drug Interactions & toxicity warnings"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "antipsychotic",
       "b": "opioid",
-      "severity": "unsafe",
+      "severity": "caution",
       "mechanism": "cns_sedation",
       "dose_weighted": true,
-      "zh_cn": "中枢镇静、体位性低血压、QT 间期延长及呼吸抑制风险叠加。",
-      "zh_tw": "中樞鎮靜、體位性低血壓、QT 間期延長及呼吸抑制風險疊加。",
-      "en": "Compounding CNS/respiratory depression, orthostatic hypotension, and QT prolongation risk.",
-      "ja": "中枢・呼吸抑制、起立性低血圧、QT延長のリスクが重なります。",
+      "zh_cn": "中枢镇静、体位性低血压、QT 间期延长及呼吸抑制风险叠加。（第四轮收窄适用面: 氯氮平/奥氮平/镇静性抗精神病药+阿片呼吸抑制更强; 类平均非 unsafe）",
+      "zh_tw": "中樞鎮靜、體位性低血壓、QT 間期延長及呼吸抑制風險疊加。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Compounding CNS/respiratory depression, orthostatic hypotension, and QT prolongation risk. (Round-4 scope narrowing: sedating antipsychotics (clozapine/olanzapine) stronger)",
+      "ja": "中枢・呼吸抑制、起立性低血圧、QT延長のリスクが重なります。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs",
         "FDA DailyMed SPL: Risperdal (risperidone) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "antipsychotic",
@@ -963,7 +1053,8 @@
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)",
         "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "antipsychotic",
@@ -971,52 +1062,55 @@
       "severity": "caution",
       "mechanism": "cardiovascular_stimulant",
       "dose_weighted": false,
-      "zh_cn": "多巴胺能作用相互拮抗，可能诱发静坐不能、心血管负担加重或情绪/精神状态波动。",
-      "zh_tw": "多巴胺能作用相互拮抗，可能誘發靜坐不能、心血管負擔加重或情緒/精神狀態波動。",
-      "en": "Opposing dopaminergic effects; may increase akathisia, cardiovascular load, or psychiatric destabilization.",
-      "ja": "ドパミン作用が拮抗し、アカシジア・心血管負荷や精神状態の不安定化を招くことがあります。",
+      "zh_cn": "多巴胺能作用相互拮抗，可能诱发静坐不能、心血管负担加重或情绪/精神状态波动。（第四轮收窄适用面: 仅经典兴奋剂; 与抗精神病药联用多为药效拮抗与心血管监测, 非禁忌）",
+      "zh_tw": "多巴胺能作用相互拮抗，可能誘發靜坐不能、心血管負擔加重或情緒/精神狀態波動。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Opposing dopaminergic effects; may increase akathisia, cardiovascular load, or psychiatric destabilization. (Round-4 scope narrowing: classic stimulants only; pharmacodynamic opposition/CV monitoring)",
+      "ja": "ドパミン作用が拮抗し、アカシジア・心血管負荷や精神状態の不安定化を招くことがあります。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "Hiemke C et al. Consensus guidelines for TDM in neuropsychopharmacology: update 2017. Pharmacopsychiatry 2018;51:9-62. doi:10.1055/s-0043-116492",
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "antipsychotic",
       "b": "psychedelic",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "psychedelic_modulation",
       "dose_weighted": false,
-      "zh_cn": "5-HT2A 受体拮抗会强烈钝化致幻剂效应，切勿因感受变弱而盲目加量以免引发毒性或精神状态失稳。",
-      "zh_tw": "5-HT2A 受體拮抗會強烈鈍化致幻劑效應，切勿因感受變弱而盲目加量以免引發毒性或精神狀態失穩。",
-      "en": "5-HT2A antagonism markedly blunts psychedelics; do not escalate dose to compensate.",
-      "ja": "5-HT2A 受容体拮抗により作用が著しく弱まりますが、補うための増量は危険なため避けてください。",
+      "zh_cn": "5-HT2A 受体拮抗会强烈钝化致幻剂效应，切勿因感受变弱而盲目加量以免引发毒性或精神状态失稳。（第四轮收窄适用面: 主要为抗精神病药钝化迷幻效应, 非安全禁忌）",
+      "zh_tw": "5-HT2A 受體拮抗會強烈鈍化致幻劑效應，切勿因感受變弱而盲目加量以免引發毒性或精神狀態失穩。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "5-HT2A antagonism markedly blunts psychedelics; do not escalate dose to compensate. (Round-4 scope narrowing: mainly blunting of psychedelic effects)",
+      "ja": "5-HT2A 受容体拮抗により作用が著しく弱まりますが、補うための増量は危険なため避けてください。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "Vollenweider et al., NeuroReport 1998 (5-HT2A Antagonism of Psychedelics)",
         "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "estrogen",
       "b": "stimulant",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "cardiovascular_stimulant",
       "dose_weighted": false,
-      "zh_cn": "注意心率血压变化；大剂量口服雌激素合并血管收缩/吸烟因素需留意血栓风险。",
-      "zh_tw": "注意心率血壓變化；大劑量口服雌激素合併血管收縮/吸煙因素需留意血栓風險。",
-      "en": "Monitor blood pressure and heart rate; watch thrombotic risk factors with oral estrogen.",
-      "ja": "心拍数と血圧の変動に注意し、高用量経口エストロゲン使用時は血栓リスク要因にも留意してください。",
+      "zh_cn": "注意心率血压变化；大剂量口服雌激素合并血管收缩/吸烟因素需留意血栓风险。（第四轮收窄适用面: 仅经典兴奋剂）",
+      "zh_tw": "注意心率血壓變化；大劑量口服雌激素合併血管收縮/吸煙因素需留意血栓風險。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Monitor blood pressure and heart rate; watch thrombotic risk factors with oral estrogen. (Round-4 scope narrowing: classic stimulants only)",
+      "ja": "心拍数と血圧の変動に注意し、高用量経口エストロゲン使用時は血栓リスク要因にも留意してください。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "Endocrine Society Clinical Practice Guideline (Cardiovascular Monitoring)",
         "FDA Prescribing Information: Oral Estrogens & Sympathomimetics"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2026-12",
+      "unverified": false
     },
     {
       "a": "lamotrigine",
       "b": "opioid",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "cns_sedation",
       "dose_weighted": true,
       "zh_cn": "可能轻中度叠加嗜睡与头晕，高剂量阿片联用时需留意呼吸状态。",
@@ -1027,12 +1121,13 @@
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "FDA DailyMed SPL: Lamictal (lamotrigine) - estrogen-containing products, valproate, CNS depressants"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "valproate",
       "b": "opioid",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "cns_sedation",
       "dose_weighted": true,
       "zh_cn": "可能轻中度叠加嗜睡与头晕，高剂量阿片联用时需留意呼吸状态。",
@@ -1043,22 +1138,24 @@
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
         "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "enzyme_inducing_anticonvulsant",
       "b": "opioid",
-      "severity": "unsafe",
-      "mechanism": "cns_sedation",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
       "dose_weighted": true,
-      "zh_cn": "酶诱导性抗癫痫药与阿片类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。苯巴比妥/扑米酮与阿片联用呼吸抑制风险最高；诱导剂还可降低美沙酮等阿片暴露致戒断。",
-      "zh_tw": "酶誘導性抗癲癇藥與阿片類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。苯巴比妥/撲米酮與阿片併用呼吸抑制風險最高；誘導劑還可降低美沙酮等阿片暴露致戒斷。",
-      "en": "Additive sedation from enzyme-inducing anticonvulsants and opioids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Phenobarbital/primidone with opioids carry the highest respiratory-depression risk; inducers can also lower methadone-type opioid exposure and precipitate withdrawal.",
-      "ja": "酵素誘導性抗てんかん薬とオピオイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。フェノバルビタール・プリミドンとオピオイドでは呼吸抑制リスクが最も高く、誘導薬はメサドン等の曝露を下げ離脱を招くこともあります。",
+      "zh_cn": "酶诱导性抗癫痫药与阿片类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。苯巴比妥/扑米酮与阿片联用呼吸抑制风险最高；诱导剂还可降低美沙酮等阿片暴露致戒断。（第四轮收窄适用面: 强诱导降低阿片暴露/戒断; 苯巴比妥成员镇静叠加）",
+      "zh_tw": "酶誘導性抗癲癇藥與阿片類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。苯巴比妥/撲米酮與阿片併用呼吸抑制風險最高；誘導劑還可降低美沙酮等阿片暴露致戒斷。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and opioids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Phenobarbital/primidone with opioids carry the highest respiratory-depression risk; inducers can also lower methadone-type opioid exposure and precipitate withdrawal. (Round-4 scope narrowing: induction lowers opioid exposure/withdrawal; phenobarbital sedation)",
+      "ja": "酵素誘導性抗てんかん薬とオピオイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。フェノバルビタール・プリミドンとオピオイドでは呼吸抑制リスクが最も高く、誘導薬はメサドン等の曝露を下げ離脱を招くこともあります。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "enzyme_inducing_anticonvulsant",
@@ -1074,22 +1171,24 @@
         "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
         "FDA Prescribing Information: Tramadol — Seizure & CYP Interactions (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "enzyme_inducing_anticonvulsant",
       "b": "stimulant",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "cyp_metabolic",
       "dose_weighted": false,
-      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低兴奋剂血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。安非他酮、托莫西汀等暴露下降较明显，苯丙胺类受影响较小。",
-      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低興奮劑血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。安非他酮、托莫西汀等暴露下降較明顯，苯丙胺類受影響較小。",
-      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower stimulants exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. Bupropion and atomoxetine exposure falls most clearly; amphetamines are less affected.",
-      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、精神刺激薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。ブプロピオン・アトモキセチンの曝露低下が目立ち、アンフェタミン類への影響は小さめです。",
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低兴奋剂血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。安非他酮、托莫西汀等暴露下降较明显，苯丙胺类受影响较小。（第四轮收窄适用面: 仅经典兴奋剂; 苯丙胺/哌甲酯非 CYP 主代谢）",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低興奮劑血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。安非他酮、托莫西汀等暴露下降較明顯，苯丙胺類受影響較小。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower stimulants exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. Bupropion and atomoxetine exposure falls most clearly; amphetamines are less affected. (Round-4 scope narrowing: amphetamine/methylphenidate not primarily CYP-cleared)",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、精神刺激薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。ブプロピオン・アトモキセチンの曝露低下が目立ち、アンフェタミン類への影響は小さめです。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "z_drug",
@@ -1106,7 +1205,8 @@
         "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
         "FDA Boxed Warning: Benzodiazepines & Opioids / CNS Depressants (2020 class labeling)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "z_drug",
@@ -1122,7 +1222,8 @@
       "sources": [
         "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "z_drug",
@@ -1138,7 +1239,8 @@
         "FDA DailyMed SPL: Ambien (zolpidem) - CNS depressants",
         "FDA DailyMed SPL: Ketalar (ketamine) - CNS depressants / anaesthetics"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "z_drug",
@@ -1154,7 +1256,8 @@
         "FDA DailyMed SPL: Ambien (zolpidem) - CNS depressants",
         "UNVERIFIED: no direct clinical study of Z-drug + DXM; class CNS-depressant extrapolation only"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "z_drug",
@@ -1169,7 +1272,8 @@
       "sources": [
         "UNVERIFIED: harm-reduction reports only; no clinical study of Z-drugs blunting psychedelic effects"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": true
     },
     {
       "a": "snri",
@@ -1184,7 +1288,8 @@
       "sources": [
         "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "snri",
@@ -1200,7 +1305,8 @@
         "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)",
         "FDA Prescribing Information: Tramadol — Serotonin Syndrome & Seizure (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "snri",
@@ -1215,7 +1321,8 @@
       "sources": [
         "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "snri",
@@ -1230,7 +1337,8 @@
       "sources": [
         "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "ssri",
@@ -1245,7 +1353,8 @@
       "sources": [
         "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "gaba_b_agonist",
@@ -1261,7 +1370,8 @@
       "sources": [
         "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "gaba_b_agonist",
@@ -1277,7 +1387,8 @@
       "sources": [
         "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "muscle_relaxant",
@@ -1293,7 +1404,8 @@
       "sources": [
         "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "muscle_relaxant",
@@ -1308,23 +1420,25 @@
       "sources": [
         "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "qt_prolonging",
       "b": "opioid",
-      "severity": "unsafe",
+      "severity": "caution",
       "mechanism": "qt_prolongation",
       "dose_weighted": false,
-      "zh_cn": "QT 延长药与阿片类均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。风险主要来自美沙酮（CredibleMeds 已知风险，剂量相关），其他阿片 QT 影响较小但镇静仍叠加。",
-      "zh_tw": "QT 延長藥與阿片類均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。風險主要來自美沙酮（CredibleMeds 已知風險，劑量相關），其他阿片 QT 影響較小但鎮靜仍疊加。",
-      "en": "Both QT-prolonging agents and opioids can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Risk is driven mainly by methadone (CredibleMeds known risk, dose-related); other opioids affect QT less but sedation still adds up.",
-      "ja": "QT 延長薬とオピオイドはいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。リスクは主にメサドン（CredibleMeds 既知リスク、用量依存）によるもので、他のオピオイドの QT 影響は小さめですが鎮静は重なります。",
+      "zh_cn": "QT 延长药与阿片类均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。风险主要来自美沙酮（CredibleMeds 已知风险，剂量相关），其他阿片 QT 影响较小但镇静仍叠加。（第四轮收窄适用面: 美沙酮 QT 为主, 其余阿片弱）",
+      "zh_tw": "QT 延長藥與阿片類均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。風險主要來自美沙酮（CredibleMeds 已知風險，劑量相關），其他阿片 QT 影響較小但鎮靜仍疊加。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Both QT-prolonging agents and opioids can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Risk is driven mainly by methadone (CredibleMeds known risk, dose-related); other opioids affect QT less but sedation still adds up. (Round-4 scope narrowing: methadone-driven QT risk)",
+      "ja": "QT 延長薬とオピオイドはいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。リスクは主にメサドン（CredibleMeds 既知リスク、用量依存）によるもので、他のオピオイドの QT 影響は小さめですが鎮静は重なります。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
         "FDA Prescribing Information: Methadone — QT Prolongation & Torsades (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "qt_prolonging",
@@ -1339,22 +1453,24 @@
       "sources": [
         "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "anticholinergic_agent",
       "b": "opioid",
-      "severity": "caution",
+      "severity": "lowRisk",
       "mechanism": "anticholinergic",
       "dose_weighted": true,
-      "zh_cn": "强抗胆碱能药与阿片类抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。便秘与尿潴留叠加最常见。",
-      "zh_tw": "強抗膽鹼能藥與阿片類抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。便秘與尿瀦留疊加最常見。",
-      "en": "Additive anticholinergic burden from strong anticholinergics and opioids can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Constipation and urinary retention stacking is most common.",
-      "ja": "強い抗コリン薬とオピオイドの抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。便秘と尿閉の重なりが最もよくみられます。",
+      "zh_cn": "强抗胆碱能药与阿片类抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。便秘与尿潴留叠加最常见。（第四轮收窄适用面: 便秘/尿潴留叠加为主）",
+      "zh_tw": "強抗膽鹼能藥與阿片類抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。便秘與尿瀦留疊加最常見。（第四輪收窄適用面，詳見簡體說明）",
+      "en": "Additive anticholinergic burden from strong anticholinergics and opioids can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Constipation and urinary retention stacking is most common. (Round-4 scope narrowing: constipation/urinary retention)",
+      "ja": "強い抗コリン薬とオピオイドの抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。便秘と尿閉の重なりが最もよくみられます。（第4ラウンドで適用範囲を限定）",
       "sources": [
         "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "hypotensive_agent",
@@ -1369,7 +1485,8 @@
       "sources": [
         "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "hypotensive_agent",
@@ -1384,7 +1501,8 @@
       "sources": [
         "FDA Prescribing Information: Guanfacine ER / Clonidine ER — Adjunctive ADHD Therapy (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "cyp_inhibitor",
@@ -1399,7 +1517,8 @@
       "sources": [
         "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
     },
     {
       "a": "cyp_inhibitor",
@@ -1415,7 +1534,1275 @@
         "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
         "FDA Prescribing Information: Cannabidiol (Epidiolex) — CYP Interactions (DailyMed)"
       ],
-      "reviewed_at": "2027-01"
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "maoi",
+      "severity": "danger",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 单胺氧化酶抑制剂 (MAOI): 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 间接拟交感药 (伪麻黄碱/麻黄碱/苯乙胺) 最强, 可致高血压危象; 直接升压药亦增强",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 單胺氧化酶抑制劑 (MAOI): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + MAOIs: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: strongest for indirect agents (pseudoephedrine/ephedrine/phenethylamine); hypertensive crisis",
+      "ja": "交感神経作動薬 / カテコールアミン と MAO 阻害薬 (MAOI): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "maoi",
+      "severity": "danger",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 单胺氧化酶抑制剂 (MAOI): 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 阿托莫西汀/安非他酮说明书禁忌 MAOI",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 單胺氧化酶抑制劑 (MAOI): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + MAOIs: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: atomoxetine/bupropion labels contraindicate MAOIs",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と MAO 阻害薬 (MAOI): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "maoi",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 单胺氧化酶抑制剂 (MAOI): 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 促醒+MAOI 血压/兴奋叠加, 证据有限",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 單胺氧化酶抑制劑 (MAOI): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Wakefulness Agents (Modafinil-like) + MAOIs: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: limited evidence",
+      "ja": "覚醒促進薬 (モダフィニル系) と MAO 阻害薬 (MAOI): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "mild_stimulant",
+      "b": "maoi",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类 与 单胺氧化酶抑制剂 (MAOI): 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 茶碱/尼古丁等弱兴奋, 类平均风险低",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類 與 單胺氧化酶抑制劑 (MAOI): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Mild Stimulants / Xanthines & Nootropics + MAOIs: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: low class-average risk",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬 と MAO 阻害薬 (MAOI): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "tramadol",
+      "severity": "caution",
+      "mechanism": "seizure_threshold",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 曲马多: 降低惊厥阈值。",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 曲馬多: 降低驚厥閾值。",
+      "en": "Sympathomimetics / Catecholamines + Tramadol: lowered seizure threshold.",
+      "ja": "交感神経作動薬 / カテコールアミン と トラマドール: 痙攣閾値の低下。",
+      "sources": [
+        "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "tramadol",
+      "severity": "unsafe",
+      "mechanism": "seizure_threshold",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 曲马多: 降低惊厥阈值。 适用面: 安非他酮降低惊厥阈值最突出",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 曲馬多: 降低驚厥閾值。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Tramadol: lowered seizure threshold. Scope: bupropion seizure risk dominates",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と トラマドール: 痙攣閾値の低下。",
+      "sources": [
+        "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "tramadol",
+      "severity": "lowRisk",
+      "mechanism": "seizure_threshold",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 曲马多: 降低惊厥阈值。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 曲馬多: 降低驚厥閾值。",
+      "en": "Wakefulness Agents (Modafinil-like) + Tramadol: lowered seizure threshold.",
+      "ja": "覚醒促進薬 (モダフィニル系) と トラマドール: 痙攣閾値の低下。",
+      "sources": [
+        "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "mild_stimulant",
+      "b": "tramadol",
+      "severity": "caution",
+      "mechanism": "seizure_threshold",
+      "dose_weighted": true,
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类 与 曲马多: 降低惊厥阈值。 适用面: 茶碱惊厥风险为主",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類 與 曲馬多: 降低驚厥閾值。",
+      "en": "Mild Stimulants / Xanthines & Nootropics + Tramadol: lowered seizure threshold. Scope: theophylline-driven",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬 と トラマドール: 痙攣閾値の低下。",
+      "sources": [
+        "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "dxm",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 右美沙芬 (DXM): 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 右美沙芬 (DXM): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + DXM: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "交感神経作動薬 / カテコールアミン と デキストロメトルファン (DXM): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "dxm",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 右美沙芬 (DXM): 代谢酶诱导/抑制改变对方血药浓度。 适用面: 安非他酮 CYP2D6 抑制升高 DXM",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 右美沙芬 (DXM): 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + DXM: enzyme induction/inhibition alters exposure. Scope: bupropion CYP2D6 inhibition raises DXM",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と デキストロメトルファン (DXM): 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "dxm",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 右美沙芬 (DXM): 存在药效学/药代学相互作用。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 右美沙芬 (DXM): 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + DXM: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "覚醒促進薬 (モダフィニル系) と デキストロメトルファン (DXM): 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "opioid",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 阿片类: 存在药效学/药代学相互作用。 适用面: 非经典兴奋剂无 speedball 谱",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 阿片類: 存在藥效學/藥代學相互作用。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Opioids: pharmacodynamic/pharmacokinetic interaction. Scope: no speedball profile",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と オピオイド: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "CDC opioid overdose prevention guidance: polysubstance use (stimulant + opioid)",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "opioid",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 阿片类: 存在药效学/药代学相互作用。 适用面: 临床可联用, 注意掩盖镇静",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 阿片類: 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + Opioids: pharmacodynamic/pharmacokinetic interaction. Scope: used clinically; may mask sedation",
+      "ja": "覚醒促進薬 (モダフィニル系) と オピオイド: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "CDC opioid overdose prevention guidance: polysubstance use (stimulant + opioid)",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "alcohol",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 酒精 (乙醇): 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 升压药与酒精无经典兴奋剂掩盖醉酒谱",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 酒精 (乙醇): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + Alcohol (Ethanol): additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: no intoxication-masking profile",
+      "ja": "交感神経作動薬 / カテコールアミン と アルコール (エタノール): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "Pennings EJM et al. Alcohol-cocaine interaction (cocaethylene). Addiction 2002;97:773-783",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "seizure_threshold",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 酒精 (乙醇): 降低惊厥阈值。 适用面: 安非他酮+酒精惊厥/镇静",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 酒精 (乙醇): 降低驚厥閾值。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Alcohol (Ethanol): lowered seizure threshold. Scope: bupropion + alcohol seizure/sedation",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と アルコール (エタノール): 痙攣閾値の低下。",
+      "sources": [
+        "Pennings EJM et al. Alcohol-cocaine interaction (cocaethylene). Addiction 2002;97:773-783",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 酒精 (乙醇): 存在药效学/药代学相互作用。 适用面: 掩盖醉酒感, 不降低酒精损害",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 酒精 (乙醇): 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + Alcohol (Ethanol): pharmacodynamic/pharmacokinetic interaction. Scope: masks intoxication without reducing impairment",
+      "ja": "覚醒促進薬 (モダフィニル系) と アルコール (エタノール): 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "Pennings EJM et al. Alcohol-cocaine interaction (cocaethylene). Addiction 2002;97:773-783",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "mild_stimulant",
+      "b": "alcohol",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类 与 酒精 (乙醇): 存在药效学/药代学相互作用。",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類 與 酒精 (乙醇): 存在藥效學/藥代學相互作用。",
+      "en": "Mild Stimulants / Xanthines & Nootropics + Alcohol (Ethanol): pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬 と アルコール (エタノール): 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "Pennings EJM et al. Alcohol-cocaine interaction (cocaethylene). Addiction 2002;97:773-783",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "alcohol_ghb",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 GHB / 巴比妥 / 强镇静催眠药: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 GHB / 巴比妥 / 強鎮靜催眠藥: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + GHB / Barbiturates / Strong Sedative-Hypnotics: additive CNS/respiratory depression.",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と GHB / バルビツール酸系 / 強鎮静催眠薬: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "alcohol_ghb",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 GHB / 巴比妥 / 强镇静催眠药: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。 适用面: 掩盖强镇静, 呼吸抑制风险不降",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 GHB / 巴比妥 / 強鎮靜催眠藥: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Wakefulness Agents (Modafinil-like) + GHB / Barbiturates / Strong Sedative-Hypnotics: additive CNS/respiratory depression. Scope: masks sedation; respiratory risk remains",
+      "ja": "覚醒促進薬 (モダフィニル系) と GHB / バルビツール酸系 / 強鎮静催眠薬: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "mild_stimulant",
+      "b": "alcohol_ghb",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类 与 GHB / 巴比妥 / 强镇静催眠药: 存在药效学/药代学相互作用。",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類 與 GHB / 巴比妥 / 強鎮靜催眠藥: 存在藥效學/藥代學相互作用。",
+      "en": "Mild Stimulants / Xanthines & Nootropics + GHB / Barbiturates / Strong Sedative-Hypnotics: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬 と GHB / バルビツール酸系 / 強鎮静催眠薬: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "mdma_empathogen",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 MDMA / 共情剂: 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 MDMA / 共情劑: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + MDMA / Empathogens: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "交感神経作動薬 / カテコールアミン と MDMA / エンパソゲン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "mdma_empathogen",
+      "severity": "caution",
+      "mechanism": "seizure_threshold",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 MDMA / 共情剂: 降低惊厥阈值。 适用面: 安非他酮 CYP2D6/惊厥",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 MDMA / 共情劑: 降低驚厥閾值。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + MDMA / Empathogens: lowered seizure threshold. Scope: bupropion CYP2D6/seizure",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と MDMA / エンパソゲン: 痙攣閾値の低下。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "mdma_empathogen",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 MDMA / 共情剂: 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 MDMA / 共情劑: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Wakefulness Agents (Modafinil-like) + MDMA / Empathogens: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "覚醒促進薬 (モダフィニル系) と MDMA / エンパソゲン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "mild_stimulant",
+      "b": "mdma_empathogen",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类 与 MDMA / 共情剂: 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類 與 MDMA / 共情劑: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Mild Stimulants / Xanthines & Nootropics + MDMA / Empathogens: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬 と MDMA / エンパソゲン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "psychedelic",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 致幻剂: 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 致幻劑: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + Psychedelics: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "交感神経作動薬 / カテコールアミン と サイケデリックス: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "psychedelic",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 致幻剂: 存在药效学/药代学相互作用。",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 致幻劑: 存在藥效學/藥代學相互作用。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Psychedelics: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と サイケデリックス: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "psychedelic",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 致幻剂: 存在药效学/药代学相互作用。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 致幻劑: 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + Psychedelics: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "覚醒促進薬 (モダフィニル系) と サイケデリックス: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "caffeine",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 咖啡因: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 伪麻黄碱+咖啡因升压叠加",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 咖啡因: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + Caffeine: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: pseudoephedrine + caffeine pressor effect",
+      "ja": "交感神経作動薬 / カテコールアミン と カフェイン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "caffeine",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 咖啡因: 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 咖啡因: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Caffeine: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と カフェイン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "caffeine",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 咖啡因: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 促醒叠加, 失眠/焦虑/心悸",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 咖啡因: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Wakefulness Agents (Modafinil-like) + Caffeine: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: additive wakefulness, insomnia, palpitations",
+      "ja": "覚醒促進薬 (モダフィニル系) と カフェイン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "mild_stimulant",
+      "b": "caffeine",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类 与 咖啡因: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 黄嘌呤叠加为主",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類 與 咖啡因: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Mild Stimulants / Xanthines & Nootropics + Caffeine: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: xanthine overlap",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬 と カフェイン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 抗精神病药 (D2 拮抗/部分激动): 血压降低/直立性低血压叠加。 适用面: α 阻滞抗精神病药可逆转肾上腺素升压 (肾上腺素翻转)",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 抗精神病藥 (D2 拮抗/部分激動): 血壓降低/直立性低血壓疊加。",
+      "en": "Sympathomimetics / Catecholamines + Antipsychotics: additive hypotension/orthostasis. Scope: alpha-blocking antipsychotics can reverse epinephrine pressor effect",
+      "ja": "交感神経作動薬 / カテコールアミン と 抗精神病薬: 低血圧・起立性低血圧の相加。",
+      "sources": [
+        "Hiemke C et al. Consensus guidelines for TDM in neuropsychopharmacology: update 2017. Pharmacopsychiatry 2018;51:9-62. doi:10.1055/s-0043-116492",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "antipsychotic",
+      "severity": "lowRisk",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 抗精神病药 (D2 拮抗/部分激动): 代谢酶诱导/抑制改变对方血药浓度。 适用面: CYP2D6 相关浓度变化为主",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 抗精神病藥 (D2 拮抗/部分激動): 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Antipsychotics: enzyme induction/inhibition alters exposure. Scope: mainly CYP2D6 exposure changes",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と 抗精神病薬: 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "Hiemke C et al. Consensus guidelines for TDM in neuropsychopharmacology: update 2017. Pharmacopsychiatry 2018;51:9-62. doi:10.1055/s-0043-116492",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "antipsychotic",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 抗精神病药 (D2 拮抗/部分激动): 存在药效学/药代学相互作用。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 抗精神病藥 (D2 拮抗/部分激動): 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + Antipsychotics: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "覚醒促進薬 (モダフィニル系) と 抗精神病薬: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "Hiemke C et al. Consensus guidelines for TDM in neuropsychopharmacology: update 2017. Pharmacopsychiatry 2018;51:9-62. doi:10.1055/s-0043-116492",
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "enzyme_inducing_anticonvulsant",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 强酶诱导剂 (CYP/P-gp, 旧 id 保留): 代谢酶诱导/抑制改变对方血药浓度。 适用面: 强诱导剂降低阿托莫西汀/安非他酮暴露",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 強酶誘導劑 (CYP/P-gp, 舊 id 保留): 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Strong Enzyme Inducers (CYP/P-gp; legacy id): enzyme induction/inhibition alters exposure. Scope: strong inducers lower atomoxetine/bupropion exposure",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と 強い酵素誘導薬 (CYP/P-gp、旧ID維持): 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "enzyme_inducing_anticonvulsant",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 强酶诱导剂 (CYP/P-gp, 旧 id 保留): 代谢酶诱导/抑制改变对方血药浓度。 适用面: 强诱导剂降低莫达非尼暴露",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 強酶誘導劑 (CYP/P-gp, 舊 id 保留): 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Wakefulness Agents (Modafinil-like) + Strong Enzyme Inducers (CYP/P-gp; legacy id): enzyme induction/inhibition alters exposure. Scope: strong inducers lower modafinil exposure",
+      "ja": "覚醒促進薬 (モダフィニル系) と 強い酵素誘導薬 (CYP/P-gp、旧ID維持): 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "mild_stimulant",
+      "b": "enzyme_inducing_anticonvulsant",
+      "severity": "lowRisk",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "弱兴奋 / 黄嘌呤·益智类 与 强酶诱导剂 (CYP/P-gp, 旧 id 保留): 代谢酶诱导/抑制改变对方血药浓度。 适用面: 茶碱 CYP1A2 为主",
+      "zh_tw": "弱興奮 / 黃嘌呤·益智類 與 強酶誘導劑 (CYP/P-gp, 舊 id 保留): 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Mild Stimulants / Xanthines & Nootropics + Strong Enzyme Inducers (CYP/P-gp; legacy id): enzyme induction/inhibition alters exposure. Scope: theophylline CYP1A2",
+      "ja": "弱い刺激薬 / キサンチン・向知性薬 と 強い酵素誘導薬 (CYP/P-gp、旧ID維持): 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "enzyme_inducer_moderate",
+      "severity": "lowRisk",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 中/弱酶诱导剂: 代谢酶诱导/抑制改变对方血药浓度。",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 中/弱酶誘導劑: 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Moderate/Weak Enzyme Inducers: enzyme induction/inhibition alters exposure.",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と 中程度/弱い酵素誘導薬: 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "enzyme_inducer_moderate",
+      "severity": "lowRisk",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 中/弱酶诱导剂: 代谢酶诱导/抑制改变对方血药浓度。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 中/弱酶誘導劑: 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Wakefulness Agents (Modafinil-like) + Moderate/Weak Enzyme Inducers: enzyme induction/inhibition alters exposure.",
+      "ja": "覚醒促進薬 (モダフィニル系) と 中程度/弱い酵素誘導薬: 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "snri",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 SNRI (5-HT/NE 再摄取抑制剂): 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 去甲肾上腺素能升压叠加",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 SNRI (5-HT/NE 再攝取抑制劑): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + SNRIs: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: noradrenergic pressor overlap",
+      "ja": "交感神経作動薬 / カテコールアミン と SNRI (セロトニン・ノルアドレナリン再取り込み阻害薬): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "snri",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 SNRI (5-HT/NE 再摄取抑制剂): 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 阿托莫西汀/安非他酮+SNRI 血压心率与惊厥",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 SNRI (5-HT/NE 再攝取抑制劑): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + SNRIs: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: BP/HR and seizure",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と SNRI (セロトニン・ノルアドレナリン再取り込み阻害薬): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "snri",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 SNRI (5-HT/NE 再摄取抑制剂): 存在药效学/药代学相互作用。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 SNRI (5-HT/NE 再攝取抑制劑): 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + SNRIs: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "覚醒促進薬 (モダフィニル系) と SNRI (セロトニン・ノルアドレナリン再取り込み阻害薬): 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "ssri",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 SSRI / 血清素能抗抑郁药 (处方): 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 SSRI / 血清素能抗憂鬱藥 (處方): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + SSRIs / Prescription Serotonergic Antidepressants: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "交感神経作動薬 / カテコールアミン と SSRI / 処方セロトニン系抗うつ薬: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "ssri",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 SSRI / 血清素能抗抑郁药 (处方): 代谢酶诱导/抑制改变对方血药浓度。 适用面: 安非他酮 CYP2D6 抑制升高 SSRI; 阿托莫西汀经 CYP2D6 代谢",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 SSRI / 血清素能抗憂鬱藥 (處方): 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + SSRIs / Prescription Serotonergic Antidepressants: enzyme induction/inhibition alters exposure. Scope: bupropion CYP2D6 inhibition; atomoxetine CYP2D6 substrate",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と SSRI / 処方セロトニン系抗うつ薬: 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "ssri",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 SSRI / 血清素能抗抑郁药 (处方): 存在药效学/药代学相互作用。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 SSRI / 血清素能抗憂鬱藥 (處方): 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + SSRIs / Prescription Serotonergic Antidepressants: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "覚醒促進薬 (モダフィニル系) と SSRI / 処方セロトニン系抗うつ薬: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 降压 / 交感抑制药: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 升压/降压药效拮抗; β 阻滞+肾上腺素风险",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 降壓 / 交感抑制藥: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + Hypotensive / Sympatholytic Agents: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: pressor/antihypertensive opposition; beta-blocker + epinephrine",
+      "ja": "交感神経作動薬 / カテコールアミン と 降圧薬・交感神経抑制薬: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA Prescribing Information: Guanfacine ER / Clonidine ER — Adjunctive ADHD Therapy (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 降压 / 交感抑制药: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 阿托莫西汀升血压心率; 与可乐定/胍法辛联用需监测",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 降壓 / 交感抑制藥: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Hypotensive / Sympatholytic Agents: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: atomoxetine raises BP/HR; monitor with clonidine/guanfacine",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と 降圧薬・交感神経抑制薬: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA Prescribing Information: Guanfacine ER / Clonidine ER — Adjunctive ADHD Therapy (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "hypotensive_agent",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 降压 / 交感抑制药: 存在药效学/药代学相互作用。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 降壓 / 交感抑制藥: 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + Hypotensive / Sympatholytic Agents: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "覚醒促進薬 (モダフィニル系) と 降圧薬・交感神経抑制薬: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA Prescribing Information: Guanfacine ER / Clonidine ER — Adjunctive ADHD Therapy (DailyMed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "stimulant",
+      "b": "sympathomimetic",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "经典兴奋剂 (苯丙胺/哌甲酯/可卡因类) 与 拟交感 / 儿茶酚胺类: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 升压叠加",
+      "zh_tw": "經典興奮劑 (苯丙胺/哌甲酯/可卡因類) 與 擬交感 / 兒茶酚胺類: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Classic Stimulants (Amphetamine/Methylphenidate/Cocaine) + Sympathomimetics / Catecholamines: additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: additive pressor effect",
+      "ja": "古典的刺激薬 (アンフェタミン/メチルフェニデート/コカイン) と 交感神経作動薬 / カテコールアミン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "stimulant",
+      "b": "nonstimulant_adhd",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "经典兴奋剂 (苯丙胺/哌甲酯/可卡因类) 与 非兴奋 ADHD / NRI·NDRI 药: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: ADHD 联用需监测血压心率/惊厥 (安非他酮)",
+      "zh_tw": "經典興奮劑 (苯丙胺/哌甲酯/可卡因類) 與 非興奮 ADHD / NRI·NDRI 藥: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Classic Stimulants (Amphetamine/Methylphenidate/Cocaine) + Non-Stimulant ADHD Agents (NRI/NDRI): additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: monitor BP/HR and seizure (bupropion)",
+      "ja": "古典的刺激薬 (アンフェタミン/メチルフェニデート/コカイン) と 非刺激性ADHD治療薬 (NRI/NDRI): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "stimulant",
+      "b": "wakefulness_agent",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "经典兴奋剂 (苯丙胺/哌甲酯/可卡因类) 与 促醒药 (莫达非尼类): 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "經典興奮劑 (苯丙胺/哌甲酯/可卡因類) 與 促醒藥 (莫達非尼類): 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Classic Stimulants (Amphetamine/Methylphenidate/Cocaine) + Wakefulness Agents (Modafinil-like): additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "古典的刺激薬 (アンフェタミン/メチルフェニデート/コカイン) と 覚醒促進薬 (モダフィニル系): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "stimulant",
+      "b": "mild_stimulant",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "经典兴奋剂 (苯丙胺/哌甲酯/可卡因类) 与 弱兴奋 / 黄嘌呤·益智类: 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "經典興奮劑 (苯丙胺/哌甲酯/可卡因類) 與 弱興奮 / 黃嘌呤·益智類: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Classic Stimulants (Amphetamine/Methylphenidate/Cocaine) + Mild Stimulants / Xanthines & Nootropics: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "古典的刺激薬 (アンフェタミン/メチルフェニデート/コカイン) と 弱い刺激薬 / キサンチン・向知性薬: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "sympathomimetic",
+      "b": "nonstimulant_adhd",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "拟交感 / 儿茶酚胺类 与 非兴奋 ADHD / NRI·NDRI 药: 心血管兴奋叠加 (心率/血压升高、心律失常)。 适用面: 阿托莫西汀+升压药血压叠加",
+      "zh_tw": "擬交感 / 兒茶酚胺類 與 非興奮 ADHD / NRI·NDRI 藥: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Sympathomimetics / Catecholamines + Non-Stimulant ADHD Agents (NRI/NDRI): additive cardiovascular stimulation (HR/BP, arrhythmia). Scope: atomoxetine + pressor agents",
+      "ja": "交感神経作動薬 / カテコールアミン と 非刺激性ADHD治療薬 (NRI/NDRI): 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "nonstimulant_adhd",
+      "b": "wakefulness_agent",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "非兴奋 ADHD / NRI·NDRI 药 与 促醒药 (莫达非尼类): 存在药效学/药代学相互作用。",
+      "zh_tw": "非興奮 ADHD / NRI·NDRI 藥 與 促醒藥 (莫達非尼類): 存在藥效學/藥代學相互作用。",
+      "en": "Non-Stimulant ADHD Agents (NRI/NDRI) + Wakefulness Agents (Modafinil-like): pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "非刺激性ADHD治療薬 (NRI/NDRI) と 覚醒促進薬 (モダフィニル系): 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "wakefulness_agent",
+      "b": "mild_stimulant",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "促醒药 (莫达非尼类) 与 弱兴奋 / 黄嘌呤·益智类: 存在药效学/药代学相互作用。",
+      "zh_tw": "促醒藥 (莫達非尼類) 與 弱興奮 / 黃嘌呤·益智類: 存在藥效學/藥代學相互作用。",
+      "en": "Wakefulness Agents (Modafinil-like) + Mild Stimulants / Xanthines & Nootropics: pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "覚醒促進薬 (モダフィニル系) と 弱い刺激薬 / キサンチン・向知性薬: 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA DailyMed SPL: Strattera (atomoxetine) / Wellbutrin (bupropion) / Provigil (modafinil) - Drug Interactions (class extrapolation, subclass-narrowed)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonergic_supplement",
+      "b": "dxm",
+      "severity": "unsafe",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "血清素能补充剂 / 草药 与 右美沙芬 (DXM): 血清素能叠加, 有血清素综合征风险。",
+      "zh_tw": "血清素能補充劑 / 草藥 與 右美沙芬 (DXM): 血清素能疊加, 有血清素症候群風險。",
+      "en": "Serotonergic Supplements / Herbal + DXM: additive serotonergic effects; serotonin syndrome risk.",
+      "ja": "セロトニン系サプリメント / ハーブ と デキストロメトルファン (DXM): セロトニン作用の相加によるセロトニン症候群のリスク。",
+      "sources": [
+        "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352:1112-1120. doi:10.1056/NEJMra041867",
+        "FDA OTC monograph / DailyMed: dextromethorphan - MAOI contraindication and serotonergic warnings",
+        "FDA DailyMed SPL: Paxil (paroxetine) - MAOI contraindication, serotonergic drugs"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonergic_supplement",
+      "b": "tramadol",
+      "severity": "unsafe",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "血清素能补充剂 / 草药 与 曲马多: 血清素能叠加, 有血清素综合征风险。",
+      "zh_tw": "血清素能補充劑 / 草藥 與 曲馬多: 血清素能疊加, 有血清素症候群風險。",
+      "en": "Serotonergic Supplements / Herbal + Tramadol: additive serotonergic effects; serotonin syndrome risk.",
+      "ja": "セロトニン系サプリメント / ハーブ と トラマドール: セロトニン作用の相加によるセロトニン症候群のリスク。",
+      "sources": [
+        "FDA Prescribing Information: Tramadol & SSRIs/SNRIs",
+        "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonergic_supplement",
+      "b": "mdma_empathogen",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "血清素能补充剂 / 草药 与 MDMA / 共情剂: 血清素能叠加, 有血清素综合征风险。",
+      "zh_tw": "血清素能補充劑 / 草藥 與 MDMA / 共情劑: 血清素能疊加, 有血清素症候群風險。",
+      "en": "Serotonergic Supplements / Herbal + MDMA / Empathogens: additive serotonergic effects; serotonin syndrome risk.",
+      "ja": "セロトニン系サプリメント / ハーブ と MDMA / エンパソゲン: セロトニン作用の相加によるセロトニン症候群のリスク。",
+      "sources": [
+        "Liechti ME et al. Citalopram attenuation of MDMA effects. Neuropsychopharmacology 2000;22:513-521",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonergic_supplement",
+      "b": "stimulant",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "血清素能补充剂 / 草药 与 经典兴奋剂 (苯丙胺/哌甲酯/可卡因类): 血清素能叠加, 有血清素综合征风险。",
+      "zh_tw": "血清素能補充劑 / 草藥 與 經典興奮劑 (苯丙胺/哌甲酯/可卡因類): 血清素能疊加, 有血清素症候群風險。",
+      "en": "Serotonergic Supplements / Herbal + Classic Stimulants (Amphetamine/Methylphenidate/Cocaine): additive serotonergic effects; serotonin syndrome risk.",
+      "ja": "セロトニン系サプリメント / ハーブ と 古典的刺激薬 (アンフェタミン/メチルフェニデート/コカイン): セロトニン作用の相加によるセロトニン症候群のリスク。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonergic_supplement",
+      "b": "nonstimulant_adhd",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "血清素能补充剂 / 草药 与 非兴奋 ADHD / NRI·NDRI 药: 代谢酶诱导/抑制改变对方血药浓度。 适用面: 安非他酮 CYP2D6 / 圣约翰草诱导",
+      "zh_tw": "血清素能補充劑 / 草藥 與 非興奮 ADHD / NRI·NDRI 藥: 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Serotonergic Supplements / Herbal + Non-Stimulant ADHD Agents (NRI/NDRI): enzyme induction/inhibition alters exposure. Scope: bupropion CYP2D6; St John's wort induction",
+      "ja": "セロトニン系サプリメント / ハーブ と 非刺激性ADHD治療薬 (NRI/NDRI): 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA DailyMed SPL: Zoloft (sertraline) - serotonergic drugs & St John's wort warnings (class extrapolation)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonergic_supplement",
+      "b": "sympathomimetic",
+      "severity": "lowRisk",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": true,
+      "zh_cn": "血清素能补充剂 / 草药 与 拟交感 / 儿茶酚胺类: 心血管兴奋叠加 (心率/血压升高、心律失常)。",
+      "zh_tw": "血清素能補充劑 / 草藥 與 擬交感 / 兒茶酚胺類: 心血管興奮疊加 (心率/血壓升高、心律不整)。",
+      "en": "Serotonergic Supplements / Herbal + Sympathomimetics / Catecholamines: additive cardiovascular stimulation (HR/BP, arrhythmia).",
+      "ja": "セロトニン系サプリメント / ハーブ と 交感神経作動薬 / カテコールアミン: 心血管刺激の相加 (心拍・血圧上昇、不整脈)。",
+      "sources": [
+        "FDA DailyMed SPL: Zoloft (sertraline) - serotonergic drugs & St John's wort warnings (class extrapolation)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonergic_supplement",
+      "b": "wakefulness_agent",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": true,
+      "zh_cn": "血清素能补充剂 / 草药 与 促醒药 (莫达非尼类): 存在药效学/药代学相互作用。",
+      "zh_tw": "血清素能補充劑 / 草藥 與 促醒藥 (莫達非尼類): 存在藥效學/藥代學相互作用。",
+      "en": "Serotonergic Supplements / Herbal + Wakefulness Agents (Modafinil-like): pharmacodynamic/pharmacokinetic interaction.",
+      "ja": "セロトニン系サプリメント / ハーブ と 覚醒促進薬 (モダフィニル系): 薬力学的/薬物動態学的相互作用。",
+      "sources": [
+        "FDA DailyMed SPL: Zoloft (sertraline) - serotonergic drugs & St John's wort warnings (class extrapolation)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "orexin_antagonist",
+      "b": "tramadol",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "食欲素受体拮抗剂 (安眠) 与 曲马多: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "食慾素受體拮抗劑 (安眠) 與 曲馬多: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Orexin Receptor Antagonists + Tramadol: additive CNS/respiratory depression.",
+      "ja": "オレキシン受容体拮抗薬 と トラマドール: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Belsomra (suvorexant) / Dayvigo (lemborexant) - CNS depressants, alcohol, CYP3A interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "orexin_antagonist",
+      "b": "dissociative",
+      "severity": "lowRisk",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "食欲素受体拮抗剂 (安眠) 与 其他解离剂: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "食慾素受體拮抗劑 (安眠) 與 其他解離劑: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Orexin Receptor Antagonists + Dissociatives: additive CNS/respiratory depression.",
+      "ja": "オレキシン受容体拮抗薬 と その他の解離性物質: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Belsomra (suvorexant) / Dayvigo (lemborexant) - CNS depressants, alcohol, CYP3A interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "orexin_antagonist",
+      "b": "dxm",
+      "severity": "lowRisk",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "食欲素受体拮抗剂 (安眠) 与 右美沙芬 (DXM): 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "食慾素受體拮抗劑 (安眠) 與 右美沙芬 (DXM): 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Orexin Receptor Antagonists + DXM: additive CNS/respiratory depression.",
+      "ja": "オレキシン受容体拮抗薬 と デキストロメトルファン (DXM): 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Belsomra (suvorexant) / Dayvigo (lemborexant) - CNS depressants, alcohol, CYP3A interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "neurosteroid_gaba",
+      "b": "opioid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "神经甾体 GABA-A 正变构调节剂 与 阿片类: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。 适用面: 中枢抑制叠加, 监测呼吸",
+      "zh_tw": "神經甾體 GABA-A 正變構調節劑 與 阿片類: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Neurosteroid GABA-A PAMs + Opioids: additive CNS/respiratory depression. Scope: additive CNS depression",
+      "ja": "神経ステロイド GABA-A PAM と オピオイド: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Zurzuvae (zuranolone) / Ztalmy (ganaxolone) - CNS depressants & alcohol"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "neurosteroid_gaba",
+      "b": "dissociative",
+      "severity": "lowRisk",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "神经甾体 GABA-A 正变构调节剂 与 其他解离剂: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "神經甾體 GABA-A 正變構調節劑 與 其他解離劑: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Neurosteroid GABA-A PAMs + Dissociatives: additive CNS/respiratory depression.",
+      "ja": "神経ステロイド GABA-A PAM と その他の解離性物質: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Zurzuvae (zuranolone) / Ztalmy (ganaxolone) - CNS depressants & alcohol"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "neurosteroid_gaba",
+      "b": "dxm",
+      "severity": "lowRisk",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "神经甾体 GABA-A 正变构调节剂 与 右美沙芬 (DXM): 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "神經甾體 GABA-A 正變構調節劑 與 右美沙芬 (DXM): 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Neurosteroid GABA-A PAMs + DXM: additive CNS/respiratory depression.",
+      "ja": "神経ステロイド GABA-A PAM と デキストロメトルファン (DXM): 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Zurzuvae (zuranolone) / Ztalmy (ganaxolone) - CNS depressants & alcohol"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "neurosteroid_gaba",
+      "b": "tramadol",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "神经甾体 GABA-A 正变构调节剂 与 曲马多: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "神經甾體 GABA-A 正變構調節劑 與 曲馬多: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Neurosteroid GABA-A PAMs + Tramadol: additive CNS/respiratory depression.",
+      "ja": "神経ステロイド GABA-A PAM と トラマドール: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Zurzuvae (zuranolone) / Ztalmy (ganaxolone) - CNS depressants & alcohol"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "enzyme_inducer_moderate",
+      "b": "opioid",
+      "severity": "lowRisk",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "中/弱酶诱导剂 与 阿片类: 代谢酶诱导/抑制改变对方血药浓度。",
+      "zh_tw": "中/弱酶誘導劑 與 阿片類: 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Moderate/Weak Enzyme Inducers + Opioids: enzyme induction/inhibition alters exposure.",
+      "ja": "中程度/弱い酵素誘導薬 と オピオイド: 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA DailyMed SPL: Trileptal (oxcarbazepine) / Topamax (topiramate) - enzyme induction interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "enzyme_inducer_moderate",
+      "b": "tramadol",
+      "severity": "lowRisk",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "中/弱酶诱导剂 与 曲马多: 代谢酶诱导/抑制改变对方血药浓度。",
+      "zh_tw": "中/弱酶誘導劑 與 曲馬多: 代謝酶誘導/抑制改變對方血藥濃度。",
+      "en": "Moderate/Weak Enzyme Inducers + Tramadol: enzyme induction/inhibition alters exposure.",
+      "ja": "中程度/弱い酵素誘導薬 と トラマドール: 酵素誘導/阻害による血中濃度の変化。",
+      "sources": [
+        "FDA DailyMed SPL: Trileptal (oxcarbazepine) / Topamax (topiramate) - enzyme induction interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonin_1a_agonist",
+      "b": "dxm",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "5-HT1A 部分激动抗焦虑药 与 右美沙芬 (DXM): 血清素能叠加, 有血清素综合征风险。",
+      "zh_tw": "5-HT1A 部分激動抗焦慮藥 與 右美沙芬 (DXM): 血清素能疊加, 有血清素症候群風險。",
+      "en": "5-HT1A Partial Agonist Anxiolytics + DXM: additive serotonergic effects; serotonin syndrome risk.",
+      "ja": "5-HT1A部分作動性抗不安薬 と デキストロメトルファン (DXM): セロトニン作用の相加によるセロトニン症候群のリスク。",
+      "sources": [
+        "FDA DailyMed SPL: Buspar (buspirone) - MAOI contraindication, serotonergic & CYP3A interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonin_1a_agonist",
+      "b": "tramadol",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "5-HT1A 部分激动抗焦虑药 与 曲马多: 血清素能叠加, 有血清素综合征风险。",
+      "zh_tw": "5-HT1A 部分激動抗焦慮藥 與 曲馬多: 血清素能疊加, 有血清素症候群風險。",
+      "en": "5-HT1A Partial Agonist Anxiolytics + Tramadol: additive serotonergic effects; serotonin syndrome risk.",
+      "ja": "5-HT1A部分作動性抗不安薬 と トラマドール: セロトニン作用の相加によるセロトニン症候群のリスク。",
+      "sources": [
+        "FDA DailyMed SPL: Buspar (buspirone) - MAOI contraindication, serotonergic & CYP3A interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "serotonin_1a_agonist",
+      "b": "mdma_empathogen",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "5-HT1A 部分激动抗焦虑药 与 MDMA / 共情剂: 血清素能叠加, 有血清素综合征风险。",
+      "zh_tw": "5-HT1A 部分激動抗焦慮藥 與 MDMA / 共情劑: 血清素能疊加, 有血清素症候群風險。",
+      "en": "5-HT1A Partial Agonist Anxiolytics + MDMA / Empathogens: additive serotonergic effects; serotonin syndrome risk.",
+      "ja": "5-HT1A部分作動性抗不安薬 と MDMA / エンパソゲン: セロトニン作用の相加によるセロトニン症候群のリスク。",
+      "sources": [
+        "FDA DailyMed SPL: Buspar (buspirone) - MAOI contraindication, serotonergic & CYP3A interactions"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "kava",
+      "b": "opioid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "卡瓦 (镇静草药) 与 阿片类: 中枢抑制/镇静叠加, 可致嗜睡、共济失调, 严重时呼吸抑制。",
+      "zh_tw": "卡瓦 (鎮靜草藥) 與 阿片類: 中樞抑制/鎮靜疊加, 可致嗜睡、共濟失調, 嚴重時呼吸抑制。",
+      "en": "Kava (Sedative Herbal) + Opioids: additive CNS/respiratory depression.",
+      "ja": "カヴァ (鎮静ハーブ) と オピオイド: 中枢抑制・鎮静の相加により呼吸抑制の恐れ。",
+      "sources": [
+        "FDA Consumer Advisory 2002: kava hepatotoxicity; NCCIH Kava safety summary (sedative interactions)"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "opioid_antagonist",
+      "b": "opioid",
+      "severity": "lowRisk",
+      "mechanism": "other",
+      "dose_weighted": false,
+      "zh_cn": "阿片拮抗剂 (纳洛酮等) 是阿片过量的逆转/急救药, 不是常规联用警告: 过量时应立即使用并呼叫急救。阿片依赖者可出现戒断症状; 纳曲酮治疗期间阿片镇痛会被阻断, 强行大剂量阿片可致过量。",
+      "zh_tw": "鴉片拮抗劑 (納洛酮等) 是鴉片過量的逆轉/急救藥, 不是常規聯用警告: 過量時應立即使用並呼叫急救。鴉片依賴者可出現戒斷症狀; 納曲酮治療期間鴉片鎮痛會被阻斷。",
+      "en": "Opioid antagonists (e.g. naloxone) are reversal/rescue medicines, not a routine co-use warning: use immediately in overdose and call emergency services. May precipitate withdrawal in opioid dependence; naltrexone blocks opioid analgesia.",
+      "ja": "オピオイド拮抗薬 (ナロキソン等) は過量時の拮抗・救命薬であり通常の併用警告ではない。過量時は直ちに使用し救急要請。依存者では離脱症状の恐れ。",
+      "sources": [
+        "FDA DailyMed SPL: Narcan (naloxone) / Vivitrol (naltrexone) - opioid antagonism & precipitated withdrawal"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
+    },
+    {
+      "a": "opioid_antagonist",
+      "b": "tramadol",
+      "severity": "caution",
+      "mechanism": "seizure_threshold",
+      "dose_weighted": false,
+      "zh_cn": "纳洛酮可逆转曲马多的阿片成分, 但不逆转其惊厥与血清素毒性, 逆转后仍需急救监测; 这不是延迟使用纳洛酮的理由。",
+      "zh_tw": "納洛酮可逆轉曲馬多的鴉片成分, 但不逆轉其驚厥與血清素毒性, 逆轉後仍需急救監測; 這不是延遲使用納洛酮的理由。",
+      "en": "Naloxone reverses tramadol's opioid component but not its seizure/serotonergic toxicity; monitor after reversal. This is not a reason to delay naloxone.",
+      "ja": "ナロキソンはトラマドールのオピオイド作用を拮抗するが痙攣・セロトニン毒性は逆転しない。投与を遅らせる理由にはならない。",
+      "sources": [
+        "FDA DailyMed SPL: Narcan (naloxone); Ultram (tramadol) - seizure & serotonergic warnings"
+      ],
+      "reviewed_at": "2027-01",
+      "unverified": false
     }
   ]
 }

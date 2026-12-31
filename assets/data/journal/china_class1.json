@@ -22,7 +22,6 @@
     },
     "journal_group": "china_class1",
     "zh_name": "右哌甲酯/丝氨酸右哌甲酯",
-    "estimated_pk": true,
     "ddi_class": "stimulant",
     "dosage_tiers": {
       "unit": "mg",
@@ -34,6 +33,14 @@
       "source": "FDA DailyMed SPL (Azstarys)",
       "estimated": true,
       "max_daily": 52.3
+    },
+    "vd_basis": "VdF",
+    "vd_basis_note": "Label mean apparent Vd 29.3L/kg oral; CL/F 3.6L/h/kg.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -75,6 +82,13 @@
       "source": "FDA DailyMed SPL: Byfavo (remimazolam) 5mg IV initial, 2.5mg supplements",
       "max_single": 5,
       "danger_single": 20
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -194,9 +208,17 @@
           "strong": 25,
           "danger": 50
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_methamphetamine",
@@ -364,9 +386,17 @@
           "strong": 20,
           "danger": 60
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_focalin",
@@ -414,9 +444,17 @@
       "common": 20,
       "strong": 30,
       "danger": 40,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_lisdexamfetamine",
@@ -455,11 +493,20 @@
       "common": 30,
       "strong": 60,
       "danger": 90,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
     "ddi_class": "stimulant",
     "group_id": "lisdexamfetamine",
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_cannabis",
@@ -479,11 +526,11 @@
     "routes": [
       {
         "route": "oral",
-        "unit": "mg"
+        "unit": "mg THC"
       },
       {
         "route": "smoked",
-        "unit": "mg"
+        "unit": "mg THC"
       }
     ],
     "parameters": {
@@ -535,7 +582,7 @@
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
     "dosage_tiers": {
-      "unit": "mg",
+      "unit": "mg THC",
       "light": 2.5,
       "common": 5,
       "strong": 10,
@@ -543,23 +590,32 @@
       "source": "PsychonautWiki",
       "routes": {
         "oral": {
-          "unit": "mg",
+          "unit": "mg THC",
           "light": 2.5,
           "common": 5,
           "strong": 10,
           "danger": 25
         },
         "smoked": {
-          "unit": "mg",
+          "unit": "mg THC",
           "light": 0.4,
           "common": 2,
           "strong": 4,
           "danger": 10
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
     "molecular_weight": 314.46,
-    "group_id": "thc"
+    "group_id": "thc",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_dmt",
@@ -670,9 +726,18 @@
           "strong": 40,
           "danger": 60
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_gbl",
@@ -719,9 +784,17 @@
       "common": 0.9,
       "strong": 1.5,
       "danger": 3,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ketamine",
@@ -813,7 +886,16 @@
           "strong": 300,
           "danger": 450
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -882,7 +964,16 @@
       "common": 75,
       "strong": 150,
       "danger": 300,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -933,7 +1024,16 @@
       "common": 200,
       "strong": 400,
       "danger": 800,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1027,9 +1127,17 @@
           "strong": 40,
           "danger": 60
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nitrous",
@@ -1081,7 +1189,16 @@
       "common": 8,
       "strong": 16,
       "danger": 40,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1135,10 +1252,19 @@
       "common": 1,
       "strong": 2.5,
       "danger": 4,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
     "group_id": "ghb",
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_lsa",
@@ -1227,6 +1353,13 @@
       "source": "PsychonautWiki / TripSit (LSA, via package insert shard)",
       "estimated": true,
       "danger_single": 400
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1277,9 +1410,18 @@
       "common": 60,
       "strong": 100,
       "danger": 145,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_mdma",
@@ -1358,9 +1500,18 @@
       "common": 80,
       "strong": 120,
       "danger": 150,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pcp",
@@ -1478,9 +1629,17 @@
           "strong": 8,
           "danger": 15
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_peyote",
@@ -1536,7 +1695,6 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "estimated_pk": true,
     "dosage_tiers": {
       "unit": "g",
       "light": 15,
@@ -1547,6 +1705,13 @@
       "source": "TripSit (peyote, via package insert shard)",
       "estimated": true,
       "danger_single": 40
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1596,9 +1761,17 @@
       "common": 1500,
       "strong": 3500,
       "danger": 5600,
-      "source": "TripSit (dried Psilocybe cubensis)"
+      "source": "TripSit (dried Psilocybe cubensis)",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_psilocin",
@@ -1666,9 +1839,17 @@
       "common": 15,
       "strong": 25,
       "danger": 40,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_secobarbital",
@@ -1716,9 +1897,18 @@
       "common": 50,
       "strong": 150,
       "danger": 375,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ayahuasca",
@@ -1735,7 +1925,7 @@
     "routes": [
       {
         "route": "oral",
-        "unit": "mg"
+        "unit": "mg DMT"
       }
     ],
     "parameters": {
@@ -1758,7 +1948,7 @@
     "journal_group": "china_class1",
     "estimated_pk": true,
     "dosage_tiers": {
-      "unit": "mg",
+      "unit": "mg DMT",
       "light": 20,
       "common": 35,
       "strong": 60,
@@ -1769,6 +1959,16 @@
       "max_single": 70,
       "danger_single": 140,
       "note": "mg = DMT equivalent in the brew, not brew volume or vine mass; beta-carboline (harmine/harmaline/THH) content is not expressed by this unit and varies by preparation. 1.0 mg/kg (70 mg at 70 kg) was reported exceedingly high by volunteers; danger is a severity anchor (2x that), not a toxicity threshold."
+    },
+    "secondary_ddi_classes": [
+      "maoi"
+    ],
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -1824,7 +2024,16 @@
       "common": 0.25,
       "strong": 0.5,
       "danger": 1.88,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1840,11 +2049,11 @@
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 432.5,
-    "dose_unit": "mg",
+    "dose_unit": "µg",
     "routes": [
       {
-        "route": "oral",
-        "unit": "mg"
+        "route": "vaporized",
+        "unit": "µg"
       }
     ],
     "parameters": {
@@ -1866,7 +2075,7 @@
         "total_h": 0.875
       }
     },
-    "ddi_class": "psychedelic",
+    "ddi_class": "dissociative",
     "journal_group": "china_class1",
     "estimated_pk": true,
     "dosage_tiers": {
@@ -1880,6 +2089,13 @@
       "source": "Johnson et al. PMC3089685: inhaled salvinorin A 0.375-21 mcg/kg; 200-500mcg strong effects",
       "max_single": 500,
       "danger_single": 1000
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -1966,9 +2182,18 @@
           "strong": 50,
           "danger": 125
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_psilocybin",
@@ -2009,9 +2234,17 @@
       "common": 10,
       "strong": 25,
       "danger": 50,
-      "source": "PsychonautWiki (pure psilocybin)"
+      "source": "PsychonautWiki (pure psilocybin)",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_amfepramone",
@@ -2056,6 +2289,13 @@
       "source": "FDA DailyMed SPL (diethylpropion)",
       "estimated": true,
       "max_daily": 75
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -2106,10 +2346,20 @@
       "common": 30,
       "strong": 60,
       "danger": 90,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
     "group_id": "lisdexamfetamine",
-    "alias_of": "journal_lisdexamfetamine"
+    "alias_of": "journal_lisdexamfetamine",
+    "vd_basis": "unknown",
+    "alias_note": "equivalence_factor retained: prodrug-to-dexamfetamine conversion vs canonical.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_dexedrine",
@@ -2199,9 +2449,17 @@
           "strong": 16,
           "danger": 30
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_adderall",
@@ -2298,9 +2556,17 @@
           "strong": 40,
           "danger": 75
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_cocaine",
@@ -2438,7 +2704,16 @@
           "strong": 30,
           "danger": 45
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2480,7 +2755,9 @@
       "common": 100,
       "strong": 150,
       "danger": 200,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
     "active_metabolite": {
       "name": "Morphine",
@@ -2491,6 +2768,13 @@
       "molecular_weight": 285.34,
       "potency_ratio": 10.0,
       "ddi_class": "opioid"
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2608,7 +2892,16 @@
           "strong": 25,
           "danger": 50
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2653,7 +2946,16 @@
       "common": 10,
       "strong": 25,
       "danger": 40,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2746,7 +3048,16 @@
           "strong": 20,
           "danger": 30
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2881,9 +3192,17 @@
           "strong": 20,
           "danger": 30
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_methadone",
@@ -2929,7 +3248,16 @@
       "common": 5,
       "strong": 15,
       "danger": 30,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -2974,9 +3302,18 @@
       "common": 100,
       "strong": 150,
       "danger": 200,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ethylmorphine",
@@ -3017,9 +3354,18 @@
       "common": 50,
       "strong": 100,
       "danger": 200,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_fentanyl",
@@ -3122,7 +3468,16 @@
           "strong": 50,
           "danger": 100
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3221,9 +3576,17 @@
           "strong": 4,
           "danger": 8
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_hydromorphone",
@@ -3341,7 +3704,16 @@
           "strong": 4,
           "danger": 8
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3426,9 +3798,18 @@
           "strong": 200,
           "danger": 375
         }
-      }
+      },
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_oxymorphone",
@@ -3492,7 +3873,16 @@
       "common": 10,
       "strong": 20,
       "danger": 30,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3540,7 +3930,16 @@
       "common": 100,
       "strong": 200,
       "danger": 500,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3588,7 +3987,17 @@
       "common": 50,
       "strong": 75,
       "danger": 150,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "Vz",
+    "vd_basis_note": "Label IV Vz 540L/70=7.71.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3636,9 +4045,18 @@
       "common": 65,
       "strong": 100,
       "danger": 200,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_sufentanil",
@@ -3699,9 +4117,18 @@
       "common": 5,
       "strong": 10,
       "danger": 25,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_opium",
@@ -3760,7 +4187,16 @@
       "common": 100,
       "strong": 175,
       "danger": 280,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -3800,9 +4236,21 @@
       "common": 15,
       "strong": 30,
       "danger": 60,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "secondary_ddi_classes": [
+      "cyp_inhibitor"
+    ],
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ephedrine",
@@ -3839,7 +4287,7 @@
         "total_h": 3.5
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "sympathomimetic",
     "journal_group": "china_class1",
     "dosage_tiers": {
       "unit": "mg",
@@ -3847,7 +4295,16 @@
       "common": 20,
       "strong": 30,
       "danger": 50,
-      "source": "PsychonautWiki"
+      "source": "PsychonautWiki",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -3907,9 +4364,18 @@
       "common": 5,
       "strong": 10,
       "danger": 25,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ketobemidone",
@@ -3954,7 +4420,16 @@
       "common": 5,
       "strong": 10,
       "danger": 16,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4004,9 +4479,18 @@
       "common": 5,
       "strong": 7.5,
       "danger": 12.5,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_marinol",
@@ -4048,14 +4532,24 @@
     "journal_group": "china_class1",
     "dosage_tiers": {
       "unit": "mg",
-      "light": 10,
-      "common": 20,
-      "strong": 30,
-      "danger": 62.5,
-      "source": "TripSit"
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 20,
+      "max_daily": 20,
+      "scope": "daily",
+      "estimated": true,
+      "source": "FDA Marinol label: max 20mg/day divided (appetite); tiers estimated from label range"
     },
     "group_id": "thc",
-    "is_parent": true
+    "is_parent": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nicomorphine",
@@ -4105,9 +4599,18 @@
       "common": 5,
       "strong": 10,
       "danger": 25,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phenmetrazine",
@@ -4155,9 +4658,18 @@
       "common": 25,
       "strong": 50,
       "danger": 80,
-      "source": "TripSit"
+      "source": "TripSit",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_propoxyphene",
@@ -4181,7 +4693,7 @@
       "half_life": 9,
       "volume_of_distribution": 12,
       "k_clear": 0.077,
-      "ka": 2.3581,
+      "ka": 2.0437,
       "bioavailability": 0.4
     },
     "duration_phases": {
@@ -4198,15 +4710,21 @@
       "unit": "mg",
       "light": 30,
       "common": 65,
-      "strong": 150,
-      "danger": 300,
+      "strong": 100,
+      "danger": 200,
+      "source": "PsychonautWiki",
       "scope": "single",
-      "source": "TripSit / FDA label (Darvon, withdrawn)",
-      "estimated": true,
-      "max_daily": 390,
-      "danger_single": 300
+      "danger_single": 200,
+      "estimated": true
     },
-    "alias_of": "journal_dextropropoxyphene"
+    "alias_of": "journal_dextropropoxyphene",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_coca",
@@ -4220,7 +4738,6 @@
     "category": "Other",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
     "molecular_weight": 303.35,
     "dose_unit": "mg",
     "routes": [
@@ -4239,7 +4756,14 @@
     "journal_group": "china_class1",
     "ddi_class": "stimulant",
     "tiers_not_applicable": "plant_variable",
-    "tiers_note": "Dose basis would be g of dried leaf, but cocaine content of cultivated coca leaf varies approx 0.11-1.02% of dry weight (WHO ECDD 2025) and extraction depends on alkali, chewing duration and preparation (tea approx 1 g/cup vs chewing approx 20-60 g/day). No verifiable single ladder; tiers intentionally absent rather than fabricated."
+    "tiers_note": "Dose basis would be g of dried leaf, but cocaine content of cultivated coca leaf varies approx 0.11-1.02% of dry weight (WHO ECDD 2025) and extraction depends on alkali, chewing duration and preparation (tea approx 1 g/cup vs chewing approx 20-60 g/day). No verifiable single ladder; tiers intentionally absent rather than fabricated.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_psilocybe_cubensis",
@@ -4252,12 +4776,11 @@
     "category": "Other",
     "model_type": "one_compartment",
     "depot_model": false,
-    "estimated_pk": true,
-    "dose_unit": "mg",
+    "dose_unit": "g",
     "routes": [
       {
         "route": "oral",
-        "unit": "mg"
+        "unit": "g"
       }
     ],
     "parameters": {
@@ -4279,6 +4802,13 @@
       "source": "PsychonautWiki (Psilocybe cubensis)",
       "estimated": true,
       "danger_single": 5
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4289,11 +4819,11 @@
     "model_type": "one_compartment",
     "depot_model": false,
     "estimated_pk": true,
-    "dose_unit": "mg",
+    "dose_unit": "g",
     "routes": [
       {
-        "route": "oral",
-        "unit": "mg"
+        "route": "smoked",
+        "unit": "g"
       }
     ],
     "parameters": {
@@ -4304,7 +4834,7 @@
       "bioavailability": 0.75
     },
     "journal_group": "china_class1",
-    "ddi_class": "psychedelic",
+    "ddi_class": "dissociative",
     "dosage_tiers": {
       "unit": "g",
       "light": 0.1,
@@ -4316,6 +4846,13 @@
       "source": "Drugs.com monograph / ethnobotanical report: 0.25-0.75g dried leaf smoked",
       "max_single": 0.75,
       "danger_single": 1
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4358,7 +4895,15 @@
       "estimated": true,
       "danger_single": 50
     },
-    "alias_of": "journal_marinol"
+    "alias_of": "journal_marinol",
+    "vd_basis": "unknown",
+    "alias_note": "Same substance as dronabinol (journal_marinol); tiers here are single-dose, canonical tiers are label daily divided dose. Difference declared, not aligned.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_acetyldihydrocodeine",
@@ -4404,6 +4949,13 @@
       "source": "INCB S-DDD: acetyldihydrocodeine 40mg; preparations <=20mg/dose",
       "max_single": 20,
       "danger_single": 60
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4451,6 +5003,13 @@
       "source": "FDA DailyMed SPL: Alfenta - adjunct 5-10mcg/kg, induction 20-50mcg/kg IV",
       "max_single": 3.5,
       "danger_single": 3.5
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4495,6 +5054,13 @@
       "source": "INCB S-DDD: anileridine 65mg; historical 25-50mg/dose",
       "max_single": 50,
       "danger_single": 100
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4538,6 +5104,13 @@
       "max_daily": 180,
       "max_single": 60,
       "danger_single": 120
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4576,6 +5149,13 @@
       "source": "Marketed CBN products 5-10mg; no approved label / no dose-finding trials",
       "max_single": 10,
       "danger_single": 25
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4622,7 +5202,15 @@
       "scope": "daily",
       "source": "FDA label (Motofen, historical)",
       "estimated": true,
-      "max_daily": 8
+      "max_daily": 8,
+      "danger_single": 8
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4641,11 +5229,11 @@
     "depot_model": false,
     "estimated_pk": true,
     "molecular_weight": 413.5,
-    "dose_unit": "mg",
+    "dose_unit": "µg",
     "routes": [
       {
-        "route": "oral",
-        "unit": "mg"
+        "route": "sublingual",
+        "unit": "µg"
       }
     ],
     "parameters": {
@@ -4668,6 +5256,13 @@
       "source": "China product: dihydroetorphine sublingual tablets 20ug, 20-40ug/dose",
       "max_single": 40,
       "danger_single": 80
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -4705,6 +5300,13 @@
       "source": "FDA DailyMed SPL (Lomotil)",
       "estimated": true,
       "max_daily": 20
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4748,6 +5350,13 @@
       "max_daily": 37.5,
       "max_single": 7.5,
       "danger_single": 20
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4794,6 +5403,13 @@
       "source": "FDA DailyMed SPL: levorphanol tartrate 1-2mg q6-8h, may increase to 3mg/dose",
       "max_single": 3,
       "danger_single": 6
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4840,6 +5456,13 @@
       "source": "FDA label (Orlaam, withdrawn)",
       "estimated": true,
       "danger_single": 150
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
     }
   },
   {
@@ -4881,6 +5504,14 @@
       "source": "UK EMC SmPC (nabilone)",
       "estimated": true,
       "max_daily": 6
+    },
+    "vd_basis": "VdF",
+    "vd_basis_note": "Label apparent Vd 12.5L/kg oral = Vd/F.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -4898,11 +5529,11 @@
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 126.09,
-    "dose_unit": "mg",
+    "dose_unit": "g",
     "routes": [
       {
         "route": "oral",
-        "unit": "mg"
+        "unit": "g"
       }
     ],
     "parameters": {
@@ -4925,9 +5556,18 @@
       "scope": "daily",
       "source": "FDA DailyMed SPL (Xyrem sodium oxybate)",
       "estimated": true,
-      "max_daily": 9
+      "max_daily": 9,
+      "danger_single": 9
     },
-    "alias_of": "journal_ghb"
+    "alias_of": "journal_ghb",
+    "vd_basis": "unknown",
+    "alias_note": "Sodium oxybate (Xyrem) daily divided tiers vs GHB single-dose tiers; salt/formulation difference declared.",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_pholcodine",
@@ -4963,7 +5603,6 @@
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true,
     "dosage_tiers": {
       "unit": "mg",
       "light": 5,
@@ -4973,7 +5612,15 @@
       "scope": "daily",
       "source": "UK EMC SmPC (pholcodine linctus, withdrawn EU 2023)",
       "estimated": true,
-      "max_daily": 60
+      "max_daily": 60,
+      "danger_single": 60
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -5016,6 +5663,13 @@
       "source": "EU SmPC piritramide: IM/SC single dose 15-30mg; slow IV 7.5-22.5mg",
       "max_single": 30,
       "danger_single": 60
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -5053,8 +5707,19 @@
       "common": 0.1,
       "strong": 0.25,
       "danger": 0.5,
-      "source": "FDA DailyMed SPL (Ultiva IV Anesthesia)"
-    }
+      "source": "FDA DailyMed SPL (Ultiva IV Anesthesia)",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "Vss",
+    "vd_basis_note": "Label: Vss 350mL/kg, V1 100mL/kg; esterase clearance.",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_thebaine",
@@ -5080,9 +5745,16 @@
       "bioavailability": 0.75
     },
     "journal_group": "china_class1",
-    "ddi_class": "opioid",
     "tiers_not_applicable": "precursor_no_dosing",
-    "tiers_note": "Opium alkaloid precursor (to oxycodone/hydrocodone etc.) with no human therapeutic dosing; tiers intentionally absent."
+    "tiers_note": "Opium alkaloid precursor (to oxycodone/hydrocodone etc.) with no human therapeutic dosing; tiers intentionally absent.",
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_trimeperidine",
@@ -5123,6 +5795,13 @@
       "source": "INCB S-DDD: trimeperidine 200mg; historical promedol 25mg oral / 10-20mg parenteral per dose",
       "max_single": 25,
       "danger_single": 50
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   }
 ]
