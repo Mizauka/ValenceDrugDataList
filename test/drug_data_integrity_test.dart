@@ -144,7 +144,7 @@ void main() {
     );
     expect(
       allDrugsById['journal_carbamazepin']?['ddi_class'],
-      'mood_stabilizer_anticonvulsant',
+      'enzyme_inducing_anticonvulsant',
     );
     expect(allDrugsById['journal_carbamazepin']?['pd_mode'], 'occupancy');
     expect(allDrugsById['journal_pregabalin']?['ddi_class'], 'gabapentinoid');
@@ -153,7 +153,7 @@ void main() {
       'sedating_antihistamine',
     );
     expect(allDrugsById['journal_ghb']?['ddi_class'], 'alcohol_ghb');
-    expect(allDrugsById['journal_phenobarbital']?['ddi_class'], 'alcohol_ghb');
+    expect(allDrugsById['journal_phenobarbital']?['ddi_class'], 'enzyme_inducing_anticonvulsant');
 
     // Non-depressants / mild aids must never be tagged alcohol or alcohol_ghb
     for (final nonDepId in [

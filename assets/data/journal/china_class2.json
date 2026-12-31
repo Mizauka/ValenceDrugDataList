@@ -22,9 +22,9 @@
       }
     ],
     "parameters": {
-      "half_life": 13.5,
+      "half_life": 15,
       "volume_of_distribution": 1,
-      "k_clear": 0.0513,
+      "k_clear": 0.04621,
       "ka": 0.8692,
       "bioavailability": 0.75
     },
@@ -72,10 +72,10 @@
       }
     ],
     "parameters": {
-      "half_life": 13.5,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0513,
-      "ka": 0.4866,
+      "half_life": 15,
+      "volume_of_distribution": 0.6,
+      "k_clear": 0.04621,
+      "ka": 1.906,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -186,9 +186,9 @@
     ],
     "parameters": {
       "half_life": 2.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.54,
       "k_clear": 0.2773,
-      "ka": 0.3162,
+      "ka": 1.185,
       "bioavailability": 0.7
     },
     "duration_phases": {
@@ -201,7 +201,7 @@
         "total_h": 7.5
       }
     },
-    "ddi_class": "benzodiazepine",
+    "ddi_class": "z_drug",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -233,10 +233,10 @@
       }
     ],
     "parameters": {
-      "half_life": 8,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0866,
-      "ka": 1.4339,
+      "half_life": 5,
+      "volume_of_distribution": 1.4,
+      "k_clear": 0.1386,
+      "ka": 1.499,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -246,7 +246,7 @@
         "total_h": 6.25
       }
     },
-    "ddi_class": "benzodiazepine",
+    "ddi_class": "z_drug",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -308,7 +308,20 @@
       "strong": 200,
       "danger": 400,
       "max_daily": 400,
-      "source": "FDA DailyMed SPL (Ultram)"
+      "source": "FDA DailyMed SPL (Ultram)",
+      "scope": "single",
+      "max_single": 100,
+      "danger_single": 400
+    },
+    "active_metabolite": {
+      "name": "O-Desmethyltramadol",
+      "zh_name": "O-去甲基曲马多",
+      "formation_frac": 0.25,
+      "half_life": 7.9,
+      "volume_of_distribution": 3.0,
+      "molecular_weight": 249.35,
+      "potency_ratio": 3.0,
+      "ddi_class": "opioid"
     }
   },
   {
@@ -392,10 +405,10 @@
       }
     ],
     "parameters": {
-      "half_life": 39.5,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0175,
-      "ka": 2.2593,
+      "half_life": 35,
+      "volume_of_distribution": 2.6,
+      "k_clear": 0.0198,
+      "ka": 1.83,
       "bioavailability": 0.9
     },
     "duration_phases": {
@@ -438,11 +451,11 @@
       }
     ],
     "parameters": {
-      "half_life": 60,
+      "half_life": 46,
       "volume_of_distribution": 1,
-      "k_clear": 0.0116,
-      "ka": 5.4906,
-      "bioavailability": 0.76
+      "k_clear": 0.01507,
+      "ka": 4.59,
+      "bioavailability": 0.95
     },
     "duration_phases": {
       "oral": {
@@ -461,7 +474,10 @@
       "strong": 20,
       "danger": 40,
       "max_daily": 40,
-      "source": "FDA DailyMed SPL (Valium)"
+      "source": "FDA DailyMed SPL (Valium)",
+      "scope": "single",
+      "max_single": 10,
+      "danger_single": 40
     },
     "active_metabolite": {
       "name": "Nordiazepam",
@@ -501,11 +517,11 @@
       }
     ],
     "parameters": {
-      "half_life": 15,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0462,
-      "ka": 1.4,
-      "bioavailability": 0.85
+      "half_life": 12,
+      "volume_of_distribution": 1.3,
+      "k_clear": 0.05776,
+      "ka": 1.769,
+      "bioavailability": 0.9
     },
     "route_params": {
       "oral": {
@@ -568,7 +584,7 @@
       "half_life": 3.4,
       "volume_of_distribution": 1,
       "k_clear": 0.2039,
-      "ka": 0.7553,
+      "ka": 3.296,
       "bioavailability": 0.93
     },
     "duration_phases": {
@@ -617,7 +633,7 @@
       "half_life": 16,
       "volume_of_distribution": 1,
       "k_clear": 0.0433,
-      "ka": 0.5744,
+      "ka": 1.447,
       "bioavailability": 0.84
     },
     "duration_phases": {
@@ -640,7 +656,10 @@
       "strong": 6,
       "danger": 18,
       "max_daily": 18,
-      "source": "EMA / European SmPC (Lexotan)"
+      "source": "EMA / European SmPC (Lexotan)",
+      "scope": "single",
+      "max_single": 6,
+      "danger_single": 18
     }
   },
   {
@@ -749,7 +768,7 @@
       "rectal": {
         "half_life": 2,
         "ka": 2.2,
-        "bioavailability": 0.85,
+        "bioavailability": 0.5,
         "k_clear": 0.3466
       },
       "intramuscular": {
@@ -816,7 +835,7 @@
     ],
     "parameters": {
       "half_life": 1,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.4,
       "k_clear": 0.6931,
       "ka": 1.4,
       "bioavailability": 0.3
@@ -828,7 +847,7 @@
         "total_h": 4.5
       }
     },
-    "ddi_class": "benzodiazepine",
+    "ddi_class": "z_drug",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -862,9 +881,9 @@
       }
     ],
     "parameters": {
-      "half_life": 14,
+      "half_life": 8.8,
       "volume_of_distribution": 1,
-      "k_clear": 0.0495,
+      "k_clear": 0.07877,
       "ka": 6.5662,
       "bioavailability": 0.96
     },
@@ -960,7 +979,8 @@
       "strong": 200,
       "danger": 500,
       "source": "FDA DailyMed SPL (Nembutal)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_phenobarbital",
@@ -986,7 +1006,7 @@
     ],
     "parameters": {
       "half_life": 85.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.61,
       "k_clear": 0.0081,
       "ka": 1.0623,
       "bioavailability": 0.95
@@ -1001,7 +1021,7 @@
         "total_h": 5
       }
     },
-    "ddi_class": "alcohol_ghb",
+    "ddi_class": "enzyme_inducing_anticonvulsant",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -1129,10 +1149,10 @@
     ],
     "parameters": {
       "half_life": 39,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.43,
       "k_clear": 0.0178,
-      "ka": 1.4,
-      "bioavailability": 0.91
+      "ka": 2.149,
+      "bioavailability": 0.87
     },
     "duration_phases": {
       "general": {
@@ -1148,9 +1168,13 @@
       "light": 5,
       "common": 10,
       "strong": 20,
-      "danger": 40,
+      "danger": 60,
       "max_daily": 40,
-      "source": "FDA DailyMed SPL (Onfi)"
+      "source": "FDA DailyMed SPL (Onfi)",
+      "scope": "daily",
+      "max_single": 20,
+      "danger_single": 60,
+      "estimated": true
     },
     "estimated_pk": true
   },
@@ -1178,7 +1202,7 @@
       "volume_of_distribution": 1.2,
       "k_clear": 0.0144,
       "ka": 1.4,
-      "bioavailability": 0.91
+      "bioavailability": 0.5
     },
     "duration_phases": {
       "general": {
@@ -1197,7 +1221,10 @@
       "strong": 30,
       "danger": 90,
       "max_daily": 90,
-      "source": "FDA DailyMed SPL (Tranxene)"
+      "source": "FDA DailyMed SPL (Tranxene)",
+      "scope": "single",
+      "max_single": 15,
+      "danger_single": 90
     },
     "estimated_pk": true,
     "is_parent": true
@@ -1493,9 +1520,9 @@
       }
     ],
     "parameters": {
-      "half_life": 17.5,
-      "volume_of_distribution": 0.4,
-      "k_clear": 0.0396,
+      "half_life": 36,
+      "volume_of_distribution": 0.3,
+      "k_clear": 0.01925,
       "ka": 2.0,
       "bioavailability": 0.9
     },
@@ -1516,8 +1543,12 @@
       "strong": 30,
       "danger": 100,
       "max_daily": 100,
-      "source": "FDA DailyMed SPL (Chlordiazepoxide)"
-    }
+      "source": "FDA DailyMed SPL (Chlordiazepoxide)",
+      "scope": "single",
+      "max_single": 25,
+      "danger_single": 100
+    },
+    "group_id": "chlordiazepoxide"
   },
   {
     "drug_id": "journal_nimetazepam",
@@ -1637,10 +1668,10 @@
       }
     ],
     "parameters": {
-      "half_life": 7.5,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0924,
-      "ka": 1.4,
+      "half_life": 8.2,
+      "volume_of_distribution": 0.8,
+      "k_clear": 0.08453,
+      "ka": 0.8564,
       "bioavailability": 0.928
     },
     "duration_phases": {
@@ -2592,7 +2623,8 @@
       "chloradiazepoxide",
       "methaminodiazepoxide",
       "氯二氮平",
-      "甲氨二氮卓"
+      "甲氨二氮卓",
+      "librium"
     ],
     "category": "Depressant",
     "model_type": "one_compartment",
@@ -2606,9 +2638,9 @@
       }
     ],
     "parameters": {
-      "half_life": 17.5,
-      "volume_of_distribution": 0.4,
-      "k_clear": 0.0396,
+      "half_life": 36,
+      "volume_of_distribution": 0.3,
+      "k_clear": 0.01925,
       "ka": 2.0,
       "bioavailability": 0.9
     },
@@ -2624,12 +2656,14 @@
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
-      "light": 25,
-      "common": 50,
-      "strong": 100,
-      "danger": 150,
-      "source": "FDA DailyMed SPL"
-    }
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 100,
+      "max_daily": 100,
+      "source": "FDA DailyMed SPL (Chlordiazepoxide)"
+    },
+    "group_id": "chlordiazepoxide"
   },
   {
     "drug_id": "journal_clobenzorex",
@@ -2665,7 +2699,18 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class2",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 15,
+      "common": 30,
+      "strong": 60,
+      "danger": 90,
+      "scope": "daily",
+      "source": "Mexican SmPC (Asenlix)",
+      "estimated": true,
+      "max_daily": 30
+    }
   },
   {
     "drug_id": "journal_clorazepate_dipotassium",
@@ -2689,7 +2734,7 @@
       "volume_of_distribution": 1.2,
       "k_clear": 0.0144,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.5
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class2",
@@ -2805,9 +2850,9 @@
     ],
     "parameters": {
       "half_life": 6,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 1.28,
       "k_clear": 0.1155,
-      "ka": 5.1885,
+      "ka": 3.537,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2817,7 +2862,7 @@
         "total_h": 7
       }
     },
-    "ddi_class": "benzodiazepine",
+    "ddi_class": "z_drug",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -2849,7 +2894,7 @@
       "half_life": 22.5,
       "volume_of_distribution": 3.2,
       "k_clear": 0.0308,
-      "ka": 1.4,
+      "ka": 0.9604,
       "bioavailability": 1
     },
     "duration_phases": {
@@ -3428,7 +3473,19 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 40,
+      "common": 80,
+      "strong": 160,
+      "danger": 320,
+      "scope": "single",
+      "source": "Poisoning & Drug Overdose barbiturate table (Alurate)",
+      "estimated": true,
+      "max_daily": 160,
+      "danger_single": 320
+    }
   },
   {
     "drug_id": "journal_benzphetamine",
@@ -3468,9 +3525,13 @@
       "strong": 100,
       "danger": 150,
       "max_daily": 150,
-      "source": "FDA DailyMed SPL (Didrex)"
+      "source": "FDA DailyMed SPL (Didrex)",
+      "scope": "single",
+      "max_single": 50,
+      "danger_single": 150
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_brallobarbital",
@@ -3578,7 +3639,10 @@
       "strong": 200,
       "danger": 300,
       "max_daily": 300,
-      "source": "FDA DailyMed SPL (Fioricet)"
+      "source": "FDA DailyMed SPL (Fioricet)",
+      "scope": "single",
+      "max_single": 100,
+      "danger_single": 300
     },
     "estimated_pk": true
   },
@@ -3684,7 +3748,18 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 500,
+      "scope": "single",
+      "source": "PMDA Japan SmPC (Adorm) / historical references",
+      "estimated": true,
+      "danger_single": 500
+    }
   },
   {
     "drug_id": "journal_dezocine",
@@ -3757,7 +3832,19 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 1000,
+      "danger": 2000,
+      "scope": "single",
+      "source": "FDA label (Valmid, historical)",
+      "estimated": true,
+      "max_daily": 1000,
+      "danger_single": 2000
+    }
   },
   {
     "drug_id": "journal_etomidate",
@@ -3820,7 +3907,18 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 10,
+      "common": 20,
+      "strong": 33.6,
+      "danger": 50,
+      "scope": "daily",
+      "source": "Systematic review of obesity trials (Paumgartten 2016)",
+      "estimated": true,
+      "max_daily": 33.6
+    }
   },
   {
     "drug_id": "journal_heptabarbital",
@@ -3910,7 +4008,18 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class2",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 3,
+      "danger": 6,
+      "scope": "daily",
+      "source": "FDA label (Sanorex, historical)",
+      "estimated": true,
+      "max_daily": 3
+    }
   },
   {
     "drug_id": "journal_mefenorex",
@@ -3936,7 +4045,18 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 60,
+      "danger": 120,
+      "scope": "daily",
+      "source": "INCB S-DDD / historical SmPC",
+      "estimated": true,
+      "max_daily": 60
+    }
   },
   {
     "drug_id": "journal_mephobarbital",
@@ -3975,7 +4095,10 @@
       "strong": 200,
       "danger": 600,
       "max_daily": 600,
-      "source": "FDA Reference (Mebaral)"
+      "source": "FDA Reference (Mebaral)",
+      "scope": "single",
+      "max_single": 200,
+      "danger_single": 600
     },
     "estimated_pk": true
   },
@@ -4048,7 +4171,18 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "zh_name": "美沙比妥"
+    "zh_name": "美沙比妥",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 300,
+      "danger": 600,
+      "scope": "daily",
+      "source": "FDA label (Gemonil, historical)",
+      "estimated": true,
+      "max_daily": 300
+    }
   },
   {
     "drug_id": "journal_methohexital",
@@ -4149,10 +4283,10 @@
       "half_life": 105,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0066,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 6.968,
+      "bioavailability": 1.0
     },
-    "ddi_class": "mood_stabilizer_anticonvulsant",
+    "ddi_class": "enzyme_inducing_anticonvulsant",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -4199,9 +4333,13 @@
       "strong": 105,
       "danger": 210,
       "max_daily": 210,
-      "source": "FDA DailyMed SPL (Bontril)"
+      "source": "FDA DailyMed SPL (Bontril)",
+      "scope": "single",
+      "max_single": 35,
+      "danger_single": 210
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_phetharbital",
@@ -4290,7 +4428,18 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "scope": "single",
+      "source": "Historical toxicology references (Sandoptal)",
+      "estimated": true,
+      "danger_single": 400
+    }
   },
   {
     "drug_id": "journal_thiamylal",
@@ -4346,7 +4495,18 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "zh_name": "乙烯巴比妥"
+    "zh_name": "乙烯巴比妥",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "scope": "single",
+      "source": "Historical references (Delvinal)",
+      "estimated": true,
+      "danger_single": 400
+    }
   },
   {
     "drug_id": "journal_vinylbital",

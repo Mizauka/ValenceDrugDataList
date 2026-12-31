@@ -24,23 +24,23 @@
       "zh_tw": "GHB / 巴比妥 / 強中樞抑制劑",
       "en": "GHB / Barbiturates / Strong Depressants",
       "ja": "GHB / バルビツール酸系 / 強中枢抑制薬",
-      "examples": "GHB · GBL · 1,4-BDO · 苯巴比妥 · 水合氯醛 · 丙泊酚"
+      "examples": "GHB · GBL · 1,4-BDO · 戊巴比妥 · 水合氯醛 · 丙泊酚"
     },
     {
       "id": "benzodiazepine",
-      "zh_cn": "苯二氮䓬 / 镇静助眠",
-      "zh_tw": "苯二氮䓬 / 鎮靜助眠",
-      "en": "Benzodiazepines / Z-drugs",
-      "ja": "ベンゾジアゼピン / 睡眠薬",
-      "examples": "阿普唑仑 · 地西泮 · 氯硝西泮 · 唑吡坦"
+      "zh_cn": "苯二氮䓬类",
+      "zh_tw": "苯二氮䓬類",
+      "en": "Benzodiazepines",
+      "ja": "ベンゾジアゼピン系",
+      "examples": "阿普唑仑 · 地西泮 · 氯硝西泮 · 劳拉西泮"
     },
     {
       "id": "ssri",
-      "zh_cn": "SSRI / SNRI / 血清素能抗抑郁药",
-      "zh_tw": "SSRI / SNRI / 血清素能抗憂鬱藥",
-      "en": "SSRIs / SNRIs / Serotonergic Antidepressants",
-      "ja": "SSRI / SNRI / セロトニン系抗うつ薬",
-      "examples": "氟西汀 · 舍曲林 · 艾司西酞普兰 · 文拉法辛 · 伏硫西汀"
+      "zh_cn": "SSRI / 血清素能抗抑郁药",
+      "zh_tw": "SSRI / 血清素能抗憂鬱藥",
+      "en": "SSRIs / Serotonergic Antidepressants",
+      "ja": "SSRI / セロトニン系抗うつ薬",
+      "examples": "氟西汀 · 舍曲林 · 艾司西酞普兰 · 帕罗西汀 · 伏硫西汀"
     },
     {
       "id": "sedating_antidepressant",
@@ -76,27 +76,27 @@
     },
     {
       "id": "mood_stabilizer_anticonvulsant",
-      "zh_cn": "抗癫痫 / 心境稳定剂",
-      "zh_tw": "抗癲癇 / 心境穩定劑",
-      "en": "Anticonvulsants / Mood Stabilizers",
-      "ja": "抗てんかん薬 / 気分安定薬",
-      "examples": "卡马西平 · 奥卡西平 · 托吡酯 · 苯妥英"
+      "zh_cn": "非酶诱导抗癫痫 / 心境稳定剂",
+      "zh_tw": "非酶誘導抗癲癇 / 心境穩定劑",
+      "en": "Non-Enzyme-Inducing Anticonvulsants / Mood Stabilizers",
+      "ja": "非酵素誘導性抗てんかん薬 / 気分安定薬",
+      "examples": "唑尼沙胺 · 噻加宾 · 乙琥胺 · 拉科酰胺 · 布瓦西坦"
     },
     {
       "id": "gabapentinoid",
-      "zh_cn": "加巴喷丁类 / GABA-B 激动剂",
-      "zh_tw": "加巴噴丁類 / GABA-B 激動劑",
-      "en": "Gabapentinoids / GABA-B Agonists",
-      "ja": "ガバペンチノイド / GABA-B 作動薬",
-      "examples": "普瑞巴林 · 加巴喷丁 · 巴氯芬"
+      "zh_cn": "加巴喷丁类 (α2δ 配体)",
+      "zh_tw": "加巴噴丁類 (α2δ 配體)",
+      "en": "Gabapentinoids",
+      "ja": "ガバペンチノイド",
+      "examples": "普瑞巴林 · 加巴喷丁 · 米罗巴林 · 克利加巴林"
     },
     {
       "id": "sedating_antihistamine",
-      "zh_cn": "镇静抗组胺 / 中枢肌松药",
-      "zh_tw": "鎮靜抗組胺 / 中樞肌鬆藥",
-      "en": "Sedating Antihistamines / Muscle Relaxants",
-      "ja": "鎮静性抗ヒスタミン薬 / 中枢性筋弛緩薬",
-      "examples": "苯海拉明 · 异丙嗪 · 羟嗪 · 多西拉敏 · 环苯扎林"
+      "zh_cn": "镇静性抗组胺药",
+      "zh_tw": "鎮靜性抗組胺藥",
+      "en": "Sedating Antihistamines",
+      "ja": "鎮静性抗ヒスタミン薬",
+      "examples": "苯海拉明 · 异丙嗪 · 羟嗪 · 多西拉敏 · 茶苯海明"
     },
     {
       "id": "antipsychotic",
@@ -129,6 +129,78 @@
       "en": "Valproate",
       "ja": "バルプロ酸系",
       "examples": "丙戊酸 · 丙戊酰胺"
+    },
+    {
+      "id": "enzyme_inducing_anticonvulsant",
+      "zh_cn": "酶诱导性抗癫痫药",
+      "zh_tw": "酶誘導性抗癲癇藥",
+      "en": "Enzyme-Inducing Anticonvulsants",
+      "ja": "酵素誘導性抗てんかん薬",
+      "examples": "卡马西平 · 苯妥英 · 苯巴比妥 · 扑米酮 · 奥卡西平（弱）· 托吡酯（>200mg/d 弱）· 艾司利卡西平（弱）· 卢非酰胺（弱）"
+    },
+    {
+      "id": "z_drug",
+      "zh_cn": "Z 药 (非苯二氮䓬助眠药)",
+      "zh_tw": "Z 藥 (非苯二氮䓬助眠藥)",
+      "en": "Z-Drugs",
+      "ja": "Z薬 (非ベンゾジアゼピン系睡眠薬)",
+      "examples": "唑吡坦 · 佐匹克隆 · 右佐匹克隆 · 扎来普隆"
+    },
+    {
+      "id": "snri",
+      "zh_cn": "SNRI (5-HT/NE 再摄取抑制剂)",
+      "zh_tw": "SNRI (5-HT/NE 再攝取抑制劑)",
+      "en": "SNRIs",
+      "ja": "SNRI (セロトニン・ノルアドレナリン再取り込み阻害薬)",
+      "examples": "文拉法辛 · 度洛西汀 · 去甲文拉法辛 · 米那普仑"
+    },
+    {
+      "id": "gaba_b_agonist",
+      "zh_cn": "GABA-B 激动剂",
+      "zh_tw": "GABA-B 激動劑",
+      "en": "GABA-B Agonists",
+      "ja": "GABA-B 作動薬",
+      "examples": "巴氯芬 · 阿巴氯芬酯（菲尼布特未收录）"
+    },
+    {
+      "id": "muscle_relaxant",
+      "zh_cn": "中枢性肌松药",
+      "zh_tw": "中樞性肌鬆藥",
+      "en": "Central Muscle Relaxants",
+      "ja": "中枢性筋弛緩薬",
+      "examples": "环苯扎林 · 美索巴莫 · 乙哌立松 · 托哌酮 · 氯唑沙宗"
+    },
+    {
+      "id": "qt_prolonging",
+      "zh_cn": "QT 延长药 (非精神科类)",
+      "zh_tw": "QT 延長藥 (非精神科類)",
+      "en": "QT-Prolonging Agents",
+      "ja": "QT 延長薬",
+      "examples": "胺碘酮 · 奎尼丁 · 昂丹司琼 · 氟卡尼 · 多奈哌齐"
+    },
+    {
+      "id": "anticholinergic_agent",
+      "zh_cn": "强抗胆碱能药",
+      "zh_tw": "強抗膽鹼能藥",
+      "en": "Strong Anticholinergics",
+      "ja": "強い抗コリン薬",
+      "examples": "苯海索 · 苯扎托品 · 东莨菪碱 · 比哌立登 · 丙环定"
+    },
+    {
+      "id": "hypotensive_agent",
+      "zh_cn": "降压 / 交感抑制药",
+      "zh_tw": "降壓 / 交感抑制藥",
+      "en": "Hypotensive / Sympatholytic Agents",
+      "ja": "降圧薬・交感神経抑制薬",
+      "examples": "可乐定 · 胍法辛 · 哌唑嗪 · 普萘洛尔 · 替扎尼定"
+    },
+    {
+      "id": "cyp_inhibitor",
+      "zh_cn": "CYP 抑制剂 (强/中)",
+      "zh_tw": "CYP 抑制劑 (強/中)",
+      "en": "CYP Inhibitors (Strong/Moderate)",
+      "ja": "CYP 阻害薬 (強・中程度)",
+      "examples": "阿扎那韦 · 阿瑞匹坦 · 司替戊醇 · 双硫仑"
     }
   ],
   "interactions": [
@@ -144,11 +216,9 @@
       "en": "Benzodiazepines and alcohol synergistically enhance GABA-A inhibition, risking blackouts, ataxia, and respiratory depression.",
       "ja": "ベンゾジアゼピンとアルコールの相乗的な GABA-A 抑制により、記憶欠損・運動失調・呼吸抑制の危険が高まります。",
       "sources": [
-        "FDA Prescribing Information: Benzodiazepines & Alcohol",
-        "Stockley's Drug Interactions",
-        "TripSit Drug Combinations Chart"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "benzodiazepine",
@@ -162,11 +232,10 @@
       "en": "Synergistic potent GABAergic sedation leading to blackouts, respiratory depression, and coma.",
       "ja": "強い GABA 作動性鎮静が重なり、記憶欠損・呼吸抑制・予測不能な昏睡を引き起こす恐れがあります。",
       "sources": [
-        "FDA Prescribing Information: Benzodiazepines & CNS Depressants",
-        "Stockley's Drug Interactions",
-        "TripSit Drug Combinations Chart"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "alcohol",
@@ -180,10 +249,9 @@
       "en": "Alcohol combined with GHB, barbiturates, or strong depressants carries extreme risk of coma, aspiration, and fatal respiratory arrest.",
       "ja": "アルコールと GHB・バルビツール酸系など強い抑制薬の併用は、昏睡・誤嚥・致死的呼吸停止の危険が極めて高いです。",
       "sources": [
-        "FDA Prescribing Information: Barbiturates & Sodium Oxybate (Alcohol Contraindication)",
-        "TripSit Drug Combinations Chart"
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "gabapentinoid",
@@ -197,10 +265,11 @@
       "en": "Gabapentinoids or GABA-B agonists with GHB/barbiturates markedly heighten CNS and respiratory depression risk.",
       "ja": "ガバペンチノイド／GABA-B 作動薬と GHB・バルビツール酸系の併用は呼吸抑制や昏睡のリスクを著しく高めます。",
       "sources": [
-        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)",
-        "Stockley's Drug Interactions"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression",
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "ssri",
@@ -213,11 +282,11 @@
       "en": "Contraindicated: severe risk of fatal serotonin syndrome (hyperthermia, tremor, hypertensive crisis).",
       "ja": "併用禁忌：致死的なセロトニン症候群（高熱・振戦・高血圧クリーゼ・意識障害）の危険が極めて高いです。",
       "sources": [
-        "FDA Prescribing Information: SSRI/MAOI Contraindication",
-        "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)",
-        "Stockley's Drug Interactions"
+        "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352:1112-1120. doi:10.1056/NEJMra041867",
+        "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)",
+        "FDA DailyMed SPL: Paxil (paroxetine) - MAOI contraindication, serotonergic drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "sedating_antidepressant",
@@ -246,10 +315,10 @@
       "en": "Alcohol compounds antipsychotic sedation, orthostatic hypotension, and impaired motor coordination.",
       "ja": "飲酒は抗精神病薬による眠気・起立性低血圧・運動協調障害を強めるため避けてください。",
       "sources": [
-        "FDA Prescribing Information: Atypical & Typical Antipsychotics",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs",
+        "FDA DailyMed SPL: Risperdal (risperidone) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "antipsychotic",
@@ -262,10 +331,11 @@
       "en": "Compounding heavy sedation, orthostatic hypotension, and respiratory depression with potent depressants.",
       "ja": "強い中枢抑制薬との併用により深い鎮静・起立性低血圧・呼吸抑制のリスクが高まります。",
       "sources": [
-        "FDA Prescribing Information: Atypical & Typical Antipsychotics",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
+        "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs",
+        "FDA DailyMed SPL: Risperdal (risperidone) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "mood_stabilizer_anticonvulsant",
@@ -273,15 +343,14 @@
       "severity": "unsafe",
       "mechanism": "cns_sedation",
       "dose_weighted": true,
-      "zh_cn": "饮酒会加重丙戊酸/抗癫痫药的中枢镇静与肝脏代谢负担，并可能诱发情绪或发作波动。",
-      "zh_tw": "飲酒會加重丙戊酸／抗癲癇藥的中樞鎮靜與肝臟代謝負擔，並可能誘發情緒或發作波動。",
-      "en": "Alcohol intensifies sedation and hepatic load with valproate/anticonvulsants and can destabilize mood or seizure control.",
-      "ja": "飲酒はバルプロ酸や抗てんかん薬の鎮静・肝負荷を増やし、気分や発作の安定性を損ねる恐れがあります。",
+      "zh_cn": "饮酒会加重非酶诱导抗癫痫药的中枢镇静与肝脏代谢负担，并可能诱发情绪或发作波动。",
+      "zh_tw": "飲酒會加重非酶誘導抗癲癇藥的中樞鎮靜與肝臟代謝負擔，並可能誘發情緒或發作波動。",
+      "en": "Alcohol intensifies sedation and hepatic load with non-enzyme-inducing anticonvulsants and can destabilize mood or seizure control.",
+      "ja": "飲酒は非酵素誘導性抗てんかん薬の鎮静・肝負荷を増やし、気分や発作の安定性を損ねる恐れがあります。",
       "sources": [
-        "FDA Prescribing Information: Valproate / Carbamazepine / Lamotrigine",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "mood_stabilizer_anticonvulsant",
@@ -294,10 +363,10 @@
       "en": "Potent depressants substantially heighten sedation, ataxia, and respiratory depression with anticonvulsants.",
       "ja": "強い中枢抑制薬との併用で眠気・運動失調・呼吸抑制のリスクが大きく増します。",
       "sources": [
-        "FDA Prescribing Information: CNS Depressant Precautions",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "sedating_antidepressant",
@@ -310,10 +379,11 @@
       "en": "Sedating antidepressants with potent CNS depressants compound heavy sedation and orthostatic hypotension.",
       "ja": "鎮静系抗うつ薬と強い中枢抑制薬の併用は深い鎮静と起立性低血圧を強めます。",
       "sources": [
-        "FDA Prescribing Information: Trazodone & Mirtazapine",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "gabapentinoid",
@@ -326,10 +396,10 @@
       "en": "Gabapentinoids or baclofen with alcohol markedly worsen dizziness, ataxia, and respiratory depression risk.",
       "ja": "ガバペンチノイド／バクロフェンと飲酒の併用はめまい・運動失調・呼吸抑制のリスクを高めます。",
       "sources": [
-        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)",
-        "Stockley's Drug Interactions"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "sedating_antihistamine",
@@ -342,9 +412,10 @@
       "en": "Sedating antihistamines or muscle relaxants with potent depressants worsen heavy sedation and confusion.",
       "ja": "鎮静性抗ヒスタミン薬・筋弛緩薬と強い抑制薬の併用は意識混濁や強い鎮静を招きます。",
       "sources": [
-        "Stockley's Drug Interactions (CNS Depressants & Antihistamines)"
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lithium",
@@ -373,8 +444,7 @@
       "en": "Caffeine increases renal lithium excretion and can lower serum levels; abrupt caffeine cessation may rebound serum lithium upward.",
       "ja": "カフェインはリチウムの腎排泄を促進して血中濃度を低下させる一方、急な中断により血中リチウム濃度が上昇することがあります。",
       "sources": [
-        "Chinese Pharmacopoeia 2025 / Lithium Carbonate Sustained-Release Package Insert",
-        "Stockley's Drug Interactions (Lithium & Xanthines)"
+        "FDA DailyMed SPL: Lithobid (lithium carbonate) - Drug Interactions & toxicity warnings"
       ],
       "reviewed_at": "2026-12"
     },
@@ -389,10 +459,10 @@
       "en": "Additive sympathetic stimulation and pressor response; may elevate blood pressure and heart rate.",
       "ja": "交感神経刺激と昇圧反応が重なり、動悸・不安・血圧上昇を招くことがあります。",
       "sources": [
-        "Stockley's Drug Interactions (MAOI & Sympathomimetics)",
-        "PsychonautWiki: Caffeine & MAOI Interactions"
+        "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
+        "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "hrt_endocrine",
@@ -421,10 +491,10 @@
       "en": "May intensify orthostatic hypotension, sedation, and extrapyramidal effects; monitor carefully.",
       "ja": "起立性低血圧・鎮静・錐体外路症状が増強されることがあり、慎重な観察が必要です。",
       "sources": [
-        "Stockley's Drug Interactions (Antipsychotics & MAOIs)",
-        "FDA Prescribing Information: MAOIs"
+        "FDA DailyMed SPL: Nardil (phenelzine) - contraindicated combinations (sympathomimetics, serotonergic agents, CNS depressants)",
+        "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "antipsychotic",
@@ -437,27 +507,26 @@
       "en": "Additive drowsiness and orthostatic hypotension; generally manageable at routine doses, monitor closely with clozapine or high doses.",
       "ja": "眠気や起立性低血圧が重なることがあります。通常用量では管理可能ですが、クロザピンや高用量時は特に留意してください。",
       "sources": [
-        "FDA Prescribing Information: Antipsychotics & Benzodiazepines",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
+        "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs",
+        "FDA DailyMed SPL: Risperdal (risperidone) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "antipsychotic",
       "b": "mood_stabilizer_anticonvulsant",
       "severity": "caution",
-      "mechanism": "cyp_metabolic",
+      "mechanism": "cns_sedation",
       "dose_weighted": true,
-      "zh_cn": "需区分酶诱导剂与常规双相联用：卡马西平与氯氮平禁忌联用（粒细胞缺乏与显著降低氯氮平血药浓度），且卡马西平会大幅降低喹硫平/氟哌啶醇暴露；丙戊酸等联用需定期监测血药浓度与肝功。",
-      "zh_tw": "需區分酶誘導劑與常規雙相聯用：卡馬西平與氯氮平禁忌聯用（粒細胞缺乏與顯著降低氯氮平血藥濃度），且卡馬西平會大幅降低喹硫平／氟哌啶醇暴露；丙戊酸等聯用需定期監測血藥濃度與肝功。",
-      "en": "Avoid carbamazepine + clozapine (additive agranulocytosis risk and CYP3A4/1A2 induction sharply lowering clozapine/quetiapine/haloperidol exposure); valproate + atypical antipsychotics require routine TDM and sedation monitoring.",
-      "ja": "カルバマゼピンとクロザピンの併用は禁忌（無顆粒球症リスクと CYP 誘導による血中濃度低下）です。クエチアピン等の濃度低下にも注意し、バルプロ酸併用時は血中濃度と肝機能を監視してください。",
+      "zh_cn": "抗精神病药与非酶诱导抗癫痫药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "抗精神病藥與非酶誘導抗癲癇藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from antipsychotics and non-enzyme-inducing anticonvulsants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "抗精神病薬と非酵素誘導性抗てんかん薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
       "sources": [
-        "FDA Boxed Warning: Clozapine (Avoid Carbamazepine)",
-        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)",
-        "CANMAT / ISBD Bipolar Disorder Guidelines (2018)"
+        "Stockley's Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "antipsychotic",
@@ -470,10 +539,12 @@
       "en": "Additive H1/alpha-1 antagonism with trazodone or mirtazapine; watch for drowsiness and orthostatic dizziness when standing.",
       "ja": "H1・α1 遮断作用が重なるため、通常用量でも眠気や起立時のふらつきに留意してください。",
       "sources": [
-        "FDA Prescribing Information: Trazodone & Atypical Antipsychotics",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs",
+        "FDA DailyMed SPL: Risperdal (risperidone) - alcohol and CNS depressants",
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "antipsychotic",
@@ -501,9 +572,10 @@
       "en": "Additive antihistaminergic/anticholinergic sedation, dry mouth, and orthostatic dizziness.",
       "ja": "抗ヒスタミン・抗コリン作用と鎮静が重なり、眠気や口渇・立ちくらみが出やすくなります。",
       "sources": [
-        "Stockley's Drug Interactions (Antipsychotics & Antihistamines)"
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants",
+        "FDA DailyMed SPL: Seroquel (quetiapine) - alcohol and CNS depressants, QT-prolonging drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "benzodiazepine",
@@ -516,10 +588,10 @@
       "en": "Mild additive drowsiness or dizziness at prescribed doses; avoid alcohol and do not stop prescribed doses abruptly.",
       "ja": "処方用量では軽度の眠気やめまいが重なることがあります。飲酒を避け、自己判断で中止しないでください。",
       "sources": [
-        "FDA Prescribing Information: Valproate & Benzodiazepines",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "benzodiazepine",
@@ -532,10 +604,11 @@
       "en": "Bedtime combination (e.g. low-dose trazodone/mirtazapine + benzodiazepine) adds drowsiness and orthostatic dizziness; avoid alcohol and check next-morning alertness.",
       "ja": "就寝前の併用では眠気や起立性低血圧が重なりやすくなります。飲酒を避け、翌朝の眠気にも留意してください。",
       "sources": [
-        "FDA Prescribing Information: Trazodone & Benzodiazepines",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "benzodiazepine",
@@ -548,10 +621,11 @@
       "en": "FDA safety warning: gabapentinoids with benzodiazepines markedly compound CNS sedation, ataxia, and respiratory depression risk.",
       "ja": "FDA 安全性警告：ガバペンチノイドとベンゾジアゼピンの併用は鎮静・運動失調・呼吸抑制リスクを著しく高めます。",
       "sources": [
-        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)",
-        "Stockley's Drug Interactions"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression",
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "benzodiazepine",
@@ -564,9 +638,10 @@
       "en": "Additive drowsiness and slowed reaction time; watch for next-day grogginess before driving.",
       "ja": "眠気や反応速度の低下が重なります。翌日の運転や危険作業時の残存眠気に注意してください。",
       "sources": [
-        "Stockley's Drug Interactions (Benzodiazepines & Sedating Antihistamines)"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "mood_stabilizer_anticonvulsant",
@@ -579,10 +654,11 @@
       "en": "Usually well tolerated at prescribed doses; watch for mild drowsiness or orthostatic dizziness and avoid alcohol.",
       "ja": "通常用量では概ね忍容良好ですが、軽度の眠気や立ちくらみに留意し飲酒を避けてください。",
       "sources": [
-        "FDA Prescribing Information: Trazodone & Valproate",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "mood_stabilizer_anticonvulsant",
@@ -595,9 +671,11 @@
       "en": "May mildly compound dizziness, drowsiness, or unsteadiness during titration.",
       "ja": "めまいや眠気・ふらつきが軽度に重なることがあるため、用量調整中は体調変化に留意してください。",
       "sources": [
-        "Stockley's Drug Interactions (Anticonvulsants & Gabapentinoids)"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "mood_stabilizer_anticonvulsant",
@@ -610,9 +688,10 @@
       "en": "Additive drowsiness and reduced alertness; avoid driving if sedated.",
       "ja": "眠気や注意力の低下が重なることがあるため、眠気がある時の運転は避けてください。",
       "sources": [
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "sedating_antidepressant",
@@ -640,9 +719,12 @@
       "en": "Additive drowsiness, dizziness, and orthostatic lightheadedness; rise slowly and avoid alcohol.",
       "ja": "眠気・めまい・起立時のふらつきが重なりやすいため、ゆっくり立ち上がり飲酒は避けてください。",
       "sources": [
-        "Stockley's Drug Interactions"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression",
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "sedating_antidepressant",
@@ -655,9 +737,11 @@
       "en": "Additive H1-mediated drowsiness, dry mouth, and orthostatic lightheadedness.",
       "ja": "H1 遮断による眠気や口渇・立ちくらみが重なりやすくなります。",
       "sources": [
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs",
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "gabapentinoid",
@@ -670,9 +754,11 @@
       "en": "Additive dizziness and drowsiness; avoid driving or alcohol.",
       "ja": "めまいと眠気が重なるため、運転や飲酒は控えてください。",
       "sources": [
-        "Stockley's Drug Interactions"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression",
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "sedating_antihistamine",
@@ -685,9 +771,9 @@
       "en": "Alcohol intensifies sedation and motor impairment from first-generation antihistamines or muscle relaxants.",
       "ja": "飲酒により抗ヒスタミン薬や筋弛緩薬の眠気・集中力低下が強まります。",
       "sources": [
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "benzodiazepine",
@@ -700,8 +786,7 @@
       "en": "Caffeine may partially mask benzodiazepine sedation; avoid re-dosing due to perceived alertness.",
       "ja": "カフェインが鎮静作用を一部打ち消すため、覚醒感から追加服用しないよう注意してください。",
       "sources": [
-        "Stockley's Drug Interactions (Benzodiazepines & Xanthines)",
-        "TripSit Drug Combinations Chart"
+        "PsychonautWiki: benzodiazepine + caffeine (harm-reduction source, clinical evidence unverified)"
       ],
       "reviewed_at": "2026-12"
     },
@@ -716,8 +801,8 @@
       "en": "Estrogens mildly inhibit CYP1A2 and may slightly prolong caffeine clearance.",
       "ja": "エストロゲンは CYP1A2 代謝を軽度に抑制し、カフェインの体内滞在時間をやや延ばすことがあります。",
       "sources": [
-        "Stockley's Drug Interactions (Estrogens & CYP1A2 Substrates)",
-        "EMA SmPC: Estradiol Pharmacokinetic Interactions"
+        "Hembree WC et al. Endocrine Society GAHT guideline. J Clin Endocrinol Metab 2017;102:3869-3903. doi:10.1210/jc.2017-01658",
+        "EMA SmPC: estradiol - CYP1A2/CYP3A4 pharmacokinetic interactions; FDA DailyMed SPL: Estrace (estradiol)"
       ],
       "reviewed_at": "2026-12"
     },
@@ -727,16 +812,15 @@
       "severity": "caution",
       "mechanism": "lithium_toxicity",
       "dose_weighted": false,
-      "zh_cn": "需按具体药物区分：锂盐与卡马西平联用即使血锂正常也可诱发神经毒性（共济失调、震颤、意识模糊）；与丙戊酸/拉莫三嗪合用通常耐受较好，需定期复查血药浓度与肝功。",
-      "zh_tw": "需按具體藥物區分：鋰鹽與卡馬西平聯用即使血鋰正常也可誘發神經毒性（共濟失調、震顫、意識模糊）；與丙戊酸／拉莫三嗪合用通常耐受較好，需定期複查血藥濃度與肝功。",
-      "en": "Agent-dependent risk: lithium + carbamazepine can cause neurotoxicity (ataxia, tremor, confusion) even at normal serum lithium levels; lithium + valproate/lamotrigine is widely used with routine TDM and tremor monitoring.",
-      "ja": "薬剤により注意点が異なります：リチウムとカルバマゼピンの併用は正常血中濃度でも神経毒性（運動失調・振戦・錯乱）を起こし得ます。バルプロ酸・ラモトリギンとの併用は定期的な血中濃度監視下で管理します。",
+      "zh_cn": "锂盐与非酶诱导抗癫痫药联用通常耐受较好（双相障碍中常见），仍需定期复查血锂、肾功与震颤/镇静叠加；卡马西平相关神经毒性见酶诱导类规则。",
+      "zh_tw": "鋰鹽與非酶誘導抗癲癇藥併用通常耐受較好（雙相障礙中常見），仍需定期複查血鋰、腎功與震顫/鎮靜疊加；卡馬西平相關神經毒性見酶誘導類規則。",
+      "en": "Lithium with non-enzyme-inducing anticonvulsants is usually well tolerated (common in bipolar disorder); still monitor lithium levels, renal function, and tremor/sedation. See the enzyme-inducer class rule for carbamazepine neurotoxicity.",
+      "ja": "リチウムと非酵素誘導性抗てんかん薬の併用は通常忍容性が良好です（双極性障害で一般的）。リチウム濃度・腎機能・振戦や鎮静の重なりを定期的に確認してください。カルバマゼピンの神経毒性は酵素誘導クラス側の規則を参照してください。",
       "sources": [
-        "FDA Prescribing Information: Lithium Carbonate (Carbamazepine Neurotoxicity)",
         "CANMAT / ISBD Bipolar Disorder Guidelines (2018)",
-        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
+        "Stockley's Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lithium",
@@ -749,10 +833,12 @@
       "en": "Routine low-dose combination (e.g. bedtime trazodone for sleep) is typically well tolerated; watch for drowsiness or rare serotonergic symptoms at higher doses.",
       "ja": "就寝前の低用量トラゾドン等の併用は通常忍容良好です。高用量時や増量時は眠気や稀なセロトニン症状に留意してください。",
       "sources": [
-        "Stockley's Drug Interactions (Lithium & Antidepressants)",
-        "FDA Prescribing Information: Trazodone"
+        "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352:1112-1120. doi:10.1056/NEJMra041867",
+        "FDA DailyMed SPL: Lithobid (lithium carbonate) - Drug Interactions & toxicity warnings",
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "ssri",
@@ -862,8 +948,8 @@
       "en": "Estrogens mildly inhibit CYP1A2 and may slightly prolong caffeine clearance.",
       "ja": "エストロゲンは CYP1A2 代謝を軽度に抑制し、カフェインの体内滞在時間をやや延ばすことがあります。",
       "sources": [
-        "Stockley's Drug Interactions (Estrogens & CYP1A2 Substrates)",
-        "EMA SmPC: Estradiol Pharmacokinetic Interactions"
+        "Hembree WC et al. Endocrine Society GAHT guideline. J Clin Endocrinol Metab 2017;102:3869-3903. doi:10.1210/jc.2017-01658",
+        "EMA SmPC: estradiol - CYP1A2/CYP3A4 pharmacokinetic interactions; FDA DailyMed SPL: Estrace (estradiol)"
       ],
       "reviewed_at": "2026-12"
     },
@@ -878,10 +964,9 @@
       "en": "Alcohol intensifies sedation and dizziness with lamotrigine and can destabilize mood or seizure control.",
       "ja": "飲酒はラモトリギンの鎮静やめまいを増やし、気分や発作の安定性を損ねる恐れがあります。",
       "sources": [
-        "FDA Prescribing Information: Lamictal (Lamotrigine)",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Lamictal (lamotrigine) - estrogen-containing products, valproate, CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lamotrigine",
@@ -894,10 +979,10 @@
       "en": "Potent depressants substantially heighten sedation, ataxia, and respiratory depression with anticonvulsants.",
       "ja": "強い中枢抑制薬との併用で眠気・運動失調・呼吸抑制のリスクが大きく増します。",
       "sources": [
-        "FDA Prescribing Information: CNS Depressant Precautions",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
+        "FDA DailyMed SPL: Lamictal (lamotrigine) - estrogen-containing products, valproate, CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lamotrigine",
@@ -910,10 +995,11 @@
       "en": "Lamotrigine with antipsychotics is usually well tolerated; watch for additive drowsiness, dizziness, and rash, and monitor mood/seizure control during titration.",
       "ja": "ラモトリギンと抗精神病薬の併用は概ね忍容良好です。眠気・めまい・発疹に留意し、用量調整中は気分と発作の安定性を監視してください。",
       "sources": [
-        "FDA Prescribing Information: Lamictal (Lamotrigine)",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Clozaril (clozapine) - avoid carbamazepine (boxed warning, agranulocytosis)",
+        "FDA DailyMed SPL: Tegretol (carbamazepine) - Drug Interactions",
+        "Hiemke C et al. Consensus guidelines for TDM in neuropsychopharmacology: update 2017. Pharmacopsychiatry 2018;51:9-62. doi:10.1055/s-0043-116492"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lamotrigine",
@@ -926,10 +1012,10 @@
       "en": "Mild additive drowsiness or dizziness at prescribed doses; avoid alcohol and do not stop prescribed doses abruptly.",
       "ja": "処方用量では軽度の眠気やめまいが重なることがあります。飲酒を避け、自己判断で中止しないでください。",
       "sources": [
-        "FDA Prescribing Information: Valproate & Benzodiazepines",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
+        "FDA DailyMed SPL: Lamictal (lamotrigine) - estrogen-containing products, valproate, CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lamotrigine",
@@ -942,10 +1028,11 @@
       "en": "Usually well tolerated at prescribed doses; watch for mild drowsiness or orthostatic dizziness and avoid alcohol.",
       "ja": "通常用量では概ね忍容良好ですが、軽度の眠気や立ちくらみに留意し飲酒を避けてください。",
       "sources": [
-        "FDA Prescribing Information: Trazodone & Valproate",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs",
+        "FDA DailyMed SPL: Lamictal (lamotrigine) - estrogen-containing products, valproate, CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lamotrigine",
@@ -958,9 +1045,11 @@
       "en": "May mildly compound dizziness, drowsiness, or unsteadiness during titration.",
       "ja": "めまいや眠気・ふらつきが軽度に重なることがあるため、用量調整中は体調変化に留意してください。",
       "sources": [
-        "Stockley's Drug Interactions (Anticonvulsants & Gabapentinoids)"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression",
+        "FDA DailyMed SPL: Lamictal (lamotrigine) - estrogen-containing products, valproate, CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lamotrigine",
@@ -973,9 +1062,10 @@
       "en": "Additive drowsiness and reduced alertness; avoid driving if sedated.",
       "ja": "眠気や注意力の低下が重なることがあるため、眠気がある時の運転は避けてください。",
       "sources": [
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants",
+        "FDA DailyMed SPL: Lamictal (lamotrigine) - estrogen-containing products, valproate, CNS depressants"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "lamotrigine",
@@ -1003,10 +1093,9 @@
       "en": "Alcohol intensifies sedation and hepatic load with valproate/anticonvulsants and can destabilize mood or seizure control.",
       "ja": "飲酒はバルプロ酸や抗てんかん薬の鎮静・肝負荷を増やし、気分や発作の安定性を損ねる恐れがあります。",
       "sources": [
-        "FDA Prescribing Information: Valproate / Carbamazepine / Lamotrigine",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "valproate",
@@ -1019,10 +1108,10 @@
       "en": "Potent depressants substantially heighten sedation, ataxia, and respiratory depression with anticonvulsants.",
       "ja": "強い中枢抑制薬との併用で眠気・運動失調・呼吸抑制のリスクが大きく増します。",
       "sources": [
-        "FDA Prescribing Information: CNS Depressant Precautions",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "valproate",
@@ -1051,10 +1140,10 @@
       "en": "Mild additive drowsiness or dizziness at prescribed doses; avoid alcohol and do not stop prescribed doses abruptly.",
       "ja": "処方用量では軽度の眠気やめまいが重なることがあります。飲酒を避け、自己判断で中止しないでください。",
       "sources": [
-        "FDA Prescribing Information: Valproate & Benzodiazepines",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "valproate",
@@ -1067,10 +1156,11 @@
       "en": "Usually well tolerated at prescribed doses; watch for mild drowsiness or orthostatic dizziness and avoid alcohol.",
       "ja": "通常用量では概ね忍容良好ですが、軽度の眠気や立ちくらみに留意し飲酒を避けてください。",
       "sources": [
-        "FDA Prescribing Information: Trazodone & Valproate",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Desyrel (trazodone) - CNS depressants, serotonergic drugs, MAOI contraindication",
+        "FDA DailyMed SPL: Remeron (mirtazapine) - alcohol, benzodiazepines and CNS depressants, serotonergic drugs",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "valproate",
@@ -1083,9 +1173,11 @@
       "en": "May mildly compound dizziness, drowsiness, or unsteadiness during titration.",
       "ja": "めまいや眠気・ふらつきが軽度に重なることがあるため、用量調整中は体調変化に留意してください。",
       "sources": [
-        "Stockley's Drug Interactions (Anticonvulsants & Gabapentinoids)"
+        "FDA Drug Safety Communication 2019-12-19: gabapentinoids and serious breathing problems with CNS depressants/opioids",
+        "FDA DailyMed SPL: Neurontin (gabapentin) - CNS depressants and respiratory depression",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "valproate",
@@ -1098,9 +1190,10 @@
       "en": "Additive drowsiness and reduced alertness; avoid driving if sedated.",
       "ja": "眠気や注意力の低下が重なることがあるため、眠気がある時の運転は避けてください。",
       "sources": [
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Benadryl (diphenhydramine) - alcohol and CNS depressants",
+        "FDA DailyMed SPL: Depakote (divalproex/valproate) - Drug Interactions"
       ],
-      "reviewed_at": "2026-12"
+      "reviewed_at": "2027-01"
     },
     {
       "a": "valproate",
@@ -1117,6 +1210,1574 @@
         "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
       ],
       "reviewed_at": "2026-12"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "estrogen",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药（卡马西平、苯妥英、苯巴比妥、扑米酮为强诱导；奥卡西平、艾司利卡西平、卢非酰胺、非尔氨酯、吡仑帕奈为弱诱导，托吡酯多在 >200 mg/d 时）可加速雌激素/孕激素代谢并升高 SHBG，使含雌激素避孕药失效风险显著增加（CDC US MEC 3 类），HRT 雌二醇血药浓度亦可明显下降；停用诱导剂后激素水平回升，需复查并调整剂量。",
+      "zh_tw": "酶誘導性抗癲癇藥（卡馬西平、苯妥英、苯巴比妥、撲米酮為強誘導；奧卡西平、艾司利卡西平、盧非酰胺、非爾氨酯、吡侖帕奈為弱誘導，托吡酯多在 >200 mg/d 時）可加速雌激素/孕激素代謝並升高 SHBG，使含雌激素避孕藥失效風險顯著增加（CDC US MEC 3 類），HRT 雌二醇血藥濃度亦可明顯下降；停用誘導劑後激素水平回升，需複查並調整劑量。",
+      "en": "Enzyme-inducing anticonvulsants (strong: carbamazepine, phenytoin, phenobarbital, primidone; weak: oxcarbazepine, eslicarbazepine, rufinamide, felbamate, perampanel, and topiramate mainly above 200 mg/day) accelerate estrogen/progestin metabolism and raise SHBG, markedly increasing estrogen-containing contraceptive failure risk (CDC US MEC category 3) and lowering HRT estradiol levels; hormone levels rebound after the inducer is stopped, so recheck and readjust dose.",
+      "ja": "酵素誘導性抗てんかん薬（強誘導：カルバマゼピン・フェニトイン・フェノバルビタール・プリミドン／弱誘導：オクスカルバゼピン・エスリカルバゼピン・ルフィナミド・フェルバメート・ペランパネル、トピラマートは主に 200 mg/日超）はエストロゲン・プロゲスチンの代謝を加速し SHBG を上げるため、エストロゲン含有避妊薬の失敗リスクが著しく高まり（CDC US MEC カテゴリー3）、HRT のエストラジオール血中濃度も低下します。誘導薬中止後はホルモン濃度が戻るため再確認と用量調整が必要です。",
+      "sources": [
+        "CDC U.S. Medical Eligibility Criteria for Contraceptive Use (US MEC) — Enzyme-Inducing Anticonvulsants",
+        "Reimers et al., Expert Rev Clin Pharmacol 2010 (Antiepileptic Drugs & Hormonal Contraceptives)",
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "FDA Prescribing Information: Estradiol — CYP3A Inducers/Inhibitors (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "hrt_endocrine",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低HRT/内分泌激素血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。睾酮、黄体酮、醋酸环丙孕酮等 CYP3A 底物受影响较明显。",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低HRT/內分泌激素血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。睪酮、黃體酮、醋酸環丙孕酮等 CYP3A 底物受影響較明顯。",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower HRT/endocrine hormones exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. CYP3A substrates such as testosterone, progesterone, and cyproterone acetate are most affected.",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、HRT・内分泌ホルモンの血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。テストステロン・プロゲステロン・酢酸シプロテロンなど CYP3A 基質で影響が大きくなります。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "lamotrigine",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导剂可使拉莫三嗪清除率约翻倍、血药浓度下降约 40–50%，诱发发作或情绪失稳；停用诱导剂时浓度反跳可致毒性，起停均需监测血药浓度并调整剂量。",
+      "zh_tw": "酶誘導劑可使拉莫三嗪清除率約翻倍、血藥濃度下降約 40–50%，誘發發作或情緒失穩；停用誘導劑時濃度反跳可致毒性，起停均需監測血藥濃度並調整劑量。",
+      "en": "Enzyme inducers roughly double lamotrigine clearance and lower its levels by about 40-50%, risking seizure or mood relapse; levels rebound when the inducer stops, so monitor concentrations and adjust dose at both transitions.",
+      "ja": "酵素誘導薬はラモトリギンのクリアランスを約2倍にし血中濃度を約40〜50%低下させるため、発作や気分の再燃の恐れがあります。中止時は濃度が反跳し毒性が出ることがあるため、開始・中止時に血中濃度を監視し用量を調整してください。",
+      "sources": [
+        "FDA Prescribing Information: Lamotrigine (Lamictal) — Enzyme Inducers & Valproate (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "valproate",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导剂降低丙戊酸血药浓度；丙戊酸又可抑制环氧化物水解酶升高卡马西平-10,11-环氧化物、并置换苯妥英蛋白结合升高游离苯妥英，联用需监测两药血药浓度（苯妥英测游离浓度）与毒性体征。",
+      "zh_tw": "酶誘導劑降低丙戊酸血藥濃度；丙戊酸又可抑制環氧化物水解酶升高卡馬西平-10,11-環氧化物、並置換苯妥英蛋白結合升高游離苯妥英，併用需監測兩藥血藥濃度（苯妥英測游離濃度）與毒性體徵。",
+      "en": "Inducers lower valproate levels, while valproate inhibits epoxide hydrolase (raising carbamazepine-10,11-epoxide) and displaces phenytoin from protein binding (raising free phenytoin); monitor levels of both drugs (free phenytoin) and toxicity signs.",
+      "ja": "誘導薬はバルプロ酸濃度を下げ、バルプロ酸はエポキシド加水分解酵素阻害でカルバマゼピン-10,11-エポキシドを上げ、フェニトインの蛋白結合を置換して遊離フェニトインを上げます。両薬の血中濃度（フェニトインは遊離濃度）と毒性所見を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Valproate — Enzyme Inhibition & Protein-Binding Displacement (DailyMed)",
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "antipsychotic",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "强酶诱导剂大幅降低多种抗精神病药暴露（卡马西平可使喹硫平暴露下降约 80%，亦降低利培酮、阿立哌唑、氟哌啶醇、奥氮平；鲁拉西酮说明书禁忌联用强 CYP3A 诱导剂），可致精神症状复发；卡马西平与氯氮平另有叠加粒细胞缺乏风险，应避免联用。弱诱导剂影响较小，起停诱导剂时均需调整抗精神病药剂量。",
+      "zh_tw": "強酶誘導劑大幅降低多種抗精神病藥暴露（卡馬西平可使喹硫平暴露下降約 80%，亦降低利培酮、阿立哌唑、氟哌啶醇、奧氮平；魯拉西酮說明書禁忌併用強 CYP3A 誘導劑），可致精神症狀復發；卡馬西平與氯氮平另有疊加粒細胞缺乏風險，應避免併用。弱誘導劑影響較小，起停誘導劑時均需調整抗精神病藥劑量。",
+      "en": "Strong inducers markedly lower exposure of many antipsychotics (carbamazepine cuts quetiapine exposure by about 80% and also lowers risperidone, aripiprazole, haloperidol, and olanzapine; lurasidone labeling contraindicates strong CYP3A inducers), risking psychotic relapse; carbamazepine plus clozapine also adds agranulocytosis risk and should be avoided. Weak inducers have smaller effects; readjust antipsychotic dose when starting or stopping the inducer.",
+      "ja": "強い酵素誘導薬は多くの抗精神病薬の曝露を大きく下げます（カルバマゼピンはクエチアピン曝露を約80%下げ、リスペリドン・アリピプラゾール・ハロペリドール・オランザピンも低下。ルラシドンは強 CYP3A 誘導薬との併用禁忌）。精神症状再燃の恐れがあり、カルバマゼピンとクロザピンは無顆粒球症リスクも重なるため避けてください。弱誘導薬の影響は小さめで、開始・中止時に抗精神病薬の用量調整が必要です。",
+      "sources": [
+        "FDA Prescribing Information: Quetiapine / Lurasidone / Clozapine — Strong CYP3A Inducer & Inhibitor Warnings (DailyMed)",
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "ssri",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低SSRI/血清素能抗抑郁药血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。卡马西平说明书列西酞普兰等为诱导后浓度下降药物。",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低SSRI/血清素能抗憂鬱藥血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。卡馬西平說明書列西酞普蘭等為誘導後濃度下降藥物。",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower SSRIs/serotonergic antidepressants exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. Carbamazepine labeling lists citalopram among agents whose levels fall with induction.",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、SSRI・セロトニン系抗うつ薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。カルバマゼピンの添付文書ではシタロプラム等が誘導で濃度低下する薬剤に挙げられています。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "snri",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低SNRI血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低SNRI血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower SNRIs exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer.",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、SNRIの血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低镇静性/三环类抗抑郁药血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。三环类、米氮平、曲唑酮暴露均可下降，同时镇静仍可叠加。",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低鎮靜性/三環類抗憂鬱藥血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。三環類、米氮平、曲唑酮暴露均可下降，同時鎮靜仍可疊加。",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower sedating/tricyclic antidepressants exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. Tricyclic, mirtazapine, and trazodone exposure can all fall, while sedation may still add up.",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、鎮静系・三環系抗うつ薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。三環系・ミルタザピン・トラゾドンの曝露はいずれも低下し得ますが、鎮静は重なることがあります。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "maoi",
+      "severity": "unsafe",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "卡马西平说明书禁忌与 MAOI 联用（需间隔 14 天），有血清素综合征与高血压危象风险；其他酶诱导性抗癫痫药证据较弱，但联用 MAOI 仍需专科评估。",
+      "zh_tw": "卡馬西平說明書禁忌與 MAOI 併用（需間隔 14 天），有血清素症候群與高血壓危象風險；其他酶誘導性抗癲癇藥證據較弱，但併用 MAOI 仍需專科評估。",
+      "en": "Carbamazepine labeling contraindicates MAOI co-use (14-day washout) due to serotonin syndrome and hypertensive crisis risk; evidence is weaker for other enzyme-inducing anticonvulsants, but MAOI combinations still need specialist review.",
+      "ja": "カルバマゼピンは MAO 阻害薬との併用が禁忌（14日間の休薬が必要）で、セロトニン症候群と高血圧クリーゼの危険があります。他の酵素誘導性抗てんかん薬では根拠は弱いものの、MAO 阻害薬との併用は専門的評価が必要です。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "lithium",
+      "severity": "caution",
+      "mechanism": "lithium_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "锂盐与卡马西平联用即使血锂正常也可诱发神经毒性（共济失调、震颤、意识模糊）；与苯妥英等联用亦需监测血锂、肾功与神经系统体征。",
+      "zh_tw": "鋰鹽與卡馬西平併用即使血鋰正常也可誘發神經毒性（共濟失調、震顫、意識模糊）；與苯妥英等併用亦需監測血鋰、腎功與神經系統體徵。",
+      "en": "Lithium plus carbamazepine can cause neurotoxicity (ataxia, tremor, confusion) even at normal serum lithium levels; with phenytoin and others, monitor lithium levels, renal function, and neurologic signs.",
+      "ja": "リチウムとカルバマゼピンの併用は血中リチウムが正常でも神経毒性（運動失調・振戦・錯乱）を起こし得ます。フェニトイン等との併用でもリチウム濃度・腎機能・神経所見を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Lithium Carbonate — Carbamazepine Neurotoxicity (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与酒精镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。饮酒还可诱发发作与情绪波动；苯巴比妥/扑米酮成员与酒精联用呼吸抑制风险最高。",
+      "zh_tw": "酶誘導性抗癲癇藥與酒精鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。飲酒還可誘發發作與情緒波動；苯巴比妥/撲米酮成員與酒精併用呼吸抑制風險最高。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and alcohol can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Alcohol can also destabilize seizures and mood; phenobarbital/primidone members carry the highest respiratory-depression risk with alcohol.",
+      "ja": "酵素誘導性抗てんかん薬とアルコールの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。飲酒は発作や気分の不安定化も招きます。フェノバルビタール・プリミドンではアルコールとの呼吸抑制リスクが最も高くなります。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与GHB/巴比妥类强抑制剂镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。苯巴比妥/扑米酮与 GHB 类同属强抑制，联用可达危险级。",
+      "zh_tw": "酶誘導性抗癲癇藥與GHB/巴比妥類強抑制劑鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。苯巴比妥/撲米酮與 GHB 類同屬強抑制，併用可達危險級。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and GHB/barbiturate-type strong depressants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Phenobarbital/primidone are themselves strong depressants; combining them with GHB-type agents can reach danger level.",
+      "ja": "酵素誘導性抗てんかん薬とGHB・バルビツール酸系などの強い抑制薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。フェノバルビタール・プリミドン自体が強い抑制薬であり、GHB 系との併用は危険レベルに達し得ます。",
+      "sources": [
+        "Stockley's Drug Interactions",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "benzodiazepine",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与苯二氮䓬类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。苯巴比妥/扑米酮与苯二氮䓬联用可达危险级；诱导剂同时可降低咪达唑仑、三唑仑、氯巴占等苯二氮䓬暴露。",
+      "zh_tw": "酶誘導性抗癲癇藥與苯二氮䓬類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。苯巴比妥/撲米酮與苯二氮䓬併用可達危險級；誘導劑同時可降低咪達唑侖、三唑侖、氯巴占等苯二氮䓬暴露。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and benzodiazepines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Phenobarbital/primidone plus benzodiazepines can reach danger level; inducers also lower exposure of midazolam, triazolam, clobazam, and similar benzodiazepines.",
+      "ja": "酵素誘導性抗てんかん薬とベンゾジアゼピン系の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。フェノバルビタール・プリミドンとベンゾジアゼピンの併用は危険レベルに達し得ます。誘導薬はミダゾラム・トリアゾラム・クロバザム等の曝露も下げます。",
+      "sources": [
+        "FDA Boxed Warning: Benzodiazepines & Opioids / CNS Depressants (2020 class labeling)",
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "z_drug",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与Z 药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。诱导剂亦可降低唑吡坦等 Z 药暴露致助眠失效。",
+      "zh_tw": "酶誘導性抗癲癇藥與Z 藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。誘導劑亦可降低唑吡坦等 Z 藥暴露致助眠失效。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and Z-drugs can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Inducers can also lower zolpidem-type Z-drug exposure and blunt hypnotic effect.",
+      "ja": "酵素誘導性抗てんかん薬とZ薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。誘導薬はゾルピデム等の曝露も下げ、催眠効果を弱めることがあります。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与加巴喷丁类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "酶誘導性抗癲癇藥與加巴噴丁類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and gabapentinoids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "酵素誘導性抗てんかん薬とガバペンチノイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants / Respiratory Depression (2019)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "gaba_b_agonist",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与GABA-B 激动剂（巴氯芬类）镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "酶誘導性抗癲癇藥與GABA-B 激動劑（巴氯芬類）鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and GABA-B agonists (baclofen) can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "酵素誘導性抗てんかん薬とGABA-B 作動薬（バクロフェン）の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "muscle_relaxant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与中枢性肌松药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "酶誘導性抗癲癇藥與中樞性肌鬆藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and central muscle relaxants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "酵素誘導性抗てんかん薬と中枢性筋弛緩薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "酶诱导性抗癫痫药与镇静性抗组胺药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "酶誘導性抗癲癇藥與鎮靜性抗組胺藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from enzyme-inducing anticonvulsants and sedating antihistamines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "酵素誘導性抗てんかん薬と鎮静性抗ヒスタミン薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "mood_stabilizer_anticonvulsant",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低非酶诱导抗癫痫药血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。噻加宾、唑尼沙胺、乙琥胺等暴露下降较明显。",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低非酶誘導抗癲癇藥血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。噻加賓、唑尼沙胺、乙琥胺等暴露下降較明顯。",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower non-enzyme-inducing anticonvulsants exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. Tiagabine, zonisamide, and ethosuximide exposure falls most clearly.",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、非酵素誘導性抗てんかん薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。チアガビン・ゾニサミド・エトスクシミド等の曝露低下が目立ちます。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "qt_prolonging",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低QT 延长药血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。奎尼丁、胺碘酮等 QT 药暴露可下降，抗心律失常疗效减弱。",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低QT 延長藥血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。奎尼丁、胺碘酮等 QT 藥暴露可下降，抗心律失常療效減弱。",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower QT-prolonging agents exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. Quinidine and amiodarone exposure can fall, weakening antiarrhythmic efficacy.",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、QT 延長薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。キニジン・アミオダロン等の曝露が下がり、抗不整脈効果が弱まることがあります。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "酶诱导性抗癫痫药诱导 CYP/UGT 代谢，可降低降压/交感抑制药血药浓度与疗效；起停酶诱导性抗癫痫药后 1–3 周内需监测疗效并调整剂量。胍法辛、哌唑嗪等 CYP3A 底物受影响较明显。",
+      "zh_tw": "酶誘導性抗癲癇藥誘導 CYP/UGT 代謝，可降低降壓/交感抑制藥血藥濃度與療效；起停酶誘導性抗癲癇藥後 1–3 週內需監測療效並調整劑量。胍法辛、哌唑嗪等 CYP3A 底物受影響較明顯。",
+      "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower hypotensive/sympatholytic agents exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. CYP3A substrates such as guanfacine and prazosin are most affected.",
+      "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、降圧薬・交感神経抑制薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。グアンファシン・プラゾシンなど CYP3A 基質で影響が大きくなります。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "cyp_inhibitor",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "双向相互作用：CYP 抑制剂升高卡马西平/苯妥英浓度致毒性（共济失调、复视、意识障碍），酶诱导剂则降低阿扎那韦、阿瑞匹坦等抑制剂自身暴露致其失效，联用需监测血药浓度并调整剂量，部分组合应避免。",
+      "zh_tw": "雙向相互作用：CYP 抑制劑升高卡馬西平/苯妥英濃度致毒性（共濟失調、複視、意識障礙），酶誘導劑則降低阿扎那韋、阿瑞匹坦等抑制劑自身暴露致其失效，併用需監測血藥濃度並調整劑量，部分組合應避免。",
+      "en": "Bidirectional interaction: CYP inhibitors raise carbamazepine/phenytoin levels toward toxicity (ataxia, diplopia, confusion), while inducers lower exposure of atazanavir, aprepitant, and similar inhibitors toward failure; monitor levels, adjust doses, and avoid some combinations.",
+      "ja": "双方向の相互作用です。CYP 阻害薬はカルバマゼピン・フェニトイン濃度を上げ毒性（運動失調・複視・意識障害）を招き、誘導薬はアタザナビル・アプレピタント等の曝露を下げ効果を損ないます。血中濃度を監視し用量を調整し、一部の組み合わせは避けてください。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "FDA Prescribing Information: Atazanavir (Reyataz) — CYP3A Inhibition (DailyMed)",
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "enzyme_inducing_anticonvulsant",
+      "b": "enzyme_inducing_anticonvulsant",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "两种酶诱导性抗癫痫药联用诱导与镇静叠加；卡马西平与苯妥英还可互相改变对方血药浓度（方向因人而异），需监测两药浓度与毒性体征。",
+      "zh_tw": "兩種酶誘導性抗癲癇藥併用誘導與鎮靜疊加；卡馬西平與苯妥英還可互相改變對方血藥濃度（方向因人而異），需監測兩藥濃度與毒性體徵。",
+      "en": "Two enzyme-inducing anticonvulsants add induction and sedation; carbamazepine and phenytoin also alter each other's levels unpredictably, so monitor both concentrations and toxicity signs.",
+      "ja": "酵素誘導性抗てんかん薬同士では誘導と鎮静が重なります。カルバマゼピンとフェニトインは互いの血中濃度を予測しにくい方向に変えるため、両薬の濃度と毒性所見を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
+        "FDA Prescribing Information: Phenytoin (Dilantin) — Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "z_drug",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "非酶诱导抗癫痫药与Z 药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "非酶誘導抗癲癇藥與Z 藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from non-enzyme-inducing anticonvulsants and Z-drugs can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "非酵素誘導性抗てんかん薬とZ薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "gaba_b_agonist",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "非酶诱导抗癫痫药与GABA-B 激动剂（巴氯芬类）镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "非酶誘導抗癲癇藥與GABA-B 激動劑（巴氯芬類）鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from non-enzyme-inducing anticonvulsants and GABA-B agonists (baclofen) can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "非酵素誘導性抗てんかん薬とGABA-B 作動薬（バクロフェン）の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "muscle_relaxant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "非酶诱导抗癫痫药与中枢性肌松药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "非酶誘導抗癲癇藥與中樞性肌鬆藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from non-enzyme-inducing anticonvulsants and central muscle relaxants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "非酵素誘導性抗てんかん薬と中枢性筋弛緩薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "alcohol",
+      "severity": "danger",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "high_lethality_pair": true,
+      "zh_cn": "Z 药与酒精镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。可致断片、复杂睡眠行为与呼吸抑制。",
+      "zh_tw": "Z 藥與酒精鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。可致斷片、複雜睡眠行為與呼吸抑制。",
+      "en": "Additive sedation from Z-drugs and alcohol can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Can cause blackouts, complex sleep behaviors, and respiratory depression.",
+      "ja": "Z薬とアルコールの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。記憶欠損・複雑な睡眠関連行動・呼吸抑制の恐れがあります。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "alcohol_ghb",
+      "severity": "danger",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "high_lethality_pair": true,
+      "zh_cn": "Z 药与GHB/巴比妥类强抑制剂镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "Z 藥與GHB/巴比妥類強抑制劑鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from Z-drugs and GHB/barbiturate-type strong depressants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "Z薬とGHB・バルビツール酸系などの強い抑制薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "benzodiazepine",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与苯二氮䓬类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。同为 GABA-A 正变构调节，属重复镇静，依赖与跌倒风险叠加。",
+      "zh_tw": "Z 藥與苯二氮䓬類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。同為 GABA-A 正變構調節，屬重複鎮靜，依賴與跌倒風險疊加。",
+      "en": "Additive sedation from Z-drugs and benzodiazepines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Both are GABA-A positive modulators; this is duplicate sedation with additive dependence and fall risk.",
+      "ja": "Z薬とベンゾジアゼピン系の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。いずれも GABA-A 陽性調節薬で重複鎮静となり、依存と転倒リスクが重なります。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "gabapentinoid",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与加巴喷丁类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "Z 藥與加巴噴丁類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from Z-drugs and gabapentinoids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "Z薬とガバペンチノイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants / Respiratory Depression (2019)",
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "gaba_b_agonist",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与GABA-B 激动剂（巴氯芬类）镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "Z 藥與GABA-B 激動劑（巴氯芬類）鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from Z-drugs and GABA-B agonists (baclofen) can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "Z薬とGABA-B 作動薬（バクロフェン）の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "muscle_relaxant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与中枢性肌松药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "Z 藥與中樞性肌鬆藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from Z-drugs and central muscle relaxants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "Z薬と中枢性筋弛緩薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与抗精神病药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "Z 藥與抗精神病藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from Z-drugs and antipsychotics can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "Z薬と抗精神病薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与镇静性/三环类抗抑郁药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "Z 藥與鎮靜性/三環類抗憂鬱藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from Z-drugs and sedating/tricyclic antidepressants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "Z薬と鎮静系・三環系抗うつ薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与镇静性抗组胺药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "Z 藥與鎮靜性抗組胺藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from Z-drugs and sedating antihistamines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "Z薬と鎮静性抗ヒスタミン薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与降压/交感抑制药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。",
+      "zh_tw": "Z 藥與降壓/交感抑制藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。",
+      "en": "Additive hypotensive/sedative effects of Z-drugs and hypotensive/sympatholytic agents can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes.",
+      "ja": "Z薬と降圧薬・交感神経抑制薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。",
+      "sources": [
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "anticholinergic_agent",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "Z 药与强抗胆碱能药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。",
+      "zh_tw": "Z 藥與強抗膽鹼能藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。",
+      "en": "Additive anticholinergic burden from Z-drugs and strong anticholinergics can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses.",
+      "ja": "Z薬と強い抗コリン薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "z_drug",
+      "b": "cyp_inhibitor",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高Z 药血药浓度与不良反应风险，联用时宜减量并监测。唑吡坦、佐匹克隆为 CYP3A 底物，强抑制剂可致次日残留镇静。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高Z 藥血藥濃度與不良反應風險，併用時宜減量並監測。唑吡坦、佐匹克隆為 CYP3A 基質，強抑制劑可致次日殘留鎮靜。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise Z-drugs exposure and adverse-effect risk; reduce dose and monitor when combined. Zolpidem and zopiclone are CYP3A substrates; strong inhibitors can cause next-day residual sedation.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、Z薬の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。ゾルピデム・ゾピクロンは CYP3A 基質で、強い阻害薬では翌日の残留鎮静が出ることがあります。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "maoi",
+      "severity": "danger",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "禁忌联用：极易诱发致命性血清素综合征（高热、震颤、高血压危象与意识障碍），需按说明书间隔洗脱期。",
+      "zh_tw": "禁忌併用：極易誘發致命性血清素症候群（高熱、震顫、高血壓危象與意識障礙），需按說明書間隔洗脫期。",
+      "en": "Contraindicated: severe risk of fatal serotonin syndrome (hyperthermia, tremor, hypertensive crisis); observe label washout periods.",
+      "ja": "併用禁忌：致死的なセロトニン症候群（高熱・振戦・高血圧クリーゼ・意識障害）の危険が極めて高いため、添付文書の休薬期間を守ってください。",
+      "sources": [
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)",
+        "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "ssri",
+      "severity": "unsafe",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "SNRI与SSRI/血清素能抗抑郁药血清素能作用叠加，可增加血清素综合征风险（激越、震颤、肌阵挛、高热与意识障碍），出现症状应立即就医。属重复血清素能用药，一般不应联用；换药交叉减量期间需密切监测。",
+      "zh_tw": "SNRI與SSRI/血清素能抗憂鬱藥血清素能作用疊加，可增加血清素症候群風險（激越、震顫、肌陣攣、高熱與意識障礙），出現症狀應立即就醫。屬重複血清素能用藥，一般不應併用；換藥交叉減量期間需密切監測。",
+      "en": "Additive serotonergic effects of SNRIs and SSRIs/serotonergic antidepressants increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear. This is duplicate serotonergic therapy and generally should not be combined; monitor closely during cross-taper switches.",
+      "ja": "SNRIとSSRI・セロトニン系抗うつ薬のセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。セロトニン作動薬の重複であり通常併用すべきではありません。切り替えの漸減期間は慎重に監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "lithium",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "SNRI与锂盐血清素能作用叠加，可增加血清素综合征风险（激越、震颤、肌阵挛、高热与意识障碍），出现症状应立即就医。",
+      "zh_tw": "SNRI與鋰鹽血清素能作用疊加，可增加血清素症候群風險（激越、震顫、肌陣攣、高熱與意識障礙），出現症狀應立即就醫。",
+      "en": "Additive serotonergic effects of SNRIs and lithium increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear.",
+      "ja": "SNRIとリチウムのセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。",
+      "sources": [
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "SNRI与镇静性/三环类抗抑郁药血清素能作用叠加，可增加血清素综合征风险（激越、震颤、肌阵挛、高热与意识障碍），出现症状应立即就医。",
+      "zh_tw": "SNRI與鎮靜性/三環類抗憂鬱藥血清素能作用疊加，可增加血清素症候群風險（激越、震顫、肌陣攣、高熱與意識障礙），出現症狀應立即就醫。",
+      "en": "Additive serotonergic effects of SNRIs and sedating/tricyclic antidepressants increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear.",
+      "ja": "SNRIと鎮静系・三環系抗うつ薬のセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。",
+      "sources": [
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "SNRI与抗精神病药均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。文拉法辛为 CredibleMeds 条件风险，剂量相关性明显。",
+      "zh_tw": "SNRI與抗精神病藥均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。文拉法辛為 CredibleMeds 條件風險，劑量相關性明顯。",
+      "en": "Both SNRIs and antipsychotics can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Venlafaxine is a CredibleMeds conditional-risk agent with clear dose dependence.",
+      "ja": "SNRIと抗精神病薬はいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。ベンラファキシンは CredibleMeds の条件付きリスクで、用量依存性が明らかです。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "qt_prolonging",
+      "severity": "caution",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "SNRI与QT 延长药均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。",
+      "zh_tw": "SNRI與QT 延長藥均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。",
+      "en": "Both SNRIs and QT-prolonging agents can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes.",
+      "ja": "SNRIとQT 延長薬はいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "other",
+      "dose_weighted": false,
+      "zh_cn": "SNRI 升压作用可拮抗可乐定等交感抑制药的降压效果，停用 SNRI 后血压又可骤降；联用及停药时均需监测血压。",
+      "zh_tw": "SNRI 升壓作用可拮抗可樂定等交感抑制藥的降壓效果，停用 SNRI 後血壓又可驟降；併用及停藥時均需監測血壓。",
+      "en": "SNRI pressor effects can antagonize clonidine-type sympatholytics, and blood pressure can drop when the SNRI is stopped; monitor BP during co-use and discontinuation.",
+      "ja": "SNRI の昇圧作用はクロニジン等の交感神経抑制薬の降圧効果に拮抗し、SNRI 中止後は血圧が急落することがあります。併用時と中止時に血圧を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)",
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "snri",
+      "b": "muscle_relaxant",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "SNRI与中枢性肌松药血清素能作用叠加，可增加血清素综合征风险（激越、震颤、肌阵挛、高热与意识障碍），出现症状应立即就医。环苯扎林、美他沙酮等肌松药血清素能作用较明显。",
+      "zh_tw": "SNRI與中樞性肌鬆藥血清素能作用疊加，可增加血清素症候群風險（激越、震顫、肌陣攣、高熱與意識障礙），出現症狀應立即就醫。環苯扎林、美他沙酮等肌鬆藥血清素能作用較明顯。",
+      "en": "Additive serotonergic effects of SNRIs and central muscle relaxants increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear. Cyclobenzaprine and metaxalone-type relaxants are the most serotonergic members.",
+      "ja": "SNRIと中枢性筋弛緩薬のセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。シクロベンザプリン・メタキサロン等の筋弛緩薬でセロトニン作用が目立ちます。",
+      "sources": [
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "ssri",
+      "b": "qt_prolonging",
+      "severity": "unsafe",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "SSRI/血清素能抗抑郁药与QT 延长药均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。西酞普兰/艾司西酞普兰为 CredibleMeds 已知风险，与胺碘酮、奎尼丁、昂丹司琼联用尤其需避免或查心电图；他莫昔芬另需注意氟西汀/帕罗西汀抑制 CYP2D6 阻断其活化。",
+      "zh_tw": "SSRI/血清素能抗憂鬱藥與QT 延長藥均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。西酞普蘭/艾司西酞普蘭為 CredibleMeds 已知風險，與胺碘酮、奎尼丁、昂丹司瓊併用尤其需避免或查心電圖；他莫昔芬另需注意氟西汀/帕羅西汀抑制 CYP2D6 阻斷其活化。",
+      "en": "Both SSRIs/serotonergic antidepressants and QT-prolonging agents can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Citalopram/escitalopram are CredibleMeds known-risk agents; avoid or ECG-monitor combinations with amiodarone, quinidine, or ondansetron. With tamoxifen, note fluoxetine/paroxetine CYP2D6 inhibition blocks its activation.",
+      "ja": "SSRI・セロトニン系抗うつ薬とQT 延長薬はいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。シタロプラム・エスシタロプラムは CredibleMeds の既知リスクであり、アミオダロン・キニジン・オンダンセトロンとの併用は避けるか心電図監視が必要です。タモキシフェンではフルオキセチン・パロキセチンの CYP2D6 阻害による活性化阻害にも注意してください。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "FDA Drug Safety Communication: Citalopram QT Prolongation (2012)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "ssri",
+      "b": "anticholinergic_agent",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "SSRI/血清素能抗抑郁药与强抗胆碱能药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。帕罗西汀本身 ACB 评分为 3，叠加最明显。",
+      "zh_tw": "SSRI/血清素能抗憂鬱藥與強抗膽鹼能藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。帕羅西汀本身 ACB 評分為 3，疊加最明顯。",
+      "en": "Additive anticholinergic burden from SSRIs/serotonergic antidepressants and strong anticholinergics can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Paroxetine itself scores ACB 3, so stacking is most pronounced with it.",
+      "ja": "SSRI・セロトニン系抗うつ薬と強い抗コリン薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。パロキセチン自体が ACB スコア3のため、重なりが最も目立ちます。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "ssri",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "氟伏沙明为强 CYP1A2 抑制剂，与替扎尼定联用禁忌（替扎尼定暴露可升约 33 倍，致严重低血压与镇静）；氟西汀/帕罗西汀抑制 CYP2D6 亦可升高普萘洛尔等 β 受体阻滞剂暴露。",
+      "zh_tw": "氟伏沙明為強 CYP1A2 抑制劑，與替扎尼定併用禁忌（替扎尼定暴露可升約 33 倍，致嚴重低血壓與鎮靜）；氟西汀/帕羅西汀抑制 CYP2D6 亦可升高普萘洛爾等 β 受體阻滯劑暴露。",
+      "en": "Fluvoxamine is a strong CYP1A2 inhibitor and is contraindicated with tizanidine (about 33-fold higher tizanidine exposure, causing severe hypotension and sedation); fluoxetine/paroxetine CYP2D6 inhibition can also raise propranolol-type beta-blocker exposure.",
+      "ja": "フルボキサミンは強い CYP1A2 阻害薬でチザニジンとの併用は禁忌です（チザニジン曝露が約33倍となり重い低血圧と鎮静）。フルオキセチン・パロキセチンの CYP2D6 阻害はプロプラノロール等の曝露も上げ得ます。",
+      "sources": [
+        "FDA Prescribing Information: Tizanidine (Zanaflex) — Hypotension & CYP1A2 Inhibitor Contraindication (DailyMed)",
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "ssri",
+      "b": "muscle_relaxant",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": true,
+      "zh_cn": "SSRI/血清素能抗抑郁药与中枢性肌松药血清素能作用叠加，可增加血清素综合征风险（激越、震颤、肌阵挛、高热与意识障碍），出现症状应立即就医。环苯扎林、美他沙酮等肌松药血清素能作用较明显。",
+      "zh_tw": "SSRI/血清素能抗憂鬱藥與中樞性肌鬆藥血清素能作用疊加，可增加血清素症候群風險（激越、震顫、肌陣攣、高熱與意識障礙），出現症狀應立即就醫。環苯扎林、美他沙酮等肌鬆藥血清素能作用較明顯。",
+      "en": "Additive serotonergic effects of SSRIs/serotonergic antidepressants and central muscle relaxants increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear. Cyclobenzaprine and metaxalone-type relaxants are the most serotonergic members.",
+      "ja": "SSRI・セロトニン系抗うつ薬と中枢性筋弛緩薬のセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。シクロベンザプリン・メタキサロン等の筋弛緩薬でセロトニン作用が目立ちます。",
+      "sources": [
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与酒精镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。巴氯芬高剂量时呼吸抑制与昏迷风险显著上升，勿因其用于戒酒而与饮酒并行。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與酒精鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。巴氯芬高劑量時呼吸抑制與昏迷風險顯著上升，勿因其用於戒酒而與飲酒並行。",
+      "en": "Additive sedation from GABA-B agonists (baclofen) and alcohol can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. At high baclofen doses respiratory depression and coma risk rise sharply; do not drink alongside baclofen even when it is used for alcohol use disorder.",
+      "ja": "GABA-B 作動薬（バクロフェン）とアルコールの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。バクロフェン高用量では呼吸抑制と昏睡の危険が著しく上がります。アルコール依存症治療に使う場合でも飲酒と並行しないでください。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "alcohol_ghb",
+      "severity": "danger",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "high_lethality_pair": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与GHB/巴比妥类强抑制剂镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。GHB 与巴氯芬同为 GABA-B 激动，作用近乎相加。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與GHB/巴比妥類強抑制劑鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。GHB 與巴氯芬同為 GABA-B 激動，作用近乎相加。",
+      "en": "Additive sedation from GABA-B agonists (baclofen) and GHB/barbiturate-type strong depressants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. GHB and baclofen are both GABA-B agonists with near-additive effects.",
+      "ja": "GABA-B 作動薬（バクロフェン）とGHB・バルビツール酸系などの強い抑制薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。GHB とバクロフェンはいずれも GABA-B 作動薬で作用がほぼ相加的です。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "benzodiazepine",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与苯二氮䓬类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與苯二氮䓬類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from GABA-B agonists (baclofen) and benzodiazepines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "GABA-B 作動薬（バクロフェン）とベンゾジアゼピン系の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "FDA Boxed Warning: Benzodiazepines & Opioids / CNS Depressants (2020 class labeling)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与加巴喷丁类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與加巴噴丁類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from GABA-B agonists (baclofen) and gabapentinoids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "GABA-B 作動薬（バクロフェン）とガバペンチノイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants / Respiratory Depression (2019)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与抗精神病药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與抗精神病藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from GABA-B agonists (baclofen) and antipsychotics can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "GABA-B 作動薬（バクロフェン）と抗精神病薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与镇静性/三环类抗抑郁药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與鎮靜性/三環類抗憂鬱藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from GABA-B agonists (baclofen) and sedating/tricyclic antidepressants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "GABA-B 作動薬（バクロフェン）と鎮静系・三環系抗うつ薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与镇静性抗组胺药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與鎮靜性抗組胺藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from GABA-B agonists (baclofen) and sedating antihistamines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "GABA-B 作動薬（バクロフェン）と鎮静性抗ヒスタミン薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "gaba_b_agonist",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "GABA-B 激动剂（巴氯芬类）与降压/交感抑制药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。巴氯芬本身可降压。",
+      "zh_tw": "GABA-B 激動劑（巴氯芬類）與降壓/交感抑制藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。巴氯芬本身可降壓。",
+      "en": "Additive hypotensive/sedative effects of GABA-B agonists (baclofen) and hypotensive/sympatholytic agents can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes. Baclofen itself can lower blood pressure.",
+      "ja": "GABA-B 作動薬（バクロフェン）と降圧薬・交感神経抑制薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。バクロフェン自体も血圧を下げ得ます。",
+      "sources": [
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与酒精镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "中樞性肌鬆藥與酒精鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from central muscle relaxants and alcohol can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "中枢性筋弛緩薬とアルコールの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与GHB/巴比妥类强抑制剂镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "中樞性肌鬆藥與GHB/巴比妥類強抑制劑鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from central muscle relaxants and GHB/barbiturate-type strong depressants can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "中枢性筋弛緩薬とGHB・バルビツール酸系などの強い抑制薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "Stockley's Drug Interactions",
+        "TripSit Drug Combinations Chart"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "benzodiazepine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与苯二氮䓬类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "中樞性肌鬆藥與苯二氮䓬類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from central muscle relaxants and benzodiazepines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "中枢性筋弛緩薬とベンゾジアゼピン系の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与加巴喷丁类镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "中樞性肌鬆藥與加巴噴丁類鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from central muscle relaxants and gabapentinoids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "中枢性筋弛緩薬とガバペンチノイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants / Respiratory Depression (2019)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与抗精神病药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "中樞性肌鬆藥與抗精神病藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from central muscle relaxants and antipsychotics can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "中枢性筋弛緩薬と抗精神病薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与镇静性/三环类抗抑郁药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。环苯扎林结构近三环类，与三环类联用抗胆碱与心脏毒性叠加最明显。",
+      "zh_tw": "中樞性肌鬆藥與鎮靜性/三環類抗憂鬱藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。環苯扎林結構近三環類，與三環類併用抗膽鹼與心臟毒性疊加最明顯。",
+      "en": "Additive anticholinergic burden from central muscle relaxants and sedating/tricyclic antidepressants can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Cyclobenzaprine is tricyclic-like; anticholinergic and cardiac toxicity stack most with tricyclics.",
+      "ja": "中枢性筋弛緩薬と鎮静系・三環系抗うつ薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。シクロベンザプリンは三環系に近く、三環系抗うつ薬との併用で抗コリン作用と心毒性の重なりが最も目立ちます。",
+      "sources": [
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与镇静性抗组胺药镇静作用叠加，可加重嗜睡、共济失调与呼吸抑制，高剂量或再联用其他中枢抑制剂时风险更高。",
+      "zh_tw": "中樞性肌鬆藥與鎮靜性抗組胺藥鎮靜作用疊加，可加重嗜睡、共濟失調與呼吸抑制，高劑量或再併用其他中樞抑制劑時風險更高。",
+      "en": "Additive sedation from central muscle relaxants and sedating antihistamines can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
+      "ja": "中枢性筋弛緩薬と鎮静性抗ヒスタミン薬の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "maoi",
+      "severity": "unsafe",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "中枢性肌松药与MAOI血清素能作用叠加，可增加血清素综合征风险（激越、震颤、肌阵挛、高热与意识障碍），出现症状应立即就医。环苯扎林说明书禁忌与 MAOI 联用（需间隔 14 天）；其他肌松药证据较弱。",
+      "zh_tw": "中樞性肌鬆藥與MAOI血清素能作用疊加，可增加血清素症候群風險（激越、震顫、肌陣攣、高熱與意識障礙），出現症狀應立即就醫。環苯扎林說明書禁忌與 MAOI 併用（需間隔 14 天）；其他肌鬆藥證據較弱。",
+      "en": "Additive serotonergic effects of central muscle relaxants and MAOIs increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear. Cyclobenzaprine labeling contraindicates MAOI co-use (14-day washout); evidence is weaker for other relaxants.",
+      "ja": "中枢性筋弛緩薬とMAO 阻害薬のセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。シクロベンザプリンは MAO 阻害薬との併用が禁忌（14日間の休薬）です。他の筋弛緩薬では根拠は弱めです。",
+      "sources": [
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "anticholinergic_agent",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与强抗胆碱能药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。奥芬那君 ACB 评分为 3，环苯扎林为 2。",
+      "zh_tw": "中樞性肌鬆藥與強抗膽鹼能藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。奧芬那君 ACB 評分為 3，環苯扎林為 2。",
+      "en": "Additive anticholinergic burden from central muscle relaxants and strong anticholinergics can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Orphenadrine scores ACB 3 and cyclobenzaprine ACB 2.",
+      "ja": "中枢性筋弛緩薬と強い抗コリン薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。オルフェナドリンは ACB スコア3、シクロベンザプリンは2です。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "muscle_relaxant",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "中枢性肌松药与降压/交感抑制药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。托哌酮、乙哌立松等可致血压下降。",
+      "zh_tw": "中樞性肌鬆藥與降壓/交感抑制藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。托哌酮、乙哌立松等可致血壓下降。",
+      "en": "Additive hypotensive/sedative effects of central muscle relaxants and hypotensive/sympatholytic agents can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes. Tolperisone and eperisone-type agents can lower blood pressure.",
+      "ja": "中枢性筋弛緩薬と降圧薬・交感神経抑制薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。トルペリゾン・エペリゾン等は血圧を下げ得ます。",
+      "sources": [
+        "Stockley's Drug Interactions",
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "qt_prolonging",
+      "b": "qt_prolonging",
+      "severity": "unsafe",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "QT 延长药与QT 延长药均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。胺碘酮虽延长 QTc 但尖端扭转相对少见，与奎尼丁、氟卡尼等联用仍需心电监测。",
+      "zh_tw": "QT 延長藥與QT 延長藥均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。胺碘酮雖延長 QTc 但尖端扭轉相對少見，與奎尼丁、氟卡尼等併用仍需心電監測。",
+      "en": "Both QT-prolonging agents and QT-prolonging agents can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Amiodarone prolongs QTc with relatively uncommon torsades, but combinations with quinidine or flecainide still need ECG monitoring.",
+      "ja": "QT 延長薬とQT 延長薬はいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。アミオダロンは QTc を延長してもトルサードは比較的まれですが、キニジン・フレカイニド等との併用では心電図監視が必要です。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "FDA Prescribing Information: Amiodarone / Quinidine — QT & Torsades Warnings (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "qt_prolonging",
+      "b": "antipsychotic",
+      "severity": "unsafe",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "QT 延长药与抗精神病药均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。氟哌啶醇、硫利达嗪、舍吲哚、匹莫齐特为 CredibleMeds 已知风险，与本类联用尤其危险。",
+      "zh_tw": "QT 延長藥與抗精神病藥均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。氟哌啶醇、硫利達嗪、舍吲哚、匹莫齊特為 CredibleMeds 已知風險，與本類併用尤其危險。",
+      "en": "Both QT-prolonging agents and antipsychotics can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Haloperidol, thioridazine, sertindole, and pimozide are CredibleMeds known-risk agents; combinations with this class are especially hazardous.",
+      "ja": "QT 延長薬と抗精神病薬はいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。ハロペリドール・チオリダジン・セルチンドール・ピモジドは CredibleMeds の既知リスクであり、本クラスとの併用は特に危険です。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "qt_prolonging",
+      "b": "sedating_antidepressant",
+      "severity": "unsafe",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "QT 延长药与镇静性/三环类抗抑郁药均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。三环类（尤其氯米帕明、丙咪嗪）QT 风险较米氮平/曲唑酮更高。",
+      "zh_tw": "QT 延長藥與鎮靜性/三環類抗憂鬱藥均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。三環類（尤其氯米帕明、丙咪嗪）QT 風險較米氮平/曲唑酮更高。",
+      "en": "Both QT-prolonging agents and sedating/tricyclic antidepressants can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Tricyclics (especially clomipramine and imipramine) carry higher QT risk than mirtazapine or trazodone.",
+      "ja": "QT 延長薬と鎮静系・三環系抗うつ薬はいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。三環系（特にクロミプラミン・イミプラミン）はミルタザピン・トラゾドンより QT リスクが高くなります。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "qt_prolonging",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "QT 延长药与镇静性抗组胺药均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。羟嗪为 CredibleMeds 条件风险，异丙嗪为可能风险。",
+      "zh_tw": "QT 延長藥與鎮靜性抗組胺藥均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。羥嗪為 CredibleMeds 條件風險，異丙嗪為可能風險。",
+      "en": "Both QT-prolonging agents and sedating antihistamines can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Hydroxyzine is CredibleMeds conditional risk and promethazine possible risk.",
+      "ja": "QT 延長薬と鎮静性抗ヒスタミン薬はいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。ヒドロキシジンは CredibleMeds 条件付きリスク、プロメタジンは可能性リスクです。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "qt_prolonging",
+      "b": "lithium",
+      "severity": "caution",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "QT 延长药与锂盐均可延长 QTc，叠加可增加尖端扭转型室速风险；低钾、低镁、心动过缓或高剂量时尤其危险，宜查心电图与电解质。锂盐可致 T 波改变与 QT 延长，中毒时更明显。",
+      "zh_tw": "QT 延長藥與鋰鹽均可延長 QTc，疊加可增加尖端扭轉型室速風險；低鉀、低鎂、心動過緩或高劑量時尤其危險，宜查心電圖與電解質。鋰鹽可致 T 波改變與 QT 延長，中毒時更明顯。",
+      "en": "Both QT-prolonging agents and lithium can prolong QTc; combined use increases torsades de pointes risk, especially with hypokalemia, hypomagnesemia, bradycardia, or high doses — check ECG and electrolytes. Lithium can cause T-wave changes and QT prolongation, more so in toxicity.",
+      "ja": "QT 延長薬とリチウムはいずれも QTc を延長し得るため、併用でトルサード・ド・ポアントの危険が高まります。低カリウム・低マグネシウム・徐脈・高用量時は特に注意し、心電図と電解質を確認してください。リチウムは T 波変化と QT 延長を起こし得て、中毒時により目立ちます。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "FDA Prescribing Information: Lithium Carbonate — ECG Effects (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "qt_prolonging",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "QT 延长药与降压/交感抑制药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。胺碘酮、奎尼丁与 β 受体阻滞剂/可乐定联用另可致心动过缓与传导阻滞。",
+      "zh_tw": "QT 延長藥與降壓/交感抑制藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。胺碘酮、奎尼丁與 β 受體阻滯劑/可樂定併用另可致心動過緩與傳導阻滯。",
+      "en": "Additive hypotensive/sedative effects of QT-prolonging agents and hypotensive/sympatholytic agents can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes. Amiodarone or quinidine with beta-blockers/clonidine can also cause bradycardia and conduction block.",
+      "ja": "QT 延長薬と降圧薬・交感神経抑制薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。アミオダロン・キニジンとβ遮断薬・クロニジンの併用では徐脈や伝導障害も起こり得ます。",
+      "sources": [
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP",
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "qt_prolonging",
+      "b": "cyp_inhibitor",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高QT 延长药血药浓度与不良反应风险，联用时宜减量并监测。奎尼丁、胺碘酮为 CYP3A/2D6 底物，浓度升高可放大 QT 风险；奎尼丁本身亦为强 CYP2D6 抑制剂。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高QT 延長藥血藥濃度與不良反應風險，併用時宜減量並監測。奎尼丁、胺碘酮為 CYP3A/2D6 基質，濃度升高可放大 QT 風險；奎尼丁本身亦為強 CYP2D6 抑制劑。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise QT-prolonging agents exposure and adverse-effect risk; reduce dose and monitor when combined. Quinidine and amiodarone are CYP3A/2D6 substrates; higher levels amplify QT risk, and quinidine is itself a strong CYP2D6 inhibitor.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、QT 延長薬の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。キニジン・アミオダロンは CYP3A/2D6 基質で、濃度上昇が QT リスクを増幅します。キニジン自体も強い CYP2D6 阻害薬です。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
+        "CredibleMeds QTdrugs List (AZCERT) — Known/Possible/Conditional Risk of TdP"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "anticholinergic_agent",
+      "b": "anticholinergic_agent",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "强抗胆碱能药与强抗胆碱能药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。本类成员 ACB 评分多为 3，总分 ≥3 即与谵妄风险相关。",
+      "zh_tw": "強抗膽鹼能藥與強抗膽鹼能藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。本類成員 ACB 評分多為 3，總分 ≥3 即與譫妄風險相關。",
+      "en": "Additive anticholinergic burden from strong anticholinergics and strong anticholinergics can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Members mostly score ACB 3; a total ACB of 3 or more is associated with delirium risk.",
+      "ja": "強い抗コリン薬と強い抗コリン薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。本クラスの多くは ACB スコア3で、合計3以上はせん妄リスクと関連します。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "anticholinergic_agent",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "强抗胆碱能药与镇静性抗组胺药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。苯海拉明、羟嗪、异丙嗪等 ACB 评分多为 3。",
+      "zh_tw": "強抗膽鹼能藥與鎮靜性抗組胺藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。苯海拉明、羥嗪、異丙嗪等 ACB 評分多為 3。",
+      "en": "Additive anticholinergic burden from strong anticholinergics and sedating antihistamines can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Diphenhydramine, hydroxyzine, and promethazine mostly score ACB 3.",
+      "ja": "強い抗コリン薬と鎮静性抗ヒスタミン薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。ジフェンヒドラミン・ヒドロキシジン・プロメタジン等は多くが ACB スコア3です。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "anticholinergic_agent",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "强抗胆碱能药与镇静性/三环类抗抑郁药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。三环类 ACB 评分多为 3。",
+      "zh_tw": "強抗膽鹼能藥與鎮靜性/三環類抗憂鬱藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。三環類 ACB 評分多為 3。",
+      "en": "Additive anticholinergic burden from strong anticholinergics and sedating/tricyclic antidepressants can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Tricyclics mostly score ACB 3.",
+      "ja": "強い抗コリン薬と鎮静系・三環系抗うつ薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。三環系の多くは ACB スコア3です。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "anticholinergic_agent",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "强抗胆碱能药与抗精神病药抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。氯氮平、奥氮平、喹硫平、氯丙嗪等 ACB 评分较高；抗胆碱药虽治锥体外系反应，长期联用认知代价需权衡。",
+      "zh_tw": "強抗膽鹼能藥與抗精神病藥抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。氯氮平、奧氮平、喹硫平、氯丙嗪等 ACB 評分較高；抗膽鹼藥雖治錐體外系反應，長期併用認知代價需權衡。",
+      "en": "Additive anticholinergic burden from strong anticholinergics and antipsychotics can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Clozapine, olanzapine, quetiapine, and chlorpromazine score higher on ACB; anticholinergics treat EPS but long-term cognitive cost needs weighing.",
+      "ja": "強い抗コリン薬と抗精神病薬の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。クロザピン・オランザピン・クエチアピン・クロルプロマジン等は ACB スコアが高めです。抗コリン薬は錐体外路症状に効きますが、長期併用の認知面の代償を検討してください。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "anticholinergic_agent",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "强抗胆碱能药与酒精抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。酒精另加重镇静与谵妄风险。",
+      "zh_tw": "強抗膽鹼能藥與酒精抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。酒精另加重鎮靜與譫妄風險。",
+      "en": "Additive anticholinergic burden from strong anticholinergics and alcohol can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Alcohol additionally worsens sedation and delirium risk.",
+      "ja": "強い抗コリン薬とアルコールの抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。アルコールは鎮静とせん妄リスクも増やします。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "anticholinergic_agent",
+      "b": "benzodiazepine",
+      "severity": "caution",
+      "mechanism": "anticholinergic",
+      "dose_weighted": true,
+      "zh_cn": "强抗胆碱能药与苯二氮䓬类抗胆碱能负担叠加，可致口干、便秘、尿潴留、视物模糊与谵妄/认知下降，老年人与高剂量时尤其明显。老年人谵妄与跌倒风险叠加明显。",
+      "zh_tw": "強抗膽鹼能藥與苯二氮䓬類抗膽鹼能負擔疊加，可致口乾、便秘、尿瀦留、視物模糊與譫妄/認知下降，老年人與高劑量時尤其明顯。老年人譫妄與跌倒風險疊加明顯。",
+      "en": "Additive anticholinergic burden from strong anticholinergics and benzodiazepines can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Delirium and fall risk stack clearly in older adults.",
+      "ja": "強い抗コリン薬とベンゾジアゼピン系の抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。高齢者ではせん妄と転倒リスクの重なりが目立ちます。",
+      "sources": [
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
+        "AGS Beers Criteria 2023 (Strongly Anticholinergic Medications)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "hypotensive_agent",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "降压/交感抑制药与降压/交感抑制药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。α2 激动剂（可乐定、替扎尼定等）与 β 受体阻滞剂联用另可致心动过缓；骤停可乐定可致反跳性高血压。",
+      "zh_tw": "降壓/交感抑制藥與降壓/交感抑制藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。α2 激動劑（可樂定、替扎尼定等）與 β 受體阻滯劑併用另可致心動過緩；驟停可樂定可致反跳性高血壓。",
+      "en": "Additive hypotensive/sedative effects of hypotensive/sympatholytic agents and hypotensive/sympatholytic agents can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes. Alpha-2 agonists (clonidine, tizanidine) plus beta-blockers can also cause bradycardia; abrupt clonidine cessation can cause rebound hypertension.",
+      "ja": "降圧薬・交感神経抑制薬と降圧薬・交感神経抑制薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。α2 作動薬（クロニジン・チザニジン等）とβ遮断薬の併用では徐脈も起こり得ます。クロニジンの急な中止は反跳性高血圧を招きます。",
+      "sources": [
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)",
+        "FDA Prescribing Information: Tizanidine (Zanaflex) — Hypotension & CYP1A2 Inhibitor Contraindication (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "hypotensive_agent",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "降压/交感抑制药与抗精神病药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。氯氮平、喹硫平、氯丙嗪等 α1 阻断较强者最明显；可乐定说明书亦警告神经阻滞剂加重体位性调节障碍。",
+      "zh_tw": "降壓/交感抑制藥與抗精神病藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。氯氮平、喹硫平、氯丙嗪等 α1 阻斷較強者最明顯；可樂定說明書亦警告神經阻滯劑加重體位性調節障礙。",
+      "en": "Additive hypotensive/sedative effects of hypotensive/sympatholytic agents and antipsychotics can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes. Strong alpha-1 blockers such as clozapine, quetiapine, and chlorpromazine are most affected; clonidine labeling also warns neuroleptics worsen orthostatic regulation.",
+      "ja": "降圧薬・交感神経抑制薬と抗精神病薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。クロザピン・クエチアピン・クロルプロマジンなど α1 遮断の強い薬で目立ちます。クロニジンの添付文書も神経遮断薬による起立性調節障害の増悪を警告しています。",
+      "sources": [
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "hypotensive_agent",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "降压/交感抑制药与镇静性/三环类抗抑郁药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。三环类可拮抗可乐定降压作用致血压反升，曲唑酮 α1 阻断则加重体位性低血压，方向因成员而异需监测。",
+      "zh_tw": "降壓/交感抑制藥與鎮靜性/三環類抗憂鬱藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。三環類可拮抗可樂定降壓作用致血壓反升，曲唑酮 α1 阻斷則加重體位性低血壓，方向因成員而異需監測。",
+      "en": "Additive hypotensive/sedative effects of hypotensive/sympatholytic agents and sedating/tricyclic antidepressants can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes. Tricyclics can antagonize clonidine and raise BP, while trazodone alpha-1 blockade worsens orthostasis; direction varies by member, so monitor.",
+      "ja": "降圧薬・交感神経抑制薬と鎮静系・三環系抗うつ薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。三環系はクロニジンに拮抗して血圧を上げ、トラゾドンの α1 遮断は起立性低血圧を悪化させます。成員により方向が異なるため監視が必要です。",
+      "sources": [
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "hypotensive_agent",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "降压/交感抑制药与酒精降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。",
+      "zh_tw": "降壓/交感抑制藥與酒精降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。",
+      "en": "Additive hypotensive/sedative effects of hypotensive/sympatholytic agents and alcohol can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes.",
+      "ja": "降圧薬・交感神経抑制薬とアルコールの降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "hypotensive_agent",
+      "b": "benzodiazepine",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "降压/交感抑制药与苯二氮䓬类降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。",
+      "zh_tw": "降壓/交感抑制藥與苯二氮䓬類降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。",
+      "en": "Additive hypotensive/sedative effects of hypotensive/sympatholytic agents and benzodiazepines can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes.",
+      "ja": "降圧薬・交感神経抑制薬とベンゾジアゼピン系の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "hypotensive_agent",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "hypotension",
+      "dose_weighted": true,
+      "zh_cn": "降压/交感抑制药与镇静性抗组胺药降压/镇静作用叠加，可致体位性低血压、头晕、晕厥与跌倒，起立与剂量调整时需监测血压。异丙嗪等 α1 阻断较强者最明显。",
+      "zh_tw": "降壓/交感抑制藥與鎮靜性抗組胺藥降壓/鎮靜作用疊加，可致體位性低血壓、頭暈、暈厥與跌倒，起立與劑量調整時需監測血壓。異丙嗪等 α1 阻斷較強者最明顯。",
+      "en": "Additive hypotensive/sedative effects of hypotensive/sympatholytic agents and sedating antihistamines can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes. Stronger alpha-1 blockers such as promethazine are most affected.",
+      "ja": "降圧薬・交感神経抑制薬と鎮静性抗ヒスタミン薬の降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。プロメタジンなど α1 遮断の強い薬で目立ちます。",
+      "sources": [
+        "Stockley's Drug Interactions",
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "benzodiazepine",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高苯二氮䓬类血药浓度与不良反应风险，联用时宜减量并监测。咪达唑仑、三唑仑为敏感 CYP3A 底物，强抑制剂下可致深度镇静；司替戊醇另显著升高氯巴占及其活性代谢物。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高苯二氮䓬類血藥濃度與不良反應風險，併用時宜減量並監測。咪達唑侖、三唑侖為敏感 CYP3A 底物，強抑制劑下可致深度鎮靜；司替戊醇另顯著升高氯巴占及其活性代謝物。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise benzodiazepines exposure and adverse-effect risk; reduce dose and monitor when combined. Midazolam and triazolam are sensitive CYP3A substrates and can cause deep sedation under strong inhibition; stiripentol also markedly raises clobazam and its active metabolite.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、ベンゾジアゼピン系の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。ミダゾラム・トリアゾラムは感受性の高い CYP3A 基質で、強い阻害下では深い鎮静を招きます。スティリペントールはクロバザムと活性代謝物も著しく上げます。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
+        "FDA Prescribing Information: Stiripentol (Diacomit) — CYP1A2/2C19/3A4 Inhibition (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高抗精神病药血药浓度与不良反应风险，联用时宜减量并监测。喹硫平、鲁拉西酮说明书对强 CYP3A 抑制剂有禁忌/大幅减量要求；氯氮平经 CYP1A2 代谢，司替戊醇类 1A2 抑制亦可升高其浓度。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高抗精神病藥血藥濃度與不良反應風險，併用時宜減量並監測。喹硫平、魯拉西酮說明書對強 CYP3A 抑制劑有禁忌/大幅減量要求；氯氮平經 CYP1A2 代謝，司替戊醇類 1A2 抑制亦可升高其濃度。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise antipsychotics exposure and adverse-effect risk; reduce dose and monitor when combined. Quetiapine and lurasidone labeling contraindicates or sharply reduces dose with strong CYP3A inhibitors; clozapine is CYP1A2-metabolized, so stiripentol-type 1A2 inhibition can also raise its levels.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、抗精神病薬の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。クエチアピン・ルラシドンは強 CYP3A 阻害薬との併用禁忌または大幅減量が添付文書にあります。クロザピンは CYP1A2 代謝のため、スティリペントール等の 1A2 阻害でも濃度が上がり得ます。",
+      "sources": [
+        "FDA Prescribing Information: Quetiapine / Lurasidone / Clozapine — Strong CYP3A Inducer & Inhibitor Warnings (DailyMed)",
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "ssri",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高SSRI/血清素能抗抑郁药血药浓度与不良反应风险，联用时宜减量并监测。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高SSRI/血清素能抗憂鬱藥血藥濃度與不良反應風險，併用時宜減量並監測。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise SSRIs/serotonergic antidepressants exposure and adverse-effect risk; reduce dose and monitor when combined.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、SSRI・セロトニン系抗うつ薬の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "snri",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高SNRI血药浓度与不良反应风险，联用时宜减量并监测。度洛西汀经 CYP1A2/2D6 代谢受影响较明显。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高SNRI血藥濃度與不良反應風險，併用時宜減量並監測。度洛西汀經 CYP1A2/2D6 代謝受影響較明顯。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise SNRIs exposure and adverse-effect risk; reduce dose and monitor when combined. Duloxetine, metabolized by CYP1A2/2D6, is most affected.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、SNRIの血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。CYP1A2/2D6 で代謝されるデュロキセチンで影響が目立ちます。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高镇静性/三环类抗抑郁药血药浓度与不良反应风险，联用时宜减量并监测。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高鎮靜性/三環類抗憂鬱藥血藥濃度與不良反應風險，併用時宜減量並監測。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise sedating/tricyclic antidepressants exposure and adverse-effect risk; reduce dose and monitor when combined.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、鎮静系・三環系抗うつ薬の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "estrogen",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高雌激素血药浓度与不良反应风险，联用时宜减量并监测。雌激素暴露升高可增加恶心、乳房胀痛，含炔雌醇制剂血栓风险亦需评估。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高雌激素血藥濃度與不良反應風險，併用時宜減量並監測。雌激素暴露升高可增加噁心、乳房脹痛，含炔雌醇製劑血栓風險亦需評估。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise estrogens exposure and adverse-effect risk; reduce dose and monitor when combined. Higher estrogen exposure can increase nausea and breast tenderness; assess thrombosis risk with ethinylestradiol products.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、エストロゲンの血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。エストロゲン曝露上昇で悪心・乳房痛が増えることがあります。エチニルエストラジオール製剤では血栓リスクも評価してください。",
+      "sources": [
+        "FDA Prescribing Information: Estradiol — CYP3A Inducers/Inhibitors (DailyMed)",
+        "FDA Prescribing Information: Atazanavir (Reyataz) — CYP3A Inhibition (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "hrt_endocrine",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高HRT/内分泌激素血药浓度与不良反应风险，联用时宜减量并监测。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高HRT/內分泌激素血藥濃度與不良反應風險，併用時宜減量並監測。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise HRT/endocrine hormones exposure and adverse-effect risk; reduce dose and monitor when combined.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、HRT・内分泌ホルモンの血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。",
+      "sources": [
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "mood_stabilizer_anticonvulsant",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高非酶诱导抗癫痫药血药浓度与不良反应风险，联用时宜减量并监测。司替戊醇可升高乙琥胺等多种抗癫痫药浓度。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高非酶誘導抗癲癇藥血藥濃度與不良反應風險，併用時宜減量並監測。司替戊醇可升高乙琥胺等多種抗癲癇藥濃度。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise non-enzyme-inducing anticonvulsants exposure and adverse-effect risk; reduce dose and monitor when combined. Stiripentol can raise levels of ethosuximide and several other anticonvulsants.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、非酵素誘導性抗てんかん薬の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。スティリペントールはエトスクシミド等複数の抗てんかん薬濃度を上げ得ます。",
+      "sources": [
+        "FDA Prescribing Information: Stiripentol (Diacomit) — CYP1A2/2C19/3A4 Inhibition (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "lamotrigine",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "方向因成员而异：阿扎那韦可诱导 UGT 降低拉莫三嗪暴露，司替戊醇则可能升高其浓度；联用及起停时均需监测拉莫三嗪血药浓度与发作/情绪稳定性。",
+      "zh_tw": "方向因成員而異：阿扎那韋可誘導 UGT 降低拉莫三嗪暴露，司替戊醇則可能升高其濃度；併用及起停時均需監測拉莫三嗪血藥濃度與發作/情緒穩定性。",
+      "en": "Direction varies by member: atazanavir can induce UGT and lower lamotrigine exposure, while stiripentol may raise its levels; monitor lamotrigine concentrations and seizure/mood stability when starting or stopping.",
+      "ja": "成員により方向が異なります。アタザナビルは UGT 誘導でラモトリギン曝露を下げ、スティリペントールは濃度を上げる可能性があります。開始・中止時にラモトリギン血中濃度と発作・気分の安定性を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Atazanavir (Reyataz) — CYP3A Inhibition (DailyMed)",
+        "FDA Prescribing Information: Lamotrigine (Lamictal) — Enzyme Inducers & Valproate (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "hypotensive_agent",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "CYP 抑制剂抑制 CYP 代谢，可升高降压/交感抑制药血药浓度与不良反应风险，联用时宜减量并监测。替扎尼定经 CYP1A2 代谢，司替戊醇类强 1A2 抑制可致低血压与镇静；胍法辛、哌唑嗪为 CYP3A 底物。",
+      "zh_tw": "CYP 抑制劑抑制 CYP 代謝，可升高降壓/交感抑制藥血藥濃度與不良反應風險，併用時宜減量並監測。替扎尼定經 CYP1A2 代謝，司替戊醇類強 1A2 抑制可致低血壓與鎮靜；胍法辛、哌唑嗪為 CYP3A 基質。",
+      "en": "Cyp inhibitors inhibit CYP metabolism and can raise hypotensive/sympatholytic agents exposure and adverse-effect risk; reduce dose and monitor when combined. Tizanidine is CYP1A2-metabolized, so stiripentol-type strong 1A2 inhibition can cause hypotension and sedation; guanfacine and prazosin are CYP3A substrates.",
+      "ja": "CYP 阻害薬は CYP 代謝を阻害し、降圧薬・交感神経抑制薬の血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。チザニジンは CYP1A2 代謝のため、スティリペントール等の強い 1A2 阻害で低血圧と鎮静が出得ます。グアンファシン・プラゾシンは CYP3A 基質です。",
+      "sources": [
+        "FDA Prescribing Information: Tizanidine (Zanaflex) — Hypotension & CYP1A2 Inhibitor Contraindication (DailyMed)",
+        "FDA Prescribing Information: Stiripentol (Diacomit) — CYP1A2/2C19/3A4 Inhibition (DailyMed)"
+      ],
+      "reviewed_at": "2027-01"
+    },
+    {
+      "a": "cyp_inhibitor",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "other",
+      "dose_weighted": false,
+      "zh_cn": "风险主要来自双硫仑：饮酒可诱发双硫仑样反应（面部潮红、恶心呕吐、心悸、低血压，严重者可致命），服药期间及停药后 14 天内严禁饮酒；其他 CYP 抑制剂与酒精主要为肝脏负担与镇静叠加。",
+      "zh_tw": "風險主要來自雙硫侖：飲酒可誘發雙硫侖樣反應（面部潮紅、噁心嘔吐、心悸、低血壓，嚴重者可致命），服藥期間及停藥後 14 天內嚴禁飲酒；其他 CYP 抑制劑與酒精主要為肝臟負擔與鎮靜疊加。",
+      "en": "Risk is driven by disulfiram: alcohol triggers a disulfiram reaction (flushing, nausea/vomiting, palpitations, hypotension, potentially fatal); no alcohol during therapy and for 14 days after stopping. Other CYP inhibitors with alcohol mainly add hepatic load and sedation.",
+      "ja": "リスクは主にジスルフィラムによるものです。飲酒でジスルフィラム反応（顔面紅潮・悪心嘔吐・動悸・低血圧、重症では致死的）を起こすため、服薬中と中止後14日間は禁酒が必要です。他の CYP 阻害薬とアルコールでは主に肝負荷と鎮静が重なります。",
+      "sources": [
+        "FDA Prescribing Information: Disulfiram (Antabuse) — Alcohol Reaction (DailyMed)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2027-01"
     }
   ]
 }

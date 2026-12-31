@@ -15,14 +15,26 @@
     ],
     "parameters": {
       "half_life": 5.7,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 29.3,
       "k_clear": 0.1216,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.03
     },
     "journal_group": "china_class1",
     "zh_name": "右哌甲酯/丝氨酸右哌甲酯",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 26.1,
+      "common": 39.2,
+      "strong": 52.3,
+      "danger": 78,
+      "scope": "daily",
+      "source": "FDA DailyMed SPL (Azstarys)",
+      "estimated": true,
+      "max_daily": 52.3
+    }
   },
   {
     "drug_id": "journal_remimazolam",
@@ -88,7 +100,7 @@
     ],
     "parameters": {
       "half_life": 10,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 4.4,
       "k_clear": 0.0693,
       "ka": 0.7119,
       "bioavailability": 0.75
@@ -369,9 +381,9 @@
     ],
     "parameters": {
       "half_life": 4,
-      "volume_of_distribution": 3.2,
+      "volume_of_distribution": 2.65,
       "k_clear": 0.1733,
-      "ka": 1.4,
+      "ka": 2.21,
       "bioavailability": 0.315
     },
     "duration_phases": {
@@ -401,7 +413,9 @@
       "甲磺酸赖氨酸安非他命",
       "甲磺酸賴氨酸安非他命",
       "二甲磺酸赖右苯丙胺",
-      "二甲磺酸賴右苯丙胺"
+      "二甲磺酸賴右苯丙胺",
+      "vyvanse",
+      "lisdexamfetamine dimesylate"
     ],
     "category": "Stimulant",
     "model_type": "one_compartment",
@@ -430,7 +444,9 @@
       "danger": 90,
       "source": "PsychonautWiki"
     },
-    "ddi_class": "stimulant"
+    "ddi_class": "stimulant",
+    "group_id": "lisdexamfetamine",
+    "is_parent": true
   },
   {
     "drug_id": "journal_cannabis",
@@ -438,7 +454,6 @@
     "zh_name": "大麻",
     "aliases": [
       "weed",
-      "thc",
       "marijuana",
       "dagga",
       "hash",
@@ -459,24 +474,24 @@
       }
     ],
     "parameters": {
-      "half_life": 2.955,
+      "half_life": 30.0,
       "volume_of_distribution": 10.0,
-      "k_clear": 0.2346,
+      "k_clear": 0.0231,
       "ka": 0.8016,
       "bioavailability": 0.12
     },
     "route_params": {
       "oral": {
-        "half_life": 2.955,
+        "half_life": 30.0,
         "ka": 0.8016,
         "bioavailability": 0.12,
-        "k_clear": 0.2346
+        "k_clear": 0.0231
       },
       "smoked": {
-        "half_life": 2.955,
+        "half_life": 30.0,
         "ka": 6.5903,
-        "bioavailability": 0.6,
-        "k_clear": 0.2346
+        "bioavailability": 0.25,
+        "k_clear": 0.0231
       }
     },
     "duration_phases": {
@@ -529,7 +544,9 @@
           "danger": 10
         }
       }
-    }
+    },
+    "molecular_weight": 314.46,
+    "group_id": "thc"
   },
   {
     "drug_id": "journal_dmt",
@@ -641,7 +658,8 @@
           "danger": 60
         }
       }
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_gbl",
@@ -934,11 +952,11 @@
       }
     ],
     "parameters": {
-      "half_life": 3.0,
+      "half_life": 2.7,
       "volume_of_distribution": 2.6,
-      "k_clear": 0.231,
-      "ka": 0.9902,
-      "bioavailability": 0.3
+      "k_clear": 0.2567,
+      "ka": 1.376,
+      "bioavailability": 0.22
     },
     "route_params": {
       "oral": {
@@ -997,7 +1015,8 @@
           "danger": 60
         }
       }
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_nitrous",
@@ -1061,7 +1080,10 @@
       "γ-羟基丁酸",
       "γ-羥基丁酸",
       "Gamma-羟基丁酸",
-      "Gamma-羥基丁酸"
+      "Gamma-羥基丁酸",
+      "oxybate",
+      "sodium oxybate",
+      "xyrem"
     ],
     "category": "Depressant",
     "model_type": "one_compartment",
@@ -1079,7 +1101,7 @@
       "volume_of_distribution": 0.4,
       "k_clear": 0.9242,
       "ka": 1.1,
-      "bioavailability": 0.27
+      "bioavailability": 0.88
     },
     "duration_phases": {
       "oral": {
@@ -1101,7 +1123,9 @@
       "strong": 2.5,
       "danger": 4,
       "source": "PsychonautWiki"
-    }
+    },
+    "group_id": "ghb",
+    "is_parent": true
   },
   {
     "drug_id": "journal_lsa",
@@ -1179,7 +1203,18 @@
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
     "zh_name": "麦角酰胺 (LSA)",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "seeds",
+      "light": 75,
+      "common": 175,
+      "strong": 325,
+      "danger": 400,
+      "scope": "single",
+      "source": "PsychonautWiki / TripSit (LSA, via package insert shard)",
+      "estimated": true,
+      "danger_single": 400
+    }
   },
   {
     "drug_id": "journal_mda",
@@ -1488,7 +1523,18 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 15,
+      "common": 25,
+      "strong": 35,
+      "danger": 40,
+      "scope": "single",
+      "source": "TripSit (peyote, via package insert shard)",
+      "estimated": true,
+      "danger_single": 40
+    }
   },
   {
     "drug_id": "journal_psilocybin_mushrooms",
@@ -1608,7 +1654,8 @@
       "strong": 25,
       "danger": 40,
       "source": "PsychonautWiki"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_secobarbital",
@@ -1724,7 +1771,7 @@
       "half_life": 3.5,
       "volume_of_distribution": 1,
       "k_clear": 0.198,
-      "ka": 18.3035,
+      "ka": 1.015,
       "bioavailability": 0.44
     },
     "duration_phases": {
@@ -1960,7 +2007,18 @@
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 75,
+      "danger": 150,
+      "scope": "daily",
+      "source": "FDA DailyMed SPL (diethylpropion)",
+      "estimated": true,
+      "max_daily": 75
+    }
   },
   {
     "drug_id": "journal_vyvanse",
@@ -1969,7 +2027,8 @@
       "lisdextroamfetamine",
       "lisdextroamphetamine",
       "lisdexamphetamine",
-      "lisdexamfetamine"
+      "lisdexamfetamine",
+      "二甲磺酸赖右苯丙胺"
     ],
     "category": "Stimulant",
     "model_type": "one_compartment",
@@ -1987,7 +2046,8 @@
       "volume_of_distribution": 3.5,
       "k_clear": 0.063,
       "ka": 0.55,
-      "bioavailability": 0.96
+      "bioavailability": 0.96,
+      "equivalence_factor": 0.578
     },
     "duration_phases": {
       "oral": {
@@ -2009,7 +2069,8 @@
       "strong": 60,
       "danger": 90,
       "source": "PsychonautWiki"
-    }
+    },
+    "group_id": "lisdexamfetamine"
   },
   {
     "drug_id": "journal_dexedrine",
@@ -2357,9 +2418,9 @@
     ],
     "parameters": {
       "half_life": 2.75,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 4.5,
       "k_clear": 0.2521,
-      "ka": 0.233,
+      "ka": 2.577,
       "bioavailability": 0.6
     },
     "duration_phases": {
@@ -2380,6 +2441,16 @@
       "strong": 150,
       "danger": 200,
       "source": "PsychonautWiki"
+    },
+    "active_metabolite": {
+      "name": "Morphine",
+      "zh_name": "吗啡",
+      "formation_frac": 0.075,
+      "half_life": 2.5,
+      "volume_of_distribution": 3.3,
+      "molecular_weight": 285.34,
+      "potency_ratio": 10.0,
+      "ddi_class": "opioid"
     }
   },
   {
@@ -2424,7 +2495,7 @@
       "insufflated": {
         "half_life": 1.254,
         "ka": 6.8669,
-        "bioavailability": 0.7,
+        "bioavailability": 0.5,
         "k_clear": 0.5529
       },
       "smoked": {
@@ -2676,7 +2747,7 @@
     ],
     "parameters": {
       "half_life": 3,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 2.6,
       "k_clear": 0.231,
       "ka": 0.6014,
       "bioavailability": 0.735
@@ -2771,7 +2842,8 @@
           "danger": 30
         }
       }
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_methadone",
@@ -2955,7 +3027,8 @@
         "half_life": 20.0,
         "ka": 1.2223,
         "bioavailability": 0.91,
-        "k_clear": 0.0347
+        "k_clear": 0.0347,
+        "half_life_apparent": true
       },
       "insufflated": {
         "half_life": 3.7,
@@ -3045,10 +3118,10 @@
     ],
     "parameters": {
       "half_life": 37,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 2.5,
       "k_clear": 0.0187,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 3.507,
+      "bioavailability": 0.3
     },
     "route_params": {
       "oral": {
@@ -3666,10 +3739,10 @@
       }
     ],
     "parameters": {
-      "half_life": 25,
+      "half_life": 58.5,
       "volume_of_distribution": 1,
-      "k_clear": 0.0277,
-      "ka": 17.1706,
+      "k_clear": 0.01185,
+      "ka": 1.255,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -3897,14 +3970,14 @@
   },
   {
     "drug_id": "journal_marinol",
-    "name": "Marinol",
+    "name": "Dronabinol",
     "zh_name": "屈大麻酚",
     "aliases": [
-      "dronabinol",
+      "marinol",
       "syndros",
-      "cesamet",
+      "thc",
+      "tetrahydrocannabinol",
       "δ9-thc",
-      "δ9--tetrahydrocannabinol",
       "delta9-tetrahydrocannabinol"
     ],
     "category": "Cannabinoid",
@@ -3940,7 +4013,9 @@
       "strong": 30,
       "danger": 62.5,
       "source": "TripSit"
-    }
+    },
+    "group_id": "thc",
+    "is_parent": true
   },
   {
     "drug_id": "journal_nicomorphine",
@@ -4078,7 +4153,19 @@
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 30,
+      "common": 65,
+      "strong": 150,
+      "danger": 300,
+      "scope": "single",
+      "source": "TripSit / FDA label (Darvon, withdrawn)",
+      "estimated": true,
+      "max_daily": 390,
+      "danger_single": 300
+    }
   },
   {
     "drug_id": "journal_coca",
@@ -4109,7 +4196,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_psilocybe_cubensis",
@@ -4137,7 +4225,19 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "ddi_class": "psychedelic",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 0.5,
+      "common": 2,
+      "strong": 3.5,
+      "danger": 5,
+      "scope": "single",
+      "source": "PsychonautWiki (Psilocybe cubensis)",
+      "estimated": true,
+      "danger_single": 5
+    }
   },
   {
     "drug_id": "journal_salvia_divinorum",
@@ -4161,7 +4261,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "ddi_class": "psychedelic"
   },
   {
     "drug_id": "journal_tetrahydrocannabinol",
@@ -4190,7 +4291,19 @@
       "bioavailability": 0.12
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "group_id": "thc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 10,
+      "strong": 25,
+      "danger": 50,
+      "scope": "single",
+      "source": "PsychonautWiki (THC, oral)",
+      "estimated": true,
+      "danger_single": 50
+    }
   },
   {
     "drug_id": "journal_acetyldihydrocodeine",
@@ -4383,7 +4496,18 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 8,
+      "scope": "daily",
+      "source": "FDA label (Motofen, historical)",
+      "estimated": true,
+      "max_daily": 8
+    }
   },
   {
     "drug_id": "journal_dihydroetorphine",
@@ -4442,7 +4566,18 @@
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 10,
+      "strong": 20,
+      "danger": 30,
+      "scope": "daily",
+      "source": "FDA DailyMed SPL (Lomotil)",
+      "estimated": true,
+      "max_daily": 20
+    }
   },
   {
     "drug_id": "journal_hydrocodone_ibuprofen",
@@ -4541,7 +4676,18 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 60,
+      "common": 80,
+      "strong": 100,
+      "danger": 150,
+      "scope": "single",
+      "source": "FDA label (Orlaam, withdrawn)",
+      "estimated": true,
+      "danger_single": 150
+    }
   },
   {
     "drug_id": "journal_nabilone",
@@ -4571,7 +4717,18 @@
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
     "zh_name": "大麻隆",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 9,
+      "scope": "daily",
+      "source": "UK EMC SmPC (nabilone)",
+      "estimated": true,
+      "max_daily": 6
+    }
   },
   {
     "drug_id": "journal_oxybate",
@@ -4579,7 +4736,10 @@
     "zh_name": "γ-羟基丁酸钠",
     "aliases": [
       "Γ-羟基丁酸钠",
-      "Γ-羥基丁酸鈉"
+      "Γ-羥基丁酸鈉",
+      "sodium oxybate",
+      "xyrem",
+      "ghb"
     ],
     "category": "Depressant",
     "model_type": "one_compartment",
@@ -4597,10 +4757,23 @@
       "volume_of_distribution": 0.4,
       "k_clear": 0.9242,
       "ka": 1.1,
-      "bioavailability": 0.27
+      "bioavailability": 0.88,
+      "equivalence_factor": 0.826
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "group_id": "ghb",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 2.25,
+      "common": 4.5,
+      "strong": 6.75,
+      "danger": 9,
+      "scope": "daily",
+      "source": "FDA DailyMed SPL (Xyrem sodium oxybate)",
+      "estimated": true,
+      "max_daily": 9
+    }
   },
   {
     "drug_id": "journal_pholcodine",
@@ -4636,7 +4809,18 @@
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 15,
+      "strong": 30,
+      "danger": 60,
+      "scope": "daily",
+      "source": "UK EMC SmPC (pholcodine linctus, withdrawn EU 2023)",
+      "estimated": true,
+      "max_daily": 60
+    }
   },
   {
     "drug_id": "journal_piritramide",
@@ -4729,7 +4913,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "ddi_class": "opioid"
   },
   {
     "drug_id": "journal_trimeperidine",

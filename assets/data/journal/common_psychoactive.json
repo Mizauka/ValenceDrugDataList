@@ -144,7 +144,8 @@
       "danger": 1000,
       "max_daily": 400,
       "source": "FDA Caffeine Guidance"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_nicotine",
@@ -236,7 +237,8 @@
       "danger": 8,
       "source": "FDA NRT Monograph"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_piracetam",
@@ -487,7 +489,8 @@
       "max_daily": 30,
       "source": "Clinical Nootropic Monograph"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_oxiracetam",
@@ -775,7 +778,8 @@
       "max_daily": 30,
       "source": "Clinical Nootropic Monograph"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_theobromine",
@@ -818,7 +822,8 @@
       "danger": 1500,
       "source": "Clinical Pharmacology Reference"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_kanna",
@@ -980,6 +985,7 @@
       "strong": 150,
       "danger": 350,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "ddi_class": "stimulant"
   }
 ]
