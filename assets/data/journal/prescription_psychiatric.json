@@ -97,7 +97,8 @@
       "danger": 100,
       "max_daily": 80,
       "source": "FDA DailyMed SPL (Lioresal)"
-    }
+    },
+    "is_parent": true
   },
   {
     "drug_id": "journal_mirtazapine",
@@ -181,7 +182,8 @@
       "danger": 25,
       "max_daily": 20,
       "source": "FDA DailyMed SPL (Haldol)"
-    }
+    },
+    "is_parent": true
   },
   {
     "drug_id": "journal_risperidone",
@@ -907,7 +909,7 @@
       "ka": 1.4,
       "bioavailability": 0.48
     },
-    "ddi_class": "ssri",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -986,7 +988,8 @@
       "max_daily": 30,
       "source": "FDA DailyMed SPL (Abilify)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "is_parent": true
   },
   {
     "drug_id": "journal_aripiprazole_lauroxil",
@@ -1096,7 +1099,7 @@
       "ka": 1.4,
       "bioavailability": 0.5
     },
-    "ddi_class": "ssri",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -1252,7 +1255,7 @@
       "ka": 1.4,
       "bioavailability": 0.45
     },
-    "ddi_class": "ssri",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -1297,7 +1300,7 @@
       "ka": 1.4,
       "bioavailability": 0.98
     },
-    "ddi_class": "mood_stabilizer_anticonvulsant",
+    "ddi_class": "lamotrigine",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -1392,7 +1395,7 @@
       "ka": 1.4,
       "bioavailability": 0.51
     },
-    "ddi_class": "ssri",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -1526,7 +1529,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "ssri",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -1724,7 +1727,8 @@
       "danger": 3600,
       "max_daily": 3600,
       "source": "FDA DailyMed SPL (Neurontin)"
-    }
+    },
+    "is_parent": true
   },
   {
     "drug_id": "journal_pregabalin",
@@ -2075,7 +2079,6 @@
         "total_h": 2.5
       }
     },
-    "ddi_class": "opioid",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -2345,7 +2348,8 @@
       "max_daily": 1998,
       "source": "FDA DailyMed SPL (Campral)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_acetophenazine",
@@ -2688,7 +2692,8 @@
     },
     "journal_group": "prescription",
     "zh_name": "溴哌利多",
-    "ddi_class": "antipsychotic"
+    "ddi_class": "antipsychotic",
+    "is_parent": true
   },
   {
     "drug_id": "journal_bromperidol_decanoate",
@@ -3324,7 +3329,7 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "ssri",
+    "ddi_class": "sedating_antidepressant",
     "journal_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
@@ -3794,7 +3799,8 @@
     },
     "journal_group": "prescription",
     "ddi_class": "antipsychotic",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "is_parent": true
   },
   {
     "drug_id": "journal_flupentixol_decanoate",
@@ -3852,7 +3858,8 @@
       "bioavailability": 0.03
     },
     "journal_group": "prescription",
-    "ddi_class": "antipsychotic"
+    "ddi_class": "antipsychotic",
+    "is_parent": true
   },
   {
     "drug_id": "journal_fluphenazine_decanoate",
@@ -3926,19 +3933,19 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intramuscular",
         "unit": "mg"
       }
     ],
     "parameters": {
-      "half_life": 20,
+      "half_life": 168.0,
       "volume_of_distribution": 10,
-      "k_clear": 0.0347,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "k_clear": 0.0041,
+      "ka": 0.02,
+      "bioavailability": 1.0
     },
     "journal_group": "prescription",
-    "zh_name": "五氟利多/氟司必林",
+    "zh_name": "氟司必林",
     "ddi_class": "antipsychotic"
   },
   {
@@ -5477,7 +5484,8 @@
       "max_daily": 64,
       "source": "FDA DailyMed SPL (Perphenazine)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "is_parent": true
   },
   {
     "drug_id": "journal_perphenazine_enantate",
@@ -5625,7 +5633,8 @@
       "max_daily": 600,
       "source": "FDA DailyMed SPL (Dilantin)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "is_parent": true
   },
   {
     "drug_id": "journal_pimavanserin",
@@ -5793,16 +5802,16 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intramuscular",
         "unit": "mg"
       }
     ],
     "parameters": {
-      "half_life": 20,
+      "half_life": 360.0,
       "volume_of_distribution": 10,
-      "k_clear": 0.0347,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "k_clear": 0.0019,
+      "ka": 0.01,
+      "bioavailability": 1.0
     },
     "journal_group": "prescription",
     "zh_name": "哌泊噻嗪",
@@ -7067,7 +7076,7 @@
       "ka": 1.4,
       "bioavailability": 0.95
     },
-    "ddi_class": "mood_stabilizer_anticonvulsant",
+    "ddi_class": "valproate",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {
@@ -7112,7 +7121,7 @@
       "ka": 1.4,
       "bioavailability": 0.95
     },
-    "ddi_class": "mood_stabilizer_anticonvulsant",
+    "ddi_class": "valproate",
     "journal_group": "prescription",
     "pd_mode": "occupancy",
     "dosage_tiers": {

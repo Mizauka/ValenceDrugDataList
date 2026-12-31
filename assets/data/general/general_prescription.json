@@ -30,7 +30,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_chlorzoxazone",
@@ -135,7 +136,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_reserpine",
@@ -588,15 +590,15 @@
     "model_type": "one_compartment",
     "depot_model": false,
     "molecular_weight": 1007.2,
-    "dose_unit": "mg",
+    "dose_unit": "IU",
     "routes": [
       {
         "route": "intravenous",
-        "unit": "mg"
+        "unit": "IU"
       },
       {
         "route": "intranasal",
-        "unit": "mg"
+        "unit": "IU"
       }
     ],
     "parameters": {
@@ -607,7 +609,8 @@
       "bioavailability": 1.0
     },
     "general_group": "prescription",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_pergolide",
@@ -1092,10 +1095,10 @@
     "route_params": {
       "intravenous": {
         "iv_bolus": 1,
-        "half_life": 16.25,
+        "half_life": 4.0,
         "ka": 60,
         "bioavailability": 1,
-        "k_clear": 0.0427
+        "k_clear": 0.1733
       }
     },
     "duration_phases": {
@@ -1114,7 +1117,8 @@
       "strong": 500,
       "danger": 750,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "is_parent": true
   },
   {
     "drug_id": "journal_viagra",
@@ -1162,7 +1166,8 @@
       "max_daily": 100,
       "source": "FDA DailyMed SPL (Viagra)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_cialis",
@@ -1206,7 +1211,8 @@
       "max_daily": 20,
       "source": "FDA DailyMed SPL (Cialis)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_trihexyphenidyl",
@@ -2013,7 +2019,8 @@
       "ka": 1.5,
       "bioavailability": 0.6
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_clemastine",
@@ -2298,7 +2305,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_diclofenac",
@@ -2340,7 +2348,8 @@
       "danger": 200,
       "max_daily": 150,
       "source": "FDA DailyMed SPL (Voltaren)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_dicyclomine",
@@ -2502,7 +2511,8 @@
       "strong": 120,
       "danger": 180,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_enflurane",
@@ -2514,7 +2524,6 @@
       "Enflurano",
       "Enfluranum",
       "Ethrane",
-      "Forane®",
       "恩氟醚"
     ],
     "category": "Depressant",
@@ -2525,7 +2534,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "inhaled",
         "unit": "mg"
       }
     ],
@@ -2533,8 +2542,8 @@
       "half_life": 6,
       "volume_of_distribution": 1.2,
       "k_clear": 0.1155,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 20.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "alcohol_ghb",
     "general_group": "prescription"
@@ -2968,7 +2977,8 @@
       "max_daily": 900,
       "source": "EMA EPAR (Raxone)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_isoflurane",
@@ -3150,7 +3160,8 @@
       "bioavailability": 0.75
     },
     "general_group": "prescription",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_liraglutide",
@@ -3189,7 +3200,8 @@
       "danger": 2.7,
       "max_daily": 1.8,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_lofexidine",
@@ -3858,7 +3870,8 @@
       "strong": 240,
       "danger": 360,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_orphenadrine",
@@ -4479,7 +4492,8 @@
       "strong": 1,
       "danger": 1.5,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_ropinirol",
@@ -4587,7 +4601,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "opioid",
     "general_group": "prescription"
   },
   {
@@ -4660,7 +4673,8 @@
       "danger": 160,
       "max_daily": 80,
       "source": "FDA DailyMed SPL (Vyndamax)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_tamoxifen",
@@ -4777,7 +4791,8 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_tetrahydropalmatine",
@@ -5029,7 +5044,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "opioid",
     "general_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",

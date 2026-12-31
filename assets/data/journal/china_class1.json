@@ -473,10 +473,10 @@
         "k_clear": 0.2346
       },
       "smoked": {
-        "half_life": 1.818,
+        "half_life": 2.955,
         "ka": 6.5903,
         "bioavailability": 0.6,
-        "k_clear": 0.3812
+        "k_clear": 0.2346
       }
     },
     "duration_phases": {
@@ -1833,10 +1833,10 @@
         "k_clear": 0.3765
       },
       "intramuscular": {
-        "half_life": 0.511,
+        "half_life": 1.841,
         "ka": 45.1892,
         "bioavailability": 0.95,
-        "k_clear": 1.3555
+        "k_clear": 0.3765
       }
     },
     "duration_phases": {
@@ -2134,20 +2134,20 @@
       "volume_of_distribution": 3.5,
       "k_clear": 0.0693,
       "ka": 1.1,
-      "bioavailability": 0.75
+      "bioavailability": 0.9
     },
     "route_params": {
       "oral": {
         "half_life": 10.0,
-        "ka": 1.4,
-        "bioavailability": 0.75,
+        "ka": 1.1,
+        "bioavailability": 0.9,
         "k_clear": 0.0693
       },
       "insufflated": {
-        "half_life": 0.716,
+        "half_life": 10.0,
         "ka": 5,
         "bioavailability": 0.7,
-        "k_clear": 0.9682
+        "k_clear": 0.0693
       }
     },
     "duration_phases": {
@@ -2428,10 +2428,10 @@
         "k_clear": 0.5529
       },
       "smoked": {
-        "half_life": 0.341,
+        "half_life": 1.254,
         "ka": 10.7095,
         "bioavailability": 0.525,
-        "k_clear": 2.0332
+        "k_clear": 0.5529
       },
       "intravenous": {
         "iv_bolus": 1,
@@ -3272,10 +3272,10 @@
         "k_clear": 0.2542
       },
       "smoked": {
-        "half_life": 0.307,
+        "half_life": 2.727,
         "ka": 15,
         "bioavailability": 0.6,
-        "k_clear": 2.2591
+        "k_clear": 0.2542
       }
     },
     "duration_phases": {
@@ -3633,10 +3633,10 @@
         "k_clear": 0.1733
       },
       "smoked": {
-        "half_life": 1.5,
+        "half_life": 4,
         "ka": 15,
         "bioavailability": 0.6,
-        "k_clear": 0.4621
+        "k_clear": 0.1733
       }
     },
     "ddi_class": "opioid",
@@ -4729,7 +4729,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "opioid",
     "journal_group": "china_class1"
   },
   {

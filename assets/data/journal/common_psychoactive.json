@@ -283,7 +283,8 @@
       "danger": 12,
       "max_daily": 4.8,
       "source": "UK EMC SmPC (Nootropil)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_aniracetam",
@@ -323,7 +324,8 @@
       "max_daily": 1500,
       "source": "European SmPC (Draganon)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_kava",
@@ -458,10 +460,10 @@
         "k_clear": 0.8472
       },
       "insufflated": {
-        "half_life": 2.273,
+        "half_life": 0.818,
         "ka": 2.2023,
         "bioavailability": 0.7,
-        "k_clear": 0.305
+        "k_clear": 0.8472
       }
     },
     "duration_phases": {
@@ -615,7 +617,8 @@
       "max_daily": 1200,
       "source": "European SmPC (Pramistar)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_theacrine",
@@ -655,10 +658,10 @@
         "k_clear": 0.4236
       },
       "insufflated": {
-        "half_life": 0.409,
+        "half_life": 1.636,
         "ka": 6.0571,
         "bioavailability": 0.7,
-        "k_clear": 1.6944
+        "k_clear": 0.4236
       }
     },
     "duration_phases": {
@@ -853,16 +856,16 @@
         "k_clear": 0.753
       },
       "insufflated": {
-        "half_life": 0.358,
+        "half_life": 0.92,
         "ka": 21.0095,
         "bioavailability": 0.7,
-        "k_clear": 1.9364
+        "k_clear": 0.753
       },
       "vaporized": {
-        "half_life": 0.409,
+        "half_life": 0.92,
         "ka": 15,
         "bioavailability": 0.65,
-        "k_clear": 1.6944
+        "k_clear": 0.753
       }
     },
     "duration_phases": {

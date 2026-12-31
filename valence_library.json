@@ -59,7 +59,7 @@
       "path": "assets/data/journal/common_psychoactive.json",
       "kind": "journal_common",
       "journal_group": "common",
-      "default_enabled": true
+      "default_enabled": false
     },
     {
       "id": "journal_prescription",
@@ -73,7 +73,7 @@
       "path": "assets/data/journal/prescription_psychiatric.json",
       "kind": "journal_prescription",
       "journal_group": "prescription",
-      "default_enabled": true
+      "default_enabled": false
     },
     {
       "id": "journal_china_class2",
@@ -87,7 +87,7 @@
       "path": "assets/data/journal/china_class2.json",
       "kind": "journal_class2",
       "journal_group": "china_class2",
-      "default_enabled": true
+      "default_enabled": false
     },
     {
       "id": "journal_china_class1",

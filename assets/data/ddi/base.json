@@ -8,7 +8,7 @@
       "zh_tw": "HRT / 內分泌激素",
       "en": "HRT / Endocrine",
       "ja": "HRT / 内分泌ホルモン",
-      "examples": "雌二醇 · 睾酮 · 醋酸环丙孕酮 · 螺内酯"
+      "examples": "睾酮 · 醋酸环丙孕酮 · 螺内酯 · 黄体酮"
     },
     {
       "id": "alcohol",
@@ -36,19 +36,19 @@
     },
     {
       "id": "ssri",
-      "zh_cn": "SSRI / SNRI 抗抑郁药",
-      "zh_tw": "SSRI / SNRI 抗抑鬱藥",
-      "en": "SSRIs / SNRIs",
-      "ja": "SSRI / SNRI 抗うつ薬",
-      "examples": "氟西汀 · 舍曲林 · 艾司西酞普兰 · 文拉法辛"
+      "zh_cn": "SSRI / SNRI / 血清素能抗抑郁药",
+      "zh_tw": "SSRI / SNRI / 血清素能抗憂鬱藥",
+      "en": "SSRIs / SNRIs / Serotonergic Antidepressants",
+      "ja": "SSRI / SNRI / セロトニン系抗うつ薬",
+      "examples": "氟西汀 · 舍曲林 · 艾司西酞普兰 · 文拉法辛 · 伏硫西汀"
     },
     {
       "id": "sedating_antidepressant",
-      "zh_cn": "镇静性抗抑郁药 (SARI / NaSSA)",
-      "zh_tw": "鎮靜性抗抑鬱藥 (SARI / NaSSA)",
-      "en": "Sedating Antidepressants (SARI / NaSSA)",
-      "ja": "鎮静系抗うつ薬 (SARI / NaSSA)",
-      "examples": "曲唑酮 · 米氮平 · 奈法唑酮 · 米安色林"
+      "zh_cn": "镇静性 / 三环类抗抑郁药 (SARI / NaSSA / TCA)",
+      "zh_tw": "鎮靜性 / 三環類抗憂鬱藥 (SARI / NaSSA / TCA)",
+      "en": "Sedating / Tricyclic Antidepressants (SARI / NaSSA / TCA)",
+      "ja": "鎮静系 / 三環系抗うつ薬 (SARI / NaSSA / TCA)",
+      "examples": "曲唑酮 · 米氮平 · 阿米替林 · 氯米帕明 · 去甲替林"
     },
     {
       "id": "maoi",
@@ -80,7 +80,7 @@
       "zh_tw": "抗癲癇 / 心境穩定劑",
       "en": "Anticonvulsants / Mood Stabilizers",
       "ja": "抗てんかん薬 / 気分安定薬",
-      "examples": "丙戊酸钠 · 拉莫三嗪 · 卡马西平 · 奥卡西平 · 托吡酯"
+      "examples": "卡马西平 · 奥卡西平 · 托吡酯 · 苯妥英"
     },
     {
       "id": "gabapentinoid",
@@ -105,6 +105,30 @@
       "en": "Antipsychotics",
       "ja": "抗精神病薬",
       "examples": "利培酮 · 奥氮平 · 喹硫平 · 阿立哌唑 · 氯氮平 · 氟哌啶醇"
+    },
+    {
+      "id": "estrogen",
+      "zh_cn": "雌激素",
+      "zh_tw": "雌激素",
+      "en": "Estrogens",
+      "ja": "エストロゲン",
+      "examples": "雌二醇 · 戊酸雌二醇 · 苯甲酸雌二醇"
+    },
+    {
+      "id": "lamotrigine",
+      "zh_cn": "拉莫三嗪",
+      "zh_tw": "拉莫三嗪",
+      "en": "Lamotrigine",
+      "ja": "ラモトリギン",
+      "examples": "拉莫三嗪"
+    },
+    {
+      "id": "valproate",
+      "zh_cn": "丙戊酸类",
+      "zh_tw": "丙戊酸類",
+      "en": "Valproate",
+      "ja": "バルプロ酸系",
+      "examples": "丙戊酸 · 丙戊酰胺"
     }
   ],
   "interactions": [
@@ -731,39 +755,6 @@
       "reviewed_at": "2026-12"
     },
     {
-      "a": "hrt_endocrine",
-      "b": "mood_stabilizer_anticonvulsant",
-      "severity": "unsafe",
-      "mechanism": "cyp_metabolic",
-      "dose_weighted": false,
-      "zh_cn": "显著药代动力学相互作用：雌激素可诱导 UGT1A4 代谢，使拉莫三嗪血药浓度下降约 50%（诱发发作或情绪失稳，停用雌激素时则可能反跳毒性）；卡马西平/苯妥英等酶诱导剂也会显著降低雌二醇与孕激素血药浓度。",
-      "zh_tw": "顯著藥代動力學交互作用：雌激素可誘導 UGT1A4 代謝，使拉莫三嗪血藥濃度下降約 50%（誘發發作或情緒失穩，停用雌激素時則可能反跳毒性）；卡馬西平／苯妥英等酶誘導劑也會顯著降低雌二醇與孕激素血藥濃度。",
-      "en": "Major PK interaction: estrogens induce UGT1A4 glucuronidation and can halve lamotrigine serum concentrations (risking seizure/mood relapse, or rebound toxicity when paused); enzyme-inducing anticonvulsants (carbamazepine, phenytoin) markedly lower estradiol and progestogen levels.",
-      "ja": "重要な薬物動態相互作用：エストロゲンは UGT1A4 を誘導しラモトリギン血中濃度を約 50% 低下させます（中止時は反跳毒性の恐れ）。またカルバマゼピンやフェニトインはエストラジオール・黄体ホルモンの血中濃度を著しく低下させます。",
-      "sources": [
-        "FDA Prescribing Information: Lamictal (Lamotrigine) — Estrogen-Containing Products",
-        "Sabers et al., Neurology 2003 (Lamotrigine Plasma Levels Reduced by Oral Contraceptives)",
-        "Endocrine Society Clinical Practice Guideline (2017)"
-      ],
-      "reviewed_at": "2026-12"
-    },
-    {
-      "a": "mood_stabilizer_anticonvulsant",
-      "b": "mood_stabilizer_anticonvulsant",
-      "severity": "unsafe",
-      "mechanism": "cyp_metabolic",
-      "dose_weighted": false,
-      "zh_cn": "类内强代谢相互作用：丙戊酸抑制 UGT1A4，可使拉莫三嗪半衰期与暴露量翻倍并显著升高史蒂文斯-约翰逊综合征（SJS/TEN）严重皮疹风险（必须采用减半滴定方案）；卡马西平/苯妥英则强诱导拉莫三嗪与丙戊酸清除。",
-      "zh_tw": "類內強代謝交互作用：丙戊酸抑制 UGT1A4，可使拉莫三嗪半衰期與暴露量翻倍並顯著升高史蒂文斯-約翰遜症候群（SJS/TEN）嚴重皮疹風險（必須採用減半滴定方案）；卡馬西平／苯妥英則強誘導拉莫三嗪與丙戊酸清除。",
-      "en": "Critical intra-class PK interaction: valproate inhibits UGT1A4 and roughly doubles lamotrigine half-life/exposure, sharply elevating Stevens-Johnson syndrome (SJS/TEN) rash risk (halved titration schedule mandatory); carbamazepine/phenytoin strongly induce lamotrigine and valproate clearance.",
-      "ja": "同クラス内の重大な薬物動態相互作用：バルプロ酸は UGT1A4 を阻害しラモトリギン血中濃度を約 2 倍に上昇させ、SJS/TEN 等の重篤な皮膚障害リスクを高めます（減量漸増が必須）。カルバマゼピンやフェニトインは逆に代謝を強く誘導します。",
-      "sources": [
-        "FDA Boxed Warning: Lamictal (Lamotrigine) — Serious Skin Rashes with Valproate",
-        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
-      ],
-      "reviewed_at": "2026-12"
-    },
-    {
       "a": "ssri",
       "b": "lithium",
       "severity": "caution",
@@ -808,6 +799,321 @@
       "sources": [
         "FDA Drug Safety Communication: Celexa (Citalopram) QT Prolongation (2012)",
         "CredibleMeds QTdrugs List",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "estrogen",
+      "b": "lamotrigine",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "显著药代动力学相互作用：雌激素可诱导 UGT1A4 代谢，使拉莫三嗪血药浓度下降约 50%（诱发发作或情绪失稳，停用雌激素时则可能反跳毒性），联用及停用时均需监测拉莫三嗪血药浓度并调整剂量。",
+      "zh_tw": "顯著藥代動力學交互作用：雌激素可誘導 UGT1A4 代謝，使拉莫三嗪血藥濃度下降約 50%（誘發發作或情緒失穩，停用雌激素時則可能反跳毒性），聯用及停用時均需監測拉莫三嗪血藥濃度並調整劑量。",
+      "en": "Major PK interaction: estrogens induce UGT1A4 glucuronidation and can halve lamotrigine serum concentrations (risking seizure/mood relapse, or rebound toxicity when estrogen is paused); monitor lamotrigine levels and adjust dose when starting or stopping estrogen.",
+      "ja": "重要な薬物動態相互作用：エストロゲンは UGT1A4 を誘導しラモトリギン血中濃度を約 50% 低下させます（発作・気分の再燃や、中止時の反跳毒性の恐れ）。開始・中止時は血中濃度を監視し用量を調整してください。",
+      "sources": [
+        "FDA Prescribing Information: Lamictal (Lamotrigine) — Estrogen-Containing Products",
+        "Sabers et al., Neurology 2003 (Lamotrigine Plasma Levels Reduced by Oral Contraceptives)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "lamotrigine",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "强代谢相互作用：丙戊酸抑制 UGT1A4，可使拉莫三嗪半衰期与暴露量翻倍并显著升高史蒂文斯-约翰逊综合征（SJS/TEN）严重皮疹风险，联用时必须采用减半的拉莫三嗪滴定方案。",
+      "zh_tw": "強代謝交互作用：丙戊酸抑制 UGT1A4，可使拉莫三嗪半衰期與暴露量翻倍並顯著升高史蒂文斯-約翰遜症候群（SJS/TEN）嚴重皮疹風險，聯用時必須採用減半的拉莫三嗪滴定方案。",
+      "en": "Critical PK interaction: valproate inhibits UGT1A4 and roughly doubles lamotrigine half-life/exposure, sharply elevating Stevens-Johnson syndrome (SJS/TEN) rash risk; the halved lamotrigine titration schedule is mandatory when combined.",
+      "ja": "重大な薬物動態相互作用：バルプロ酸は UGT1A4 を阻害しラモトリギン血中濃度を約 2 倍に上昇させ、SJS/TEN 等の重篤な皮膚障害リスクを高めます。併用時はラモトリギンの減量漸増が必須です。",
+      "sources": [
+        "FDA Boxed Warning: Lamictal (Lamotrigine) — Serious Skin Rashes with Valproate",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "estrogen",
+      "b": "alcohol",
+      "severity": "caution",
+      "mechanism": "metabolic_hepatic",
+      "dose_weighted": false,
+      "zh_cn": "长期或过量饮酒增加口服雌激素/抗雄药物的肝脏首过代谢负担。",
+      "zh_tw": "長期或過量飲酒增加口服雌激素/抗雄藥物的肝臟首過代謝負擔。",
+      "en": "Heavy alcohol increases hepatic workload alongside oral estrogens or antiandrogens.",
+      "ja": "過度または慢性的な飲酒は経口エストロゲンや抗アンドロゲン薬の肝臓への負担を増加させます。",
+      "sources": [
+        "Endocrine Society Clinical Practice Guideline (Gender-Affirming Hormone Therapy)",
+        "FDA Estradiol / Antiandrogen Hepatic Precautions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "estrogen",
+      "b": "caffeine",
+      "severity": "lowRisk",
+      "mechanism": "metabolic_hepatic",
+      "dose_weighted": false,
+      "zh_cn": "雌激素可轻度抑制 CYP1A2 代谢，可能略微延长咖啡因在体内的停留时间。",
+      "zh_tw": "雌激素可輕度抑制 CYP1A2 代謝，可能略微延長咖啡因在體內的停留時間。",
+      "en": "Estrogens mildly inhibit CYP1A2 and may slightly prolong caffeine clearance.",
+      "ja": "エストロゲンは CYP1A2 代謝を軽度に抑制し、カフェインの体内滞在時間をやや延ばすことがあります。",
+      "sources": [
+        "Stockley's Drug Interactions (Estrogens & CYP1A2 Substrates)",
+        "EMA SmPC: Estradiol Pharmacokinetic Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "饮酒会加重拉莫三嗪的中枢镇静与头晕，并可能诱发情绪或发作波动。",
+      "zh_tw": "飲酒會加重拉莫三嗪的中樞鎮靜與頭暈，並可能誘發情緒或發作波動。",
+      "en": "Alcohol intensifies sedation and dizziness with lamotrigine and can destabilize mood or seizure control.",
+      "ja": "飲酒はラモトリギンの鎮静やめまいを増やし、気分や発作の安定性を損ねる恐れがあります。",
+      "sources": [
+        "FDA Prescribing Information: Lamictal (Lamotrigine)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "与强中枢抑制剂联用可明显加重嗜睡、共济失调与呼吸抑制风险。",
+      "zh_tw": "與強中樞抑制劑聯用可明顯加重嗜睡、共濟失調與呼吸抑制風險。",
+      "en": "Potent depressants substantially heighten sedation, ataxia, and respiratory depression with anticonvulsants.",
+      "ja": "強い中枢抑制薬との併用で眠気・運動失調・呼吸抑制のリスクが大きく増します。",
+      "sources": [
+        "FDA Prescribing Information: CNS Depressant Precautions",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "拉莫三嗪与抗精神病药合用多可耐受；留意叠加嗜睡、头晕与皮疹，调量期间监测情绪与发作控制。",
+      "zh_tw": "拉莫三嗪與抗精神病藥合用多可耐受；留意疊加嗜睡、頭暈與皮疹，調量期間監測情緒與發作控制。",
+      "en": "Lamotrigine with antipsychotics is usually well tolerated; watch for additive drowsiness, dizziness, and rash, and monitor mood/seizure control during titration.",
+      "ja": "ラモトリギンと抗精神病薬の併用は概ね忍容良好です。眠気・めまい・発疹に留意し、用量調整中は気分と発作の安定性を監視してください。",
+      "sources": [
+        "FDA Prescribing Information: Lamictal (Lamotrigine)",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "benzodiazepine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "常规处方剂量下可能轻度叠加嗜睡或头晕，请注意起夜安全与避免饮酒；切勿擅自停用处方药。",
+      "zh_tw": "常規處方劑量下可能輕度疊加嗜睡或頭暈，請注意起夜安全與避免飲酒；切勿擅自停用處方藥。",
+      "en": "Mild additive drowsiness or dizziness at prescribed doses; avoid alcohol and do not stop prescribed doses abruptly.",
+      "ja": "処方用量では軽度の眠気やめまいが重なることがあります。飲酒を避け、自己判断で中止しないでください。",
+      "sources": [
+        "FDA Prescribing Information: Valproate & Benzodiazepines",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "常规处方剂量下多可耐受，主要留意轻度嗜睡或体位性低血压；避免叠加酒精。",
+      "zh_tw": "常規處方劑量下多可耐受，主要留意輕度嗜睡或體位性低血壓；避免疊加酒精。",
+      "en": "Usually well tolerated at prescribed doses; watch for mild drowsiness or orthostatic dizziness and avoid alcohol.",
+      "ja": "通常用量では概ね忍容良好ですが、軽度の眠気や立ちくらみに留意し飲酒を避けてください。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Valproate",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能轻度叠加头晕、困倦与步态不稳，调量期间留意体感变化。",
+      "zh_tw": "可能輕度疊加頭暈、睏倦與步態不穩，調量期間留意體感變化。",
+      "en": "May mildly compound dizziness, drowsiness, or unsteadiness during titration.",
+      "ja": "めまいや眠気・ふらつきが軽度に重なることがあるため、用量調整中は体調変化に留意してください。",
+      "sources": [
+        "Stockley's Drug Interactions (Anticonvulsants & Gabapentinoids)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能叠加嗜睡与注意力下降，避免高剂量同服或驾车。",
+      "zh_tw": "可能疊加嗜睡與注意力下降，避免高劑量同服或駕車。",
+      "en": "Additive drowsiness and reduced alertness; avoid driving if sedated.",
+      "ja": "眠気や注意力の低下が重なることがあるため、眠気がある時の運転は避けてください。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "lithium",
+      "severity": "caution",
+      "mechanism": "lithium_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "锂盐与拉莫三嗪合用为常见双相维持方案，通常耐受较好；定期复查血锂、肾功与甲状腺功能，留意震颤加重。",
+      "zh_tw": "鋰鹽與拉莫三嗪合用為常見雙相維持方案，通常耐受較好；定期複查血鋰、腎功與甲狀腺功能，留意震顫加重。",
+      "en": "Lithium plus lamotrigine is a common bipolar maintenance combination and is usually well tolerated; monitor serum lithium, renal and thyroid function, and worsening tremor.",
+      "ja": "リチウムとラモトリギンの併用は双極性障害の維持療法で一般的で、概ね忍容良好です。血中リチウム・腎機能・甲状腺機能を定期的に確認し、振戦の増悪に留意してください。",
+      "sources": [
+        "CANMAT / ISBD Bipolar Disorder Guidelines (2018)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "alcohol",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "饮酒会加重丙戊酸/抗癫痫药的中枢镇静与肝脏代谢负担，并可能诱发情绪或发作波动。",
+      "zh_tw": "飲酒會加重丙戊酸／抗癲癇藥的中樞鎮靜與肝臟代謝負擔，並可能誘發情緒或發作波動。",
+      "en": "Alcohol intensifies sedation and hepatic load with valproate/anticonvulsants and can destabilize mood or seizure control.",
+      "ja": "飲酒はバルプロ酸や抗てんかん薬の鎮静・肝負荷を増やし、気分や発作の安定性を損ねる恐れがあります。",
+      "sources": [
+        "FDA Prescribing Information: Valproate / Carbamazepine / Lamotrigine",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "alcohol_ghb",
+      "severity": "unsafe",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "与强中枢抑制剂联用可明显加重嗜睡、共济失调与呼吸抑制风险。",
+      "zh_tw": "與強中樞抑制劑聯用可明顯加重嗜睡、共濟失調與呼吸抑制風險。",
+      "en": "Potent depressants substantially heighten sedation, ataxia, and respiratory depression with anticonvulsants.",
+      "ja": "強い中枢抑制薬との併用で眠気・運動失調・呼吸抑制のリスクが大きく増します。",
+      "sources": [
+        "FDA Prescribing Information: CNS Depressant Precautions",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": true,
+      "zh_cn": "丙戊酸与非典型抗精神病药联用为常见双相方案，需定期监测血药浓度、肝功、血小板与镇静程度；注意丙戊酸可升高氯氮平暴露。",
+      "zh_tw": "丙戊酸與非典型抗精神病藥聯用為常見雙相方案，需定期監測血藥濃度、肝功、血小板與鎮靜程度；注意丙戊酸可升高氯氮平暴露。",
+      "en": "Valproate with atypical antipsychotics is a common bipolar regimen; monitor drug levels, liver function, platelets, and sedation, and note valproate can raise clozapine exposure.",
+      "ja": "バルプロ酸と非定型抗精神病薬の併用は双極性障害で一般的です。血中濃度・肝機能・血小板・鎮静を定期的に監視し、クロザピン濃度上昇にも注意してください。",
+      "sources": [
+        "CANMAT / ISBD Bipolar Disorder Guidelines (2018)",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "benzodiazepine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "常规处方剂量下可能轻度叠加嗜睡或头晕，请注意起夜安全与避免饮酒；切勿擅自停用处方药。",
+      "zh_tw": "常規處方劑量下可能輕度疊加嗜睡或頭暈，請注意起夜安全與避免飲酒；切勿擅自停用處方藥。",
+      "en": "Mild additive drowsiness or dizziness at prescribed doses; avoid alcohol and do not stop prescribed doses abruptly.",
+      "ja": "処方用量では軽度の眠気やめまいが重なることがあります。飲酒を避け、自己判断で中止しないでください。",
+      "sources": [
+        "FDA Prescribing Information: Valproate & Benzodiazepines",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "常规处方剂量下多可耐受，主要留意轻度嗜睡或体位性低血压；避免叠加酒精。",
+      "zh_tw": "常規處方劑量下多可耐受，主要留意輕度嗜睡或體位性低血壓；避免疊加酒精。",
+      "en": "Usually well tolerated at prescribed doses; watch for mild drowsiness or orthostatic dizziness and avoid alcohol.",
+      "ja": "通常用量では概ね忍容良好ですが、軽度の眠気や立ちくらみに留意し飲酒を避けてください。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Valproate",
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "gabapentinoid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能轻度叠加头晕、困倦与步态不稳，调量期间留意体感变化。",
+      "zh_tw": "可能輕度疊加頭暈、睏倦與步態不穩，調量期間留意體感變化。",
+      "en": "May mildly compound dizziness, drowsiness, or unsteadiness during titration.",
+      "ja": "めまいや眠気・ふらつきが軽度に重なることがあるため、用量調整中は体調変化に留意してください。",
+      "sources": [
+        "Stockley's Drug Interactions (Anticonvulsants & Gabapentinoids)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "sedating_antihistamine",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能叠加嗜睡与注意力下降，避免高剂量同服或驾车。",
+      "zh_tw": "可能疊加嗜睡與注意力下降，避免高劑量同服或駕車。",
+      "en": "Additive drowsiness and reduced alertness; avoid driving if sedated.",
+      "ja": "眠気や注意力の低下が重なることがあるため、眠気がある時の運転は避けてください。",
+      "sources": [
+        "Stockley's Drug Interactions"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "lithium",
+      "severity": "caution",
+      "mechanism": "lithium_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "锂盐与丙戊酸合用为常见双相方案，通常耐受较好；定期复查血锂与丙戊酸浓度、肝功与血小板，留意震颤与镇静叠加。",
+      "zh_tw": "鋰鹽與丙戊酸合用為常見雙相方案，通常耐受較好；定期複查血鋰與丙戊酸濃度、肝功與血小板，留意震顫與鎮靜疊加。",
+      "en": "Lithium plus valproate is a common bipolar combination and is usually well tolerated; monitor lithium/valproate levels, liver function, and platelets, and watch additive tremor and sedation.",
+      "ja": "リチウムとバルプロ酸の併用は双極性障害で一般的で、概ね忍容良好です。両薬の血中濃度・肝機能・血小板を監視し、振戦や鎮静の重なりに留意してください。",
+      "sources": [
+        "CANMAT / ISBD Bipolar Disorder Guidelines (2018)",
         "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
       ],
       "reviewed_at": "2026-12"

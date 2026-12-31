@@ -40,6 +40,25 @@ Research chemicals (RCs) and experimental designer substances are excluded. This
   - `assets/data/ddi/journal.json`
 - **Package Inserts**: `assets/data/inserts/*.json`
 
+## DDI class assignment semantics
+
+Each drug carries at most one `ddi_class`. Three states are distinguished:
+
+- `ddi_class: "<class>"` — assigned to that interaction class.
+- `ddi_class_status: "none_confirmed"` (and no `ddi_class`) — manually reviewed
+  and confirmed to belong to **none of the classes defined in this library**.
+  This does not mean the drug has no interactions at all.
+- Neither field — **not yet reviewed**; absence must never be read as
+  "confirmed no class".
+
+Estrogens, lamotrigine, and valproate have dedicated classes (`estrogen`,
+`lamotrigine`, `valproate`) split out of `hrt_endocrine` /
+`mood_stabilizer_anticonvulsant`, so the estrogen–lamotrigine and
+valproate–lamotrigine warnings fire only for those specific pairs instead of
+any HRT × anticonvulsant or anticonvulsant × anticonvulsant combination. The
+split-out classes carry copies of the parent classes' other rules to preserve
+coverage.
+
 ## Licensing & Attribution
 
 - **Package code (`lib/`, `test/`)**: licensed under the **MIT License** — see [`LICENSE`](LICENSE).
