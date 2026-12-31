@@ -111,6 +111,15 @@ void main() {
             reason: 'Unknown ddi_class "$cls" on $id in $relPath',
           );
         }
+        for (final secondary
+            in (m['secondary_ddi_classes'] as List<dynamic>? ?? const [])) {
+          expect(
+            classIds.contains(secondary.toString()),
+            isTrue,
+            reason:
+                'Unknown secondary_ddi_classes "$secondary" on $id in $relPath',
+          );
+        }
         if (cls == 'alcohol') {
           alcoholClassDrugIds.add(id);
         }
@@ -710,14 +719,17 @@ void main() {
     // #20 Misclassified ddi_class entries cleared or reassigned
     for (final cleared in [
       'journal_benzocaine',
-      'journal_efavirenz',
       'journal_oxytocin',
       'journal_orlistat',
-      'journal_naloxone',
       'journal_biotin',
     ]) {
       expect(byId[cleared]!['ddi_class'], isNull, reason: '$cleared should not have wrong ddi_class');
     }
+    // Efavirenz is a strong enzyme inducer (primary class, not secondary-only);
+    // naloxone is an opioid antagonist, never an opioid agonist class member.
+    expect(byId['journal_efavirenz']!['ddi_class'],
+        'enzyme_inducing_anticonvulsant');
+    expect(byId['journal_naloxone']!['ddi_class'], 'opioid_antagonist');
     expect(byId['journal_reserpine']!['ddi_class'], 'hypotensive_agent');
     expect(byId['journal_tizanidine']!['ddi_class'], 'hypotensive_agent');
     expect(byId['journal_mefloquine']!['ddi_class'], 'qt_prolonging');
@@ -824,9 +836,10 @@ void main() {
     expect(countClass('estrogen'), 6);
     expect(countClass('lamotrigine'), 1);
     expect(countClass('valproate'), 2);
-    expect(countClass('hrt_endocrine'), 14);
+    expect(countClass('hrt_endocrine'), 13);
     expect(countClass('mood_stabilizer_anticonvulsant'), 11);
-    expect(countClass('enzyme_inducing_anticonvulsant'), 15);
+    expect(countClass('enzyme_inducing_anticonvulsant'), 10);
+    expect(countClass('enzyme_inducer_moderate'), 6);
     expect(byId['hrt_t']!['ddi_class'], 'hrt_endocrine');
     expect(byId['journal_valpromide']!['ddi_class'], 'valproate');
 
@@ -861,12 +874,13 @@ void main() {
       }
     }
     expect(noneConfirmed, greaterThanOrEqualTo(30));
-    // Round-2 review classified every entry: the only entry with neither
-    // ddi_class nor none_confirmed is efavirenz, which is secondary-class-only.
-    expect(unreviewed, equals(1),
-        reason: 'only secondary-class-only efavirenz may lack a primary class');
-    expect(byId['journal_efavirenz']!['secondary_ddi_classes'],
-        contains('enzyme_inducing_anticonvulsant'));
+    // Round-4 review classified every entry: no entry lacks both a primary
+    // ddi_class and none_confirmed (efavirenz now carries the strong
+    // enzyme-inducer class as its primary class).
+    expect(unreviewed, equals(0),
+        reason: 'every entry must have a primary class or none_confirmed');
+    expect(byId['journal_efavirenz']!['ddi_class'],
+        'enzyme_inducing_anticonvulsant');
     expect(byId['journal_aspirin']!['ddi_class_status'], 'none_confirmed');
     expect(byId['journal_oxytocin']!['ddi_class_status'], 'none_confirmed');
   });
@@ -960,7 +974,7 @@ void main() {
     // Class id enzyme_inducing_anticonvulsant is a retained legacy name.
     expect(byId['journal_rifampin']!['ddi_class'],
         'enzyme_inducing_anticonvulsant');
-    expect(byId['journal_st_johns_wort']!['ddi_class'], 'ssri');
+    expect(byId['journal_st_johns_wort']!['ddi_class'], 'serotonergic_supplement');
     expect(byId['journal_st_johns_wort']!['secondary_ddi_classes'],
         contains('enzyme_inducing_anticonvulsant'));
   });

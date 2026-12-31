@@ -35,9 +35,11 @@ Research chemicals (RCs) and experimental designer substances are excluded. This
   - `assets/data/journal/prescription_psychiatric.json` (195)
   - `assets/data/journal/china_class2.json` (99)
   - `assets/data/journal/china_class1.json` (82)
-- **DDI Safety Matrix**:
-  - `assets/data/ddi/base.json`
-  - `assets/data/ddi/journal.json`
+- **DDI Safety Matrix** (46 classes, 414 rules; 258 active alerts, plus 156
+  lookup-only rules — 151 `lowRisk` and 8 solely-`UNVERIFIED`-sourced, 3 of
+  which are also `lowRisk`):
+  - `assets/data/ddi/base.json` (34 classes, 253 rules)
+  - `assets/data/ddi/journal.json` (12 journal-only classes, 161 rules)
 - **Package Inserts**: `assets/data/inserts/*.json`
 
 ## DDI class assignment semantics
@@ -52,14 +54,17 @@ Each drug carries at most one `ddi_class`. Three states are distinguished:
   "confirmed no class".
 
 A drug may additionally carry `secondary_ddi_classes: [...]` for a second,
-independent interaction mechanism (e.g. St John's wort is primarily `ssri`
-for serotonergic risk and secondarily an enzyme inducer; phenobarbital is
-primarily an enzyme inducer and secondarily `alcohol_ghb`). Pairing must
-consider primary ∪ secondary classes on both sides and take the highest
-severity. The class id `enzyme_inducing_anticonvulsant` is a legacy name
-retained for compatibility: its label is now "Enzyme Inducers (CYP / P-gp)"
-and it also covers non-anticonvulsant inducers such as rifampin, St John's
-wort, efavirenz and modafinil. `alias_of: "<drug_id>"` marks a same-substance
+independent interaction mechanism (e.g. St John's wort is primarily
+`serotonergic_supplement` for serotonergic risk and secondarily an enzyme
+inducer; phenobarbital is primarily an enzyme inducer and secondarily
+`alcohol_ghb`). Pairing must consider primary ∪ secondary classes on both
+sides and take the highest severity. The class id
+`enzyme_inducing_anticonvulsant` is a legacy name retained for
+compatibility: its label is now "Strong Enzyme Inducers (CYP/P-gp; legacy
+id)" and it also covers non-anticonvulsant strong inducers such as rifampin
+and efavirenz (St John's wort carries it as a secondary class; moderate/
+weak inducers such as topiramate and modafinil use
+`enzyme_inducer_moderate`, the latter as a secondary class). `alias_of: "<drug_id>"` marks a same-substance
 duplicate entry (brand/USAN/synonym) whose canonical entry is the target.
 
 Entries without `dosage_tiers` must say why: `tiers_not_applicable` (dosing

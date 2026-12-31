@@ -50,7 +50,16 @@
       "common": 28,
       "strong": 56,
       "danger": 85,
-      "source": "NIAAA Standard Drink Reference"
+      "source": "NIAAA Standard Drink Reference",
+      "scope": "single",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -143,9 +152,17 @@
       "strong": 250,
       "danger": 1000,
       "max_daily": 400,
-      "source": "FDA Caffeine Guidance"
+      "source": "FDA Caffeine Guidance",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_nicotine",
@@ -235,10 +252,18 @@
       "common": 2,
       "strong": 4,
       "danger": 8,
-      "source": "FDA NRT Monograph"
+      "source": "FDA NRT Monograph",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class": "stimulant"
+    "ddi_class": "mild_stimulant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_piracetam",
@@ -284,9 +309,18 @@
       "strong": 4.8,
       "danger": 12,
       "max_daily": 4.8,
-      "source": "UK EMC SmPC (Nootropil)"
+      "source": "UK EMC SmPC (Nootropil)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_aniracetam",
@@ -324,10 +358,18 @@
       "strong": 1500,
       "danger": 3000,
       "max_daily": 1500,
-      "source": "European SmPC (Draganon)"
+      "source": "European SmPC (Draganon)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_kava",
@@ -369,10 +411,19 @@
       "strong": 300,
       "danger": 600,
       "max_daily": 300,
-      "source": "WHO Kava Risk Assessment (Kavalactones)"
+      "source": "WHO Kava Risk Assessment (Kavalactones)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class": "kava",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_blue_lotus",
@@ -418,9 +469,18 @@
       "common": 3,
       "strong": 5,
       "danger": 12,
-      "source": "Ethnobotanical Harm-Reduction Reference"
+      "source": "Ethnobotanical Harm-Reduction Reference",
+      "scope": "single",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_omberacetam",
@@ -446,6 +506,10 @@
       },
       {
         "route": "insufflated",
+        "unit": "mg"
+      },
+      {
+        "route": "sublingual",
         "unit": "mg"
       }
     ],
@@ -489,10 +553,19 @@
       "strong": 30,
       "danger": 60,
       "max_daily": 30,
-      "source": "Clinical Nootropic Monograph"
+      "source": "Clinical Nootropic Monograph",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_oxiracetam",
@@ -529,7 +602,7 @@
         "total_h": 9
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "mild_stimulant",
     "journal_group": "common",
     "dosage_tiers": {
       "unit": "mg",
@@ -538,8 +611,18 @@
       "strong": 1600,
       "danger": 3200,
       "max_daily": 2400,
-      "source": "Italian SmPC (Neuromet)"
-    }
+      "source": "Italian SmPC (Neuromet)",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_phenylpiracetam",
@@ -571,7 +654,7 @@
         "total_h": 2.5
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "mild_stimulant",
     "journal_group": "common",
     "zh_name": "苯吡拉西坦",
     "dosage_tiers": {
@@ -581,7 +664,16 @@
       "strong": 200,
       "danger": 400,
       "max_daily": 300,
-      "source": "Clinical Nootropic Monograph"
+      "source": "Clinical Nootropic Monograph",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -620,10 +712,19 @@
       "strong": 800,
       "danger": 1800,
       "max_daily": 1200,
-      "source": "European SmPC (Pramistar)"
+      "source": "European SmPC (Pramistar)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_theacrine",
@@ -679,7 +780,7 @@
         "total_h": 2
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "mild_stimulant",
     "journal_group": "common",
     "dosage_tiers": {
       "unit": "mg",
@@ -687,9 +788,18 @@
       "common": 100,
       "strong": 200,
       "danger": 400,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "single",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_noopept",
@@ -778,11 +888,20 @@
       "strong": 30,
       "danger": 60,
       "max_daily": 30,
-      "source": "Clinical Nootropic Monograph"
+      "source": "Clinical Nootropic Monograph",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
     "ddi_class_status": "none_confirmed",
-    "alias_of": "journal_omberacetam"
+    "alias_of": "journal_omberacetam",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_theobromine",
@@ -823,10 +942,19 @@
       "common": 250,
       "strong": 500,
       "danger": 1500,
-      "source": "Clinical Pharmacology Reference"
+      "source": "Clinical Pharmacology Reference",
+      "scope": "single",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "stimulant"
+    "ddi_class": "mild_stimulant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_kanna",
@@ -904,10 +1032,19 @@
       "common": 50,
       "strong": 150,
       "danger": 400,
-      "source": "Clinical Sceletium Extract Reference"
+      "source": "Clinical Sceletium Extract Reference",
+      "scope": "single",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "ssri"
+    "ddi_class": "serotonergic_supplement",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_phenethylamine",
@@ -948,10 +1085,19 @@
       "common": 250,
       "strong": 500,
       "danger": 1000,
-      "source": "Harm-Reduction Reference"
+      "source": "Harm-Reduction Reference",
+      "scope": "single",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "stimulant"
+    "ddi_class": "sympathomimetic",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_methylliberine",
@@ -989,8 +1135,17 @@
       "common": 100,
       "strong": 150,
       "danger": 350,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "single",
+      "estimated": true
     },
-    "ddi_class": "stimulant"
+    "ddi_class": "mild_stimulant",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   }
 ]

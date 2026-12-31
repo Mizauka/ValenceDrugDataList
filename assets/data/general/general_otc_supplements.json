@@ -49,6 +49,13 @@
       "scope": "single",
       "max_single": 50,
       "danger_single": 300
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
     }
   },
   {
@@ -94,10 +101,19 @@
       "strong": 300,
       "danger": 600,
       "max_daily": 400,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "ssri"
+    "ddi_class": "serotonergic_supplement",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_melatonin",
@@ -146,9 +162,18 @@
       "strong": 6,
       "danger": 20,
       "max_daily": 10,
-      "source": "AASM Clinical Guideline"
+      "source": "AASM Clinical Guideline",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_l_theanine",
@@ -190,10 +215,19 @@
       "strong": 400,
       "danger": 1200,
       "max_daily": 600,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_aspirin",
@@ -244,8 +278,14 @@
       "max_single": 650,
       "danger_single": 4000
     },
-    "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_dramamine",
@@ -294,7 +334,13 @@
       "max_single": 100,
       "danger_single": 400
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_tyrosine",
@@ -338,10 +384,19 @@
       "strong": 2000,
       "danger": 6000,
       "max_daily": 4000,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_ashwagandha",
@@ -382,10 +437,19 @@
       "strong": 600,
       "danger": 2000,
       "max_daily": 1200,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_ibuprofen",
@@ -436,7 +500,14 @@
       "max_single": 800,
       "danger_single": 3200
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_naproxen",
@@ -484,7 +555,14 @@
       "max_single": 500,
       "danger_single": 1500
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_apap",
@@ -532,9 +610,18 @@
       "strong": 1000,
       "danger": 6000,
       "max_daily": 4000,
-      "source": "FDA DailyMed SPL (Acetaminophen)"
+      "source": "FDA DailyMed SPL (Acetaminophen)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_yerba_mate",
@@ -572,7 +659,7 @@
         "total_h": 5
       }
     },
-    "ddi_class": "stimulant",
+    "ddi_class": "mild_stimulant",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -580,9 +667,18 @@
       "common": 2000,
       "strong": 5000,
       "danger": 15000,
-      "source": "Herbal / Caffeine Equivalent Reference"
+      "source": "Herbal / Caffeine Equivalent Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_alpha_gpc",
@@ -620,10 +716,19 @@
       "strong": 600,
       "danger": 1800,
       "max_daily": 1200,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_choline_bitartrate",
@@ -665,10 +770,19 @@
       "strong": 1000,
       "danger": 3500,
       "max_daily": 3000,
-      "source": "NIH ODS Choline UL Reference"
+      "source": "NIH ODS Choline UL Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_citicoline",
@@ -714,9 +828,18 @@
       "strong": 1000,
       "danger": 3000,
       "max_daily": 2000,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_creatine",
@@ -757,10 +880,19 @@
       "strong": 10,
       "danger": 25,
       "max_daily": 20,
-      "source": "ISSN Creatine Position Stand"
+      "source": "ISSN Creatine Position Stand",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_n_acetylcysteine",
@@ -802,9 +934,18 @@
       "strong": 2400,
       "danger": 6000,
       "max_daily": 3000,
-      "source": "FDA DailyMed SPL / Clinical Psychiatry NAC"
+      "source": "FDA DailyMed SPL / Clinical Psychiatry NAC",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_sam_e",
@@ -844,10 +985,19 @@
       "strong": 800,
       "danger": 2400,
       "max_daily": 1600,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class": "ssri"
+    "ddi_class": "serotonergic_supplement",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_cyclizine",
@@ -896,9 +1046,17 @@
       "strong": 100,
       "danger": 200,
       "max_daily": 150,
-      "source": "BNF / EMC SmPC (Cyclizine)"
+      "source": "BNF / EMC SmPC (Cyclizine)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_doxylamine",
@@ -938,9 +1096,17 @@
       "strong": 50,
       "danger": 150,
       "max_daily": 75,
-      "source": "FDA DailyMed SPL (Unisom)"
+      "source": "FDA DailyMed SPL (Unisom)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_gaba",
@@ -993,7 +1159,14 @@
       "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_huperzine_a",
@@ -1048,7 +1221,14 @@
       "danger_single": 600,
       "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_sulbutiamine",
@@ -1093,10 +1273,19 @@
       "strong": 600,
       "danger": 1200,
       "max_daily": 600,
-      "source": "French SmPC (Arcalion)"
+      "source": "French SmPC (Arcalion)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_cocoa",
@@ -1127,9 +1316,18 @@
       "common": 15000,
       "strong": 30000,
       "danger": 100000,
-      "source": "Dietary / Theobromine Reference"
+      "source": "Dietary / Theobromine Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_acetylcarnitine",
@@ -1171,10 +1369,19 @@
       "strong": 2000,
       "danger": 5000,
       "max_daily": 3000,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_bilobalide",
@@ -1216,9 +1423,18 @@
       "common": 5,
       "strong": 15,
       "danger": 50,
-      "source": "Ginkgo Biloba EGb 761 Constituent Reference"
+      "source": "Ginkgo Biloba EGb 761 Constituent Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_biotin",
@@ -1259,9 +1475,18 @@
       "common": 2.5,
       "strong": 10,
       "danger": 50,
-      "source": "NIH ODS Biotin Reference"
+      "source": "NIH ODS Biotin Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_buclizine",
@@ -1299,7 +1524,16 @@
       "strong": 100,
       "danger": 200,
       "max_daily": 150,
-      "source": "Clinical Antihistamine Reference"
+      "source": "Clinical Antihistamine Reference",
+      "scope": "daily",
+      "estimated": true
+    },
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
     }
   },
   {
@@ -1340,9 +1574,18 @@
       "common": 4,
       "strong": 10,
       "danger": 50,
-      "source": "Dietary / Topical Capsaicin Reference"
+      "source": "Dietary / Topical Capsaicin Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_choline",
@@ -1392,7 +1635,14 @@
       "estimated": true
     },
     "is_parent": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_curcumin",
@@ -1435,9 +1685,18 @@
       "strong": 1500,
       "danger": 4000,
       "max_daily": 2000,
-      "source": "EFSA / Clinical Curcumin Reference"
+      "source": "EFSA / Clinical Curcumin Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_d_phenylalanine",
@@ -1475,9 +1734,18 @@
       "strong": 1500,
       "danger": 4000,
       "max_daily": 3000,
-      "source": "Clinical Amino Acid Reference"
+      "source": "Clinical Amino Acid Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_deanol",
@@ -1518,9 +1786,18 @@
       "strong": 500,
       "danger": 1500,
       "max_daily": 1000,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_docosahexaenoic_acid",
@@ -1562,9 +1839,18 @@
       "strong": 1500,
       "danger": 4000,
       "max_daily": 3000,
-      "source": "FDA Omega-3 / AHA Reference"
+      "source": "FDA Omega-3 / AHA Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_eicosapentaenoic_acid",
@@ -1606,9 +1892,18 @@
       "strong": 2000,
       "danger": 5000,
       "max_daily": 4000,
-      "source": "FDA Omega-3 / AHA Reference"
+      "source": "FDA Omega-3 / AHA Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_ethyl_eicosapentaenoate",
@@ -1649,9 +1944,18 @@
       "strong": 4000,
       "danger": 8000,
       "max_daily": 4000,
-      "source": "FDA DailyMed SPL (Vascepa)"
+      "source": "FDA DailyMed SPL (Vascepa)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_honokiol",
@@ -1686,9 +1990,18 @@
       "common": 200,
       "strong": 400,
       "danger": 1200,
-      "source": "Magnolia Bark Extract Reference"
+      "source": "Magnolia Bark Extract Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_l_menthol",
@@ -1729,9 +2042,18 @@
       "common": 30,
       "strong": 100,
       "danger": 500,
-      "source": "FDA OTC Monograph (Menthol)"
+      "source": "FDA OTC Monograph (Menthol)",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_meclizine",
@@ -1767,9 +2089,18 @@
       "strong": 50,
       "danger": 150,
       "max_daily": 100,
-      "source": "FDA DailyMed SPL (Meclizine)"
+      "source": "FDA DailyMed SPL (Meclizine)",
+      "scope": "daily",
+      "estimated": true
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_noscapine",
@@ -1809,10 +2140,19 @@
       "strong": 60,
       "danger": 200,
       "max_daily": 120,
-      "source": "European Antitussive Monograph"
+      "source": "European Antitussive Monograph",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": false,
+      "volume_of_distribution": false,
+      "half_life": false
+    }
   },
   {
     "drug_id": "journal_uridine",
@@ -1852,9 +2192,18 @@
       "strong": 500,
       "danger": 1500,
       "max_daily": 1000,
-      "source": "Clinical Supplement Reference"
+      "source": "Clinical Supplement Reference",
+      "scope": "daily",
+      "estimated": true
     },
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_vitamin_b12",
@@ -1893,10 +2242,19 @@
       "common": 1,
       "strong": 2,
       "danger": 10,
-      "source": "FDA DailyMed SPL (Cyanocobalamin)"
+      "source": "FDA DailyMed SPL (Cyanocobalamin)",
+      "scope": "daily",
+      "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": true,
+      "bioavailability": true,
+      "volume_of_distribution": true,
+      "half_life": true
+    }
   },
   {
     "drug_id": "journal_st_johns_wort",
@@ -1916,7 +2274,7 @@
     "routes": [
       {
         "route": "oral",
-        "unit": "mg"
+        "unit": "mg extract"
       }
     ],
     "parameters": {
@@ -1928,7 +2286,7 @@
     },
     "general_group": "otc",
     "dosage_tiers": {
-      "unit": "mg",
+      "unit": "mg extract",
       "light": 300,
       "common": 900,
       "strong": 1200,
@@ -1941,10 +2299,17 @@
       "danger_single": 900,
       "note": "mg = mg of standardized extract standardized to 0.3% hypericin (300 mg unit dose), not crude herb or hyperforin mass. Hyperforin content (the main CYP3A4/P-gp inducer, MW 536.79) is usually not standardized and varies widely between products; low-hyperforin extracts induce far less. Extract has no single molecular weight or half-life: parameters track hyperforin (half-life approx 9 h) while hypericin persists approx 25-43 h; Vd and F are estimated placeholders (constituent F approx 0.1-0.3)."
     },
-    "ddi_class": "ssri",
+    "ddi_class": "serotonergic_supplement",
     "secondary_ddi_classes": [
       "enzyme_inducing_anticonvulsant"
     ],
-    "ddi_note": "Dual mechanism: serotonergic (monoamine reuptake inhibition; serotonin syndrome reported with SSRIs/SNRIs/MAOIs/triptans/tramadol, hence primary ssri class) and potent CYP3A4/P-gp induction via hyperforin/PXR (hence secondary enzyme-inducer class; can cause contraceptive, transplant, antiretroviral and anticoagulant failure). Induction builds over days and persists 1-2 weeks after stopping."
+    "ddi_note": "Dual mechanism: serotonergic (monoamine reuptake inhibition; serotonin syndrome reported with SSRIs/SNRIs/MAOIs/triptans/tramadol, hence primary ssri class) and potent CYP3A4/P-gp induction via hyperforin/PXR (hence secondary enzyme-inducer class; can cause contraceptive, transplant, antiretroviral and anticoagulant failure). Induction builds over days and persists 1-2 weeks after stopping.",
+    "vd_basis": "unknown",
+    "estimated_params": {
+      "ka": false,
+      "bioavailability": false,
+      "volume_of_distribution": true,
+      "half_life": false
+    }
   }
 ]
