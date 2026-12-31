@@ -710,17 +710,17 @@ void main() {
     // #20 Misclassified ddi_class entries cleared or reassigned
     for (final cleared in [
       'journal_benzocaine',
-      'journal_reserpine',
       'journal_efavirenz',
-      'journal_mefloquine',
       'journal_oxytocin',
       'journal_orlistat',
       'journal_naloxone',
       'journal_biotin',
-      'journal_tizanidine',
     ]) {
       expect(byId[cleared]!['ddi_class'], isNull, reason: '$cleared should not have wrong ddi_class');
     }
+    expect(byId['journal_reserpine']!['ddi_class'], 'hypotensive_agent');
+    expect(byId['journal_tizanidine']!['ddi_class'], 'hypotensive_agent');
+    expect(byId['journal_mefloquine']!['ddi_class'], 'qt_prolonging');
     expect(byId['journal_amfepramone']!['ddi_class'], 'stimulant');
     expect(byId['journal_lisdexamfetamine']!['ddi_class'], 'stimulant');
 
@@ -824,8 +824,9 @@ void main() {
     expect(countClass('estrogen'), 6);
     expect(countClass('lamotrigine'), 1);
     expect(countClass('valproate'), 2);
-    expect(countClass('hrt_endocrine'), 13);
-    expect(countClass('mood_stabilizer_anticonvulsant'), 24);
+    expect(countClass('hrt_endocrine'), 14);
+    expect(countClass('mood_stabilizer_anticonvulsant'), 11);
+    expect(countClass('enzyme_inducing_anticonvulsant'), 15);
     expect(byId['hrt_t']!['ddi_class'], 'hrt_endocrine');
     expect(byId['journal_valpromide']!['ddi_class'], 'valproate');
 

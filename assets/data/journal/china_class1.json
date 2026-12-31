@@ -973,16 +973,16 @@
     },
     "route_params": {
       "oral": {
-        "half_life": 3.0,
+        "half_life": 2.7,
         "ka": 0.9902,
         "bioavailability": 0.3,
-        "k_clear": 0.231
+        "k_clear": 0.2567
       },
       "insufflated": {
-        "half_life": 3,
+        "half_life": 2.7,
         "ka": 2.7694,
         "bioavailability": 0.7,
-        "k_clear": 0.231
+        "k_clear": 0.2567
       }
     },
     "duration_phases": {
@@ -1402,22 +1402,22 @@
     },
     "route_params": {
       "oral": {
-        "half_life": 26.5,
+        "half_life": 21,
         "ka": 1.0591,
         "bioavailability": 0.75,
-        "k_clear": 0.0262
+        "k_clear": 0.033007
       },
       "insufflated": {
-        "half_life": 26.5,
+        "half_life": 21,
         "ka": 1.673,
         "bioavailability": 0.7,
-        "k_clear": 0.0262
+        "k_clear": 0.033007
       },
       "smoked": {
-        "half_life": 26.5,
+        "half_life": 21,
         "ka": 2.354,
         "bioavailability": 0.6,
-        "k_clear": 0.0262
+        "k_clear": 0.033007
       }
     },
     "duration_phases": {
@@ -1515,16 +1515,16 @@
     },
     "route_params": {
       "dried": {
-        "half_life": 1.227,
+        "half_life": 3.5,
         "ka": 2.2,
         "bioavailability": 0.75,
-        "k_clear": 0.5648
+        "k_clear": 0.198042
       },
       "fresh": {
-        "half_life": 1.227,
+        "half_life": 3.5,
         "ka": 2.2,
         "bioavailability": 0.75,
-        "k_clear": 0.5648
+        "k_clear": 0.198042
       }
     },
     "duration_phases": {
@@ -3379,16 +3379,16 @@
     },
     "route_params": {
       "oral": {
-        "half_life": 2.727,
+        "half_life": 25,
         "ka": 1.384,
         "bioavailability": 0.75,
-        "k_clear": 0.2542
+        "k_clear": 0.027726
       },
       "smoked": {
-        "half_life": 2.727,
+        "half_life": 25,
         "ka": 15,
         "bioavailability": 0.6,
-        "k_clear": 0.2542
+        "k_clear": 0.027726
       }
     },
     "duration_phases": {
@@ -3466,16 +3466,16 @@
     },
     "route_params": {
       "oral": {
-        "half_life": 11,
+        "half_life": 8.3,
         "ka": 9.2723,
         "bioavailability": 0.1,
-        "k_clear": 0.063
+        "k_clear": 0.083512
       },
       "insufflated": {
-        "half_life": 11,
+        "half_life": 8.3,
         "ka": 5,
         "bioavailability": 0.43,
-        "k_clear": 0.063
+        "k_clear": 0.083512
       }
     },
     "duration_phases": {

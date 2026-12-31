@@ -1839,16 +1839,16 @@
     },
     "route_params": {
       "oral": {
-        "half_life": 5.75,
+        "half_life": 6,
         "ka": 0.3526,
         "bioavailability": 0.9,
-        "k_clear": 0.1205
+        "k_clear": 0.1155
       },
       "rectal": {
-        "half_life": 5.75,
+        "half_life": 6,
         "ka": 0.7618,
         "bioavailability": 0.85,
-        "k_clear": 0.1205
+        "k_clear": 0.1155
       }
     },
     "duration_phases": {

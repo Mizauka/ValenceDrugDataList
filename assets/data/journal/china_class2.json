@@ -531,16 +531,16 @@
     },
     "route_params": {
       "oral": {
-        "half_life": 15,
+        "half_life": 12,
         "ka": 1.4,
         "bioavailability": 0.85,
-        "k_clear": 0.0462
+        "k_clear": 0.05776
       },
       "intramuscular": {
-        "half_life": 15,
+        "half_life": 12,
         "ka": 2.2,
         "bioavailability": 0.95,
-        "k_clear": 0.0462
+        "k_clear": 0.05776
       }
     },
     "duration_phases": {
