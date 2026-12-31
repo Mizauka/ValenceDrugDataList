@@ -370,7 +370,7 @@
       "ja": "強い鎮静と呼吸抑制が重なり、体動困難時の嘔吐・誤嚥リスクが非常に高まります。",
       "sources": [
         "FDA Drug Safety Communication 2016-08-31 / class boxed warning: opioids with benzodiazepines or other CNS depressants including alcohol",
-        "PsychonautWiki: ketamine/dissociative combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -386,7 +386,7 @@
       "en": "Alcohol with dissociatives causes severe ataxia, vomiting, and unconsciousness with aspiration danger.",
       "ja": "アルコールと解離性物質の併用は運動失調・激しい嘔吐・意識消失と誤嚥窒息の危険があります。",
       "sources": [
-        "PsychonautWiki: ketamine/dissociative combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -403,7 +403,7 @@
       "ja": "運動失調・激しい嘔吐・意識消失が重なり、窒息の危険があります。",
       "sources": [
         "FDA DailyMed SPL: Xyrem (sodium oxybate) - contraindicated with alcohol and sedative hypnotics",
-        "PsychonautWiki: ketamine/dissociative combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -567,7 +567,7 @@
       "ja": "トラマドールがけいれん閾値を下げ、サイケデリックスとの併用で発作やせん妄を誘発する恐れがあります。",
       "sources": [
         "FDA DailyMed SPL: Ultram (tramadol) - boxed warning & Drug Interactions (CNS depressants, serotonergic drugs, seizure threshold)",
-        "PsychonautWiki: tramadol combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -584,7 +584,7 @@
       "sources": [
         "Pennings EJM et al. Alcohol-cocaine interaction (cocaethylene). Addiction 2002;97:773-783",
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
-        "PsychonautWiki: stimulant combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -600,7 +600,7 @@
       "ja": "刺激作用が GHB・バルビツール酸系の鎮静を覆い隠し、過剰摂取や急激な昏睡を招く恐れがあります。",
       "sources": [
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
-        "PsychonautWiki: stimulant combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -616,7 +616,7 @@
       "ja": "交感神経興奮が重なり、高熱・頻脈および神経毒性の危険が大幅に高まります。",
       "sources": [
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
-        "PsychonautWiki: stimulant combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -632,7 +632,7 @@
       "ja": "二重の鎮静により深い意識消失・健忘・気道防御反射の低下を招きやすくなります。",
       "sources": [
         "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol",
-        "PsychonautWiki: ketamine/dissociative combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -647,7 +647,7 @@
       "en": "Unpredictably intensifies psychedelic effects; frequent trigger for anxiety or thought loops.",
       "ja": "大麻が幻覚作用を予測不能に増幅し、強い不安や思考ループ・パニックの引き金になりやすいです。",
       "sources": [
-        "PsychonautWiki: classic psychedelic combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -663,7 +663,7 @@
       "ja": "動悸・緊張・被害感・思考ループが生じやすくなります。",
       "sources": [
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
-        "PsychonautWiki: stimulant combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -710,7 +710,7 @@
       "ja": "SSRI は SERT を阻害して MDMA の作用を著しく減弱させます。補うための増量は毒性リスクを高めるため避けてください。",
       "sources": [
         "Liechti ME et al. Citalopram attenuation of MDMA effects. Neuropsychopharmacology 2000;22:513-521",
-        "PsychonautWiki: classic psychedelic combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -726,7 +726,7 @@
       "ja": "交感神経刺激が重なり、動悸・手の震え・血圧上昇・不安や不眠が増えます。",
       "sources": [
         "FDA DailyMed SPL: Adderall (mixed amphetamine salts) - MAOI contraindication, sympathomimetics, dopamine antagonists",
-        "PsychonautWiki: stimulant combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -741,7 +741,7 @@
       "en": "Intense potentiation of dissociation, motor impairment, and disorientation.",
       "ja": "解離作用が強く重なり、時間感覚の喪失や運動失調・見当識障害が起こりやすくなります。",
       "sources": [
-        "PsychonautWiki: classic psychedelic combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -819,7 +819,7 @@
       "en": "Strong synergy; reduce both doses below standalone levels and monitor hydration/temperature.",
       "ja": "強い相乗効果が生じます。双方の用量を通常より下げ、水分補給と体温管理に注意してください。",
       "sources": [
-        "PsychonautWiki: classic psychedelic combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -834,7 +834,7 @@
       "en": "Strong synergy altering perception and motor control; start low in a safe setting.",
       "ja": "知覚と運動制御を大きく変化させる強い相乗作用があるため、安全な環境で低用量から慎重に扱ってください。",
       "sources": [
-        "PsychonautWiki: classic psychedelic combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -849,7 +849,7 @@
       "en": "Potentiates dissociation and dizziness; watch for anxiety or nausea.",
       "ja": "解離感とめまいが増強されます。耐性が低い場合は不安や吐き気に注意してください。",
       "sources": [
-        "PsychonautWiki: classic psychedelic combinations (harm-reduction source, clinical evidence unverified)"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -864,7 +864,7 @@
       "en": "Benzodiazepines markedly dampen psychedelic intensity and anxiety.",
       "ja": "ベンゾジアゼピンは幻覚作用と不安を著しく弱めますが、高用量の重ねすぎは避けてください。",
       "sources": [
-        "PsychonautWiki: classic psychedelic combinations (harm-reduction source, clinical evidence unverified)",
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity",
         "FDA DailyMed SPL: Valium (diazepam) - Drug Interactions, centrally acting agents & alcohol"
       ],
       "reviewed_at": "2026-12"
@@ -993,7 +993,7 @@
       "ja": "5-HT2A 受容体拮抗により作用が著しく弱まりますが、補うための増量は危険なため避けてください。",
       "sources": [
         "Vollenweider et al., NeuroReport 1998 (5-HT2A Antagonism of Psychedelics)",
-        "PsychonautWiki: Antipsychotics & Classic Psychedelics"
+        "UNVERIFIED: harm-reduction community source; no direct clinical evidence for this pair/severity"
       ],
       "reviewed_at": "2026-12"
     },
@@ -1056,8 +1056,7 @@
       "en": "Additive sedation from enzyme-inducing anticonvulsants and opioids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Phenobarbital/primidone with opioids carry the highest respiratory-depression risk; inducers can also lower methadone-type opioid exposure and precipitate withdrawal.",
       "ja": "酵素誘導性抗てんかん薬とオピオイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。フェノバルビタール・プリミドンとオピオイドでは呼吸抑制リスクが最も高く、誘導薬はメサドン等の曝露を下げ離脱を招くこともあります。",
       "sources": [
-        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1088,8 +1087,7 @@
       "en": "Enzyme-inducing anticonvulsants induce CYP/UGT metabolism and can lower stimulants exposure and efficacy; monitor response and adjust dose within 1-3 weeks of starting or stopping the inducer. Bupropion and atomoxetine exposure falls most clearly; amphetamines are less affected.",
       "ja": "酵素誘導性抗てんかん薬は CYP/UGT 代謝を誘導し、精神刺激薬の血中濃度と効果を低下させる恐れがあります。開始・中止後 1〜3 週間は効果を監視し用量を調整してください。ブプロピオン・アトモキセチンの曝露低下が目立ち、アンフェタミン類への影響は小さめです。",
       "sources": [
-        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Carbamazepine (Tegretol) — Drug Interactions (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1122,8 +1120,7 @@
       "en": "Additive sedation from Z-drugs and tramadol can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
       "ja": "Z薬とトラマドールの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
       "sources": [
-        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)",
-        "TripSit Drug Combinations Chart"
+        "FDA Boxed Warning: Zolpidem/Zopiclone/Eszopiclone Complex Sleep Behaviors (2019); CNS Depressant Warnings (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1138,8 +1135,8 @@
       "en": "Additive sedation from Z-drugs and dissociatives can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
       "ja": "Z薬と解離性物質の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
       "sources": [
-        "TripSit Drug Combinations Chart",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Ambien (zolpidem) - CNS depressants",
+        "FDA DailyMed SPL: Ketalar (ketamine) - CNS depressants / anaesthetics"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1154,8 +1151,8 @@
       "en": "Additive sedation from Z-drugs and dextromethorphan (DXM) can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
       "ja": "Z薬とデキストロメトルファン (DXM)の鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
       "sources": [
-        "TripSit Drug Combinations Chart",
-        "Stockley's Drug Interactions"
+        "FDA DailyMed SPL: Ambien (zolpidem) - CNS depressants",
+        "UNVERIFIED: no direct clinical study of Z-drug + DXM; class CNS-depressant extrapolation only"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1170,7 +1167,7 @@
       "en": "Z-drugs can blunt psychedelic-induced anxiety and insomnia, but high-dose sedation and fall risk remain; not a routine 'trip killer'.",
       "ja": "Z薬はサイケデリックスによる不安・不眠を和らげることがありますが、高用量では鎮静と転倒リスクが残ります。常套的な「解毒」手段にはしないでください。",
       "sources": [
-        "TripSit Drug Combinations Chart"
+        "UNVERIFIED: harm-reduction reports only; no clinical study of Z-drugs blunting psychedelic effects"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1185,8 +1182,7 @@
       "en": "Additive serotonergic effects of SNRIs and dextromethorphan (DXM) increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear.",
       "ja": "SNRIとデキストロメトルファン (DXM)のセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。",
       "sources": [
-        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)",
-        "TripSit Drug Combinations Chart"
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1217,7 +1213,6 @@
       "en": "SNRIs block SERT uptake and blunt MDMA effects; do not escalate dose to compensate due to serotonin toxicity and hypertension risk.",
       "ja": "SNRI は SERT を阻害して MDMA の作用を減弱させます。補うための増量はセロトニン毒性と高血圧の危険を高めるため避けてください。",
       "sources": [
-        "TripSit Drug Combinations Chart",
         "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
       ],
       "reviewed_at": "2027-01"
@@ -1233,8 +1228,7 @@
       "en": "SNRIs (especially venlafaxine) and stimulants both raise blood pressure and heart rate; combined use can cause hypertension, palpitations, and serotonin toxicity — monitor BP and pulse.",
       "ja": "SNRI（特にベンラファキシン）と精神刺激薬はいずれも血圧・心拍数を上げるため、併用で高血圧・動悸・セロトニン毒性の恐れがあります。血圧と脈拍を監視してください。",
       "sources": [
-        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Venlafaxine / Duloxetine — MAOI Contraindication & Serotonin Syndrome (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1249,8 +1243,7 @@
       "en": "Additive serotonergic effects of SSRIs/serotonergic antidepressants and stimulants increase serotonin syndrome risk (agitation, tremor, clonus, hyperthermia, confusion); seek urgent care if symptoms appear. Bupropion is a strong CYP2D6 inhibitor and lowers seizure threshold; with SSRIs also watch for raised levels and seizure risk.",
       "ja": "SSRI・セロトニン系抗うつ薬と精神刺激薬のセロトニン作用が重なり、セロトニン症候群（興奮・振戦・クローヌス・高熱・意識障害）の危険が高まります。症状が出たら直ちに受診してください。ブプロピオンは強い CYP2D6 阻害薬で発作閾値も下げるため、SSRI 併用時は濃度上昇と発作リスクにも注意してください。",
       "sources": [
-        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
-        "Stockley's Drug Interactions"
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1266,8 +1259,7 @@
       "en": "Additive sedation from GABA-B agonists (baclofen) and opioids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
       "ja": "GABA-B 作動薬（バクロフェン）とオピオイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
       "sources": [
-        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1283,8 +1275,7 @@
       "en": "Additive sedation from GABA-B agonists (baclofen) and tramadol can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
       "ja": "GABA-B 作動薬（バクロフェン）とトラマドールの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
       "sources": [
-        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Baclofen (Lioresal) — CNS Depression & Withdrawal (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1300,8 +1291,7 @@
       "en": "Additive sedation from central muscle relaxants and opioids can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants.",
       "ja": "中枢性筋弛緩薬とオピオイドの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。",
       "sources": [
-        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1316,8 +1306,7 @@
       "en": "Additive sedation from central muscle relaxants and tramadol can worsen somnolence, ataxia, and respiratory depression, especially at high doses or with additional CNS depressants. Cyclobenzaprine plus tramadol additionally risks serotonin syndrome and seizures.",
       "ja": "中枢性筋弛緩薬とトラマドールの鎮静作用が重なり、眠気・運動失調・呼吸抑制が増強される恐れがあります（高用量や他の中枢抑制薬併用時に特に注意）。シクロベンザプリンとトラマドールではセロトニン症候群と発作の危険も加わります。",
       "sources": [
-        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Cyclobenzaprine — MAOI Contraindication, Serotonin Syndrome & Anticholinergic Effects (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1363,8 +1352,7 @@
       "en": "Additive anticholinergic burden from strong anticholinergics and opioids can cause dry mouth, constipation, urinary retention, blurred vision, and delirium/cognitive decline, especially in older adults and at high doses. Constipation and urinary retention stacking is most common.",
       "ja": "強い抗コリン薬とオピオイドの抗コリン負荷が重なり、口渇・便秘・尿閉・霧視・せん妄や認知低下を起こす恐れがあります（高齢者・高用量で特に注意）。便秘と尿閉の重なりが最もよくみられます。",
       "sources": [
-        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)",
-        "Stockley's Drug Interactions"
+        "Boustani et al., Aging Health 2008 (Anticholinergic Cognitive Burden Scale, ACB 2012 update)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1379,8 +1367,7 @@
       "en": "Additive hypotensive/sedative effects of hypotensive/sympatholytic agents and opioids can cause orthostatic hypotension, dizziness, syncope, and falls; monitor blood pressure on standing and during dose changes.",
       "ja": "降圧薬・交感神経抑制薬とオピオイドの降圧・鎮静作用が重なり、起立性低血圧・めまい・失神・転倒の恐れがあります。起立時と用量変更時は血圧を監視してください。",
       "sources": [
-        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Clonidine — Hypotension, Bradycardia & Drug Interactions (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1395,8 +1382,7 @@
       "en": "Member-dependent: clonidine/guanfacine plus stimulants is standard ADHD therapy with BP/pulse monitoring, whereas beta-blockers with cocaine-type strong stimulants risk unopposed alpha effects (hypertension/coronary spasm) and should be avoided.",
       "ja": "成員により異なります。クロニジン・グアンファシンと精神刺激薬の併用は ADHD の標準治療で血圧・脈拍監視で足りますが、β遮断薬とコカイン等の強い刺激薬では無拮抗の α 作用による高血圧・冠攣縮の危険があるため避けてください。",
       "sources": [
-        "FDA Prescribing Information: Guanfacine ER / Clonidine ER — Adjunctive ADHD Therapy (DailyMed)",
-        "Stockley's Drug Interactions"
+        "FDA Prescribing Information: Guanfacine ER / Clonidine ER — Adjunctive ADHD Therapy (DailyMed)"
       ],
       "reviewed_at": "2027-01"
     },
@@ -1411,8 +1397,7 @@
       "en": "Cyp inhibitors inhibit CYP metabolism and can raise opioids exposure and adverse-effect risk; reduce dose and monitor when combined. Fentanyl, oxycodone, and methadone-type CYP3A substrates carry higher sedation and respiratory-depression risk.",
       "ja": "CYP 阻害薬は CYP 代謝を阻害し、オピオイドの血中濃度と副作用リスクを高める恐れがあります。併用時は減量と監視が必要です。フェンタニル・オキシコドン・メサドン等の CYP3A 基質では鎮静と呼吸抑制の危険が高まります。",
       "sources": [
-        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)",
-        "Stockley's Drug Interactions"
+        "FDA Table of Substrates, Inhibitors and Inducers (Drug Development & Drug Interactions)"
       ],
       "reviewed_at": "2027-01"
     },

@@ -17,7 +17,7 @@
       "half_life": 5.7,
       "volume_of_distribution": 29.3,
       "k_clear": 0.1216,
-      "ka": 1.4,
+      "ka": 1.3102,
       "bioavailability": 0.03
     },
     "journal_group": "china_class1",
@@ -54,16 +54,28 @@
       }
     ],
     "parameters": {
-      "half_life": 0.958,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.7233,
+      "half_life": 0.75,
+      "volume_of_distribution": 0.9,
+      "k_clear": 0.924196,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class1",
     "zh_name": "瑞马唑仑",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 20,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL: Byfavo (remimazolam) 5mg IV initial, 2.5mg supplements",
+      "max_single": 5,
+      "danger_single": 20
+    }
   },
   {
     "drug_id": "journal_amphetamine",
@@ -103,7 +115,7 @@
       "volume_of_distribution": 4.4,
       "k_clear": 0.0693,
       "ka": 0.7119,
-      "bioavailability": 0.75
+      "bioavailability": 0.9
     },
     "route_params": {
       "oral": {
@@ -227,7 +239,7 @@
     ],
     "parameters": {
       "half_life": 10.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 3.73,
       "k_clear": 0.066,
       "ka": 0.5281,
       "bioavailability": 0.67
@@ -254,7 +266,7 @@
       "rectal": {
         "half_life": 10.5,
         "ka": 2.0464,
-        "bioavailability": 0.85,
+        "bioavailability": 0.75,
         "k_clear": 0.066
       },
       "intravenous": {
@@ -353,7 +365,8 @@
           "danger": 60
         }
       }
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_focalin",
@@ -380,11 +393,11 @@
       }
     ],
     "parameters": {
-      "half_life": 4,
+      "half_life": 2.2,
       "volume_of_distribution": 2.65,
-      "k_clear": 0.1733,
-      "ka": 2.21,
-      "bioavailability": 0.315
+      "k_clear": 0.315067,
+      "ka": 1.6298,
+      "bioavailability": 0.235
     },
     "duration_phases": {
       "general": {
@@ -681,10 +694,10 @@
     ],
     "parameters": {
       "half_life": 0.455,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.29,
       "k_clear": 1.5249,
-      "ka": 1.8926,
-      "bioavailability": 0.75,
+      "ka": 0.8317,
+      "bioavailability": 0.88,
       "density_g_per_ml": 1.12
     },
     "duration_phases": {
@@ -831,9 +844,9 @@
     ],
     "parameters": {
       "half_life": 4,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.36,
       "k_clear": 0.1733,
-      "ka": 0.4386,
+      "ka": 1.85,
       "bioavailability": 0.71
     },
     "route_params": {
@@ -897,9 +910,9 @@
     ],
     "parameters": {
       "half_life": 3.6,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 3.77,
       "k_clear": 0.1925,
-      "ka": 0.1977,
+      "ka": 1.032,
       "bioavailability": 0.53
     },
     "duration_phases": {
@@ -1239,9 +1252,9 @@
       }
     ],
     "parameters": {
-      "half_life": 9.65,
+      "half_life": 24.9,
       "volume_of_distribution": 1,
-      "k_clear": 0.0718,
+      "k_clear": 0.027837,
       "ka": 0.87,
       "bioavailability": 0.75
     },
@@ -1301,7 +1314,7 @@
     ],
     "parameters": {
       "half_life": 8.7,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 6.47,
       "k_clear": 0.0797,
       "ka": 1.5702,
       "bioavailability": 0.75
@@ -1381,11 +1394,11 @@
       }
     ],
     "parameters": {
-      "half_life": 26.5,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0262,
+      "half_life": 21,
+      "volume_of_distribution": 6.2,
+      "k_clear": 0.033007,
       "ka": 1.0591,
-      "bioavailability": 0.75
+      "bioavailability": 0.72
     },
     "route_params": {
       "oral": {
@@ -1494,11 +1507,11 @@
       }
     ],
     "parameters": {
-      "half_life": 1.227,
-      "volume_of_distribution": 2.5,
-      "k_clear": 0.5648,
-      "ka": 2.2,
-      "bioavailability": 0.75
+      "half_life": 3.5,
+      "volume_of_distribution": 3.77,
+      "k_clear": 0.198042,
+      "ka": 1.0152,
+      "bioavailability": 0.53
     },
     "route_params": {
       "dried": {
@@ -1559,11 +1572,11 @@
       }
     ],
     "parameters": {
-      "half_life": 2.386,
-      "volume_of_distribution": 1,
-      "k_clear": 0.2905,
-      "ka": 0.4011,
-      "bioavailability": 0.75
+      "half_life": 2.65,
+      "volume_of_distribution": 7.96,
+      "k_clear": 0.261565,
+      "ka": 0.852,
+      "bioavailability": 0.527
     },
     "duration_phases": {
       "oral": {
@@ -1616,9 +1629,9 @@
     ],
     "parameters": {
       "half_life": 2.65,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 7.96,
       "k_clear": 0.2616,
-      "ka": 0.2338,
+      "ka": 0.852,
       "bioavailability": 0.527
     },
     "route_params": {
@@ -1681,10 +1694,10 @@
     ],
     "parameters": {
       "half_life": 27.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 1.5,
       "k_clear": 0.0252,
       "ka": 1.0555,
-      "bioavailability": 0.75
+      "bioavailability": 0.9
     },
     "duration_phases": {
       "oral": {
@@ -1726,9 +1739,9 @@
       }
     ],
     "parameters": {
-      "half_life": 1.364,
+      "half_life": 2.1,
       "volume_of_distribution": 1,
-      "k_clear": 0.5083,
+      "k_clear": 0.33007,
       "ka": 0.9486,
       "bioavailability": 0.75
     },
@@ -1769,7 +1782,7 @@
     ],
     "parameters": {
       "half_life": 3.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.72,
       "k_clear": 0.198,
       "ka": 1.015,
       "bioavailability": 0.44
@@ -1823,7 +1836,7 @@
     ],
     "parameters": {
       "half_life": 0.833,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 2.86,
       "k_clear": 0.8318,
       "ka": 1.4,
       "bioavailability": 0.75
@@ -1842,7 +1855,19 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 100,
+      "common": 250,
+      "strong": 500,
+      "danger": 1000,
+      "scope": "single",
+      "estimated": true,
+      "source": "Johnson et al. PMC3089685: inhaled salvinorin A 0.375-21 mcg/kg; 200-500mcg strong effects",
+      "max_single": 500,
+      "danger_single": 1000
+    }
   },
   {
     "drug_id": "journal_tiletamine",
@@ -1957,11 +1982,11 @@
       }
     ],
     "parameters": {
-      "half_life": 3.4,
-      "volume_of_distribution": 2.5,
-      "k_clear": 0.2039,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 2.65,
+      "volume_of_distribution": 7.96,
+      "k_clear": 0.261565,
+      "ka": 0.852,
+      "bioavailability": 0.527
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
@@ -2002,7 +2027,7 @@
       "half_life": 5,
       "volume_of_distribution": 12,
       "k_clear": 0.1386,
-      "ka": 1.4,
+      "ka": 1.875,
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
@@ -2070,7 +2095,8 @@
       "danger": 90,
       "source": "PsychonautWiki"
     },
-    "group_id": "lisdexamfetamine"
+    "group_id": "lisdexamfetamine",
+    "alias_of": "journal_lisdexamfetamine"
   },
   {
     "drug_id": "journal_dexedrine",
@@ -2099,10 +2125,10 @@
     ],
     "parameters": {
       "half_life": 10,
-      "volume_of_distribution": 3.2,
+      "volume_of_distribution": 4.0,
       "k_clear": 0.0693,
       "ka": 1.0617,
-      "bioavailability": 0.75
+      "bioavailability": 0.9
     },
     "route_params": {
       "oral": {
@@ -2260,7 +2286,8 @@
           "danger": 75
         }
       }
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_cocaine",
@@ -2300,7 +2327,7 @@
       "half_life": 1.0,
       "volume_of_distribution": 2.0,
       "k_clear": 0.6931,
-      "ka": 0.2419,
+      "ka": 1.0451,
       "bioavailability": 0.33
     },
     "route_params": {
@@ -2594,10 +2621,10 @@
     ],
     "parameters": {
       "half_life": 3.85,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 4.0,
       "k_clear": 0.18,
-      "ka": 6.2698,
-      "bioavailability": 0.7
+      "ka": 2.0518,
+      "bioavailability": 0.25
     },
     "duration_phases": {
       "oral": {
@@ -2648,7 +2675,7 @@
       "half_life": 2.5,
       "volume_of_distribution": 3.3,
       "k_clear": 0.2773,
-      "ka": 0.7637,
+      "ka": 2.1314,
       "bioavailability": 0.375
     },
     "route_params": {
@@ -2749,7 +2776,7 @@
       "half_life": 3,
       "volume_of_distribution": 2.6,
       "k_clear": 0.231,
-      "ka": 0.6014,
+      "ka": 1.4602,
       "bioavailability": 0.735
     },
     "route_params": {
@@ -2868,7 +2895,7 @@
       "half_life": 24.0,
       "volume_of_distribution": 4.0,
       "k_clear": 0.0289,
-      "ka": 0.3707,
+      "ka": 1.42,
       "bioavailability": 0.8
     },
     "duration_phases": {
@@ -2918,7 +2945,7 @@
       "half_life": 4,
       "volume_of_distribution": 1,
       "k_clear": 0.1733,
-      "ka": 1.4,
+      "ka": 1.4039,
       "bioavailability": 0.21
     },
     "duration_phases": {
@@ -2958,10 +2985,10 @@
       }
     ],
     "parameters": {
-      "half_life": 0.92,
+      "half_life": 2.0,
       "volume_of_distribution": 1,
-      "k_clear": 0.753,
-      "ka": 1.4,
+      "k_clear": 0.346574,
+      "ka": 1.1409,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -3118,7 +3145,7 @@
     ],
     "parameters": {
       "half_life": 37,
-      "volume_of_distribution": 2.5,
+      "volume_of_distribution": 6.14,
       "k_clear": 0.0187,
       "ka": 3.507,
       "bioavailability": 0.3
@@ -3218,9 +3245,9 @@
     ],
     "parameters": {
       "half_life": 2.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 4.33,
       "k_clear": 0.2773,
-      "ka": 0.9654,
+      "ka": 3.823,
       "bioavailability": 0.375
     },
     "route_params": {
@@ -3331,11 +3358,11 @@
       }
     ],
     "parameters": {
-      "half_life": 2.727,
+      "half_life": 25,
       "volume_of_distribution": 1,
-      "k_clear": 0.2542,
-      "ka": 1.384,
-      "bioavailability": 0.75
+      "k_clear": 0.027726,
+      "ka": 3.1917,
+      "bioavailability": 0.95
     },
     "route_params": {
       "oral": {
@@ -3418,9 +3445,9 @@
       }
     ],
     "parameters": {
-      "half_life": 11,
+      "half_life": 8.3,
       "volume_of_distribution": 1,
-      "k_clear": 0.063,
+      "k_clear": 0.083512,
       "ka": 9.2723,
       "bioavailability": 0.1
     },
@@ -3482,7 +3509,7 @@
       "half_life": 3.25,
       "volume_of_distribution": 3,
       "k_clear": 0.2133,
-      "ka": 0.4266,
+      "ka": 1.5245,
       "bioavailability": 0.55
     },
     "duration_phases": {
@@ -3526,7 +3553,7 @@
     ],
     "parameters": {
       "half_life": 4,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 7.71,
       "k_clear": 0.1733,
       "ka": 1.3437,
       "bioavailability": 0.32
@@ -3576,10 +3603,10 @@
     ],
     "parameters": {
       "half_life": 9,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 12,
       "k_clear": 0.077,
       "ka": 2.0437,
-      "bioavailability": 0.75
+      "bioavailability": 0.4
     },
     "duration_phases": {
       "oral": {
@@ -3625,7 +3652,7 @@
     ],
     "parameters": {
       "half_life": 2.7,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 1.7,
       "k_clear": 0.2567,
       "ka": 1.4,
       "bioavailability": 0.75
@@ -3787,9 +3814,9 @@
     ],
     "parameters": {
       "half_life": 6,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 2.7,
       "k_clear": 0.1155,
-      "ka": 3.9737,
+      "ka": 1.5501,
       "bioavailability": 0.88
     },
     "duration_phases": {
@@ -3939,9 +3966,9 @@
     ],
     "parameters": {
       "half_life": 3.5,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 0.58,
       "k_clear": 0.198,
-      "ka": 30.3253,
+      "ka": 0.8405,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -4097,7 +4124,7 @@
       "half_life": 23.5,
       "volume_of_distribution": 3.2,
       "k_clear": 0.0295,
-      "ka": 1.4,
+      "ka": 2.1812,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -4139,9 +4166,9 @@
     ],
     "parameters": {
       "half_life": 9,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 12,
       "k_clear": 0.077,
-      "ka": 1.4,
+      "ka": 2.3581,
       "bioavailability": 0.4
     },
     "duration_phases": {
@@ -4190,11 +4217,11 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
-      "volume_of_distribution": 1.5,
-      "k_clear": 0.1155,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 1.15,
+      "volume_of_distribution": 2.7,
+      "k_clear": 0.602737,
+      "ka": 5.2,
+      "bioavailability": 0.39
     },
     "journal_group": "china_class1",
     "ddi_class": "stimulant"
@@ -4219,11 +4246,11 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
-      "volume_of_distribution": 1.5,
-      "k_clear": 0.1155,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 2.65,
+      "volume_of_distribution": 7.96,
+      "k_clear": 0.261565,
+      "ka": 0.852,
+      "bioavailability": 0.527
     },
     "journal_group": "china_class1",
     "ddi_class": "psychedelic",
@@ -4255,14 +4282,26 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
-      "volume_of_distribution": 1.5,
-      "k_clear": 0.1155,
+      "half_life": 0.833,
+      "volume_of_distribution": 2.86,
+      "k_clear": 0.832109,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "journal_group": "china_class1",
-    "ddi_class": "psychedelic"
+    "ddi_class": "psychedelic",
+    "dosage_tiers": {
+      "unit": "g",
+      "light": 0.1,
+      "common": 0.3,
+      "strong": 0.5,
+      "danger": 1,
+      "scope": "single",
+      "estimated": true,
+      "source": "Drugs.com monograph / ethnobotanical report: 0.25-0.75g dried leaf smoked",
+      "max_single": 0.75,
+      "danger_single": 1
+    }
   },
   {
     "drug_id": "journal_tetrahydrocannabinol",
@@ -4303,7 +4342,8 @@
       "source": "PsychonautWiki (THC, oral)",
       "estimated": true,
       "danger_single": 50
-    }
+    },
+    "alias_of": "journal_marinol"
   },
   {
     "drug_id": "journal_acetyldihydrocodeine",
@@ -4337,7 +4377,19 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 40,
+      "strong": 60,
+      "danger": 120,
+      "scope": "daily",
+      "estimated": true,
+      "source": "INCB S-DDD: acetyldihydrocodeine 40mg; preparations <=20mg/dose",
+      "max_single": 20,
+      "danger_single": 60
+    }
   },
   {
     "drug_id": "journal_alfentanil",
@@ -4365,14 +4417,26 @@
     ],
     "parameters": {
       "half_life": 1.675,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 0.7,
       "k_clear": 0.4138,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 0.35,
+      "common": 0.7,
+      "strong": 1.4,
+      "danger": 3.5,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL: Alfenta - adjunct 5-10mcg/kg, induction 20-50mcg/kg IV",
+      "max_single": 3.5,
+      "danger_single": 3.5
+    }
   },
   {
     "drug_id": "journal_anileridine",
@@ -4404,7 +4468,19 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 25,
+      "common": 50,
+      "strong": 65,
+      "danger": 130,
+      "scope": "daily",
+      "estimated": true,
+      "source": "INCB S-DDD: anileridine 65mg; historical 25-50mg/dose",
+      "max_single": 50,
+      "danger_single": 100
+    }
   },
   {
     "drug_id": "journal_bucinnazine",
@@ -4434,7 +4510,20 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 90,
+      "common": 180,
+      "strong": 180,
+      "danger": 360,
+      "scope": "daily",
+      "estimated": true,
+      "source": "China label: bucinnazine HCl 30-60mg/dose, 90-180mg/day oral",
+      "max_daily": 180,
+      "max_single": 60,
+      "danger_single": 120
+    }
   },
   {
     "drug_id": "journal_cannabinol",
@@ -4453,14 +4542,26 @@
       }
     ],
     "parameters": {
-      "half_life": 8,
-      "volume_of_distribution": 8,
-      "k_clear": 0.0866,
+      "half_life": 32,
+      "volume_of_distribution": 50,
+      "k_clear": 0.021661,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "ddi_class": "cannabis",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 2.5,
+      "common": 5,
+      "strong": 10,
+      "danger": 25,
+      "scope": "single",
+      "estimated": true,
+      "source": "Marketed CBN products 5-10mg; no approved label / no dose-finding trials",
+      "max_single": 10,
+      "danger_single": 25
+    }
   },
   {
     "drug_id": "journal_difenoxin",
@@ -4489,10 +4590,10 @@
       }
     ],
     "parameters": {
-      "half_life": 4,
+      "half_life": 13,
       "volume_of_distribution": 3,
-      "k_clear": 0.1733,
-      "ka": 1.4,
+      "k_clear": 0.053319,
+      "ka": 1.8179,
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
@@ -4540,7 +4641,19 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "µg",
+      "light": 10,
+      "common": 20,
+      "strong": 40,
+      "danger": 80,
+      "scope": "single",
+      "estimated": true,
+      "source": "China product: dihydroetorphine sublingual tablets 20ug, 20-40ug/dose",
+      "max_single": 40,
+      "danger_single": 80
+    }
   },
   {
     "drug_id": "journal_diphenoxylate",
@@ -4561,7 +4674,7 @@
       "half_life": 13,
       "volume_of_distribution": 3,
       "k_clear": 0.0533,
-      "ka": 1.4,
+      "ka": 1.8179,
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
@@ -4602,12 +4715,25 @@
       "half_life": 4.35,
       "volume_of_distribution": 3,
       "k_clear": 0.1593,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 2.1671,
+      "bioavailability": 0.25
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 5,
+      "common": 7.5,
+      "strong": 10,
+      "danger": 20,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL: Vicoprofen (hydrocodone 7.5mg/ibuprofen 200mg) q4-6h, max 5 tabs/day",
+      "max_daily": 37.5,
+      "max_single": 7.5,
+      "danger_single": 20
+    }
   },
   {
     "drug_id": "journal_l_morphan",
@@ -4634,14 +4760,26 @@
     ],
     "parameters": {
       "half_life": 13.5,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 11.5,
       "k_clear": 0.0513,
-      "ka": 1.4,
+      "ka": 4.5316,
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 1,
+      "common": 2,
+      "strong": 3,
+      "danger": 6,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL: levorphanol tartrate 1-2mg q6-8h, may increase to 3mg/dose",
+      "max_single": 3,
+      "danger_single": 6
+    }
   },
   {
     "drug_id": "journal_methadyl_acetate",
@@ -4669,11 +4807,11 @@
       }
     ],
     "parameters": {
-      "half_life": 4,
+      "half_life": 42,
       "volume_of_distribution": 3,
-      "k_clear": 0.1733,
+      "k_clear": 0.016504,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.47
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
@@ -4709,9 +4847,9 @@
     ],
     "parameters": {
       "half_life": 2,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 12.5,
       "k_clear": 0.3466,
-      "ka": 1.4,
+      "ka": 1.2073,
       "bioavailability": 0.75
     },
     "ddi_class": "cannabis",
@@ -4773,7 +4911,8 @@
       "source": "FDA DailyMed SPL (Xyrem sodium oxybate)",
       "estimated": true,
       "max_daily": 9
-    }
+    },
+    "alias_of": "journal_ghb"
   },
   {
     "drug_id": "journal_pholcodine",
@@ -4802,10 +4941,10 @@
     ],
     "parameters": {
       "half_life": 37.5,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 3.8,
       "k_clear": 0.0185,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 3.2493,
+      "bioavailability": 0.88
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
@@ -4842,15 +4981,27 @@
       }
     ],
     "parameters": {
-      "half_life": 7,
-      "volume_of_distribution": 3,
-      "k_clear": 0.099,
+      "half_life": 8.0,
+      "volume_of_distribution": 4.7,
+      "k_clear": 0.086643,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7.5,
+      "common": 15,
+      "strong": 30,
+      "danger": 60,
+      "scope": "single",
+      "estimated": true,
+      "source": "EU SmPC piritramide: IM/SC single dose 15-30mg; slow IV 7.5-22.5mg",
+      "max_single": 30,
+      "danger_single": 60
+    }
   },
   {
     "drug_id": "journal_remifentanil",
@@ -4943,6 +5094,18 @@
       "bioavailability": 0.75
     },
     "ddi_class": "opioid",
-    "journal_group": "china_class1"
+    "journal_group": "china_class1",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "scope": "daily",
+      "estimated": true,
+      "source": "INCB S-DDD: trimeperidine 200mg; historical promedol 25mg oral / 10-20mg parenteral per dose",
+      "max_single": 25,
+      "danger_single": 50
+    }
   }
 ]

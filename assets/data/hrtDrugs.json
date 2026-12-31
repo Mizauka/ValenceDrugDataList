@@ -543,7 +543,7 @@
     "parameters": {
       "half_life": 43.9,
       "volume_of_distribution": 14,
-      "ka": 0.5,
+      "ka": 1.5432,
       "bioavailability": 0.88,
       "alpha": 0.25,
       "beta": 0.015789,
@@ -594,7 +594,7 @@
     ],
     "parameters": {
       "half_life": 139.2,
-      "volume_of_distribution": 2.295,
+      "volume_of_distribution": 0.92,
       "ka": 0.102566,
       "bioavailability": 1,
       "k_clear": 0.00498

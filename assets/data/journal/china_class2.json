@@ -23,7 +23,7 @@
     ],
     "parameters": {
       "half_life": 15,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.9,
       "k_clear": 0.04621,
       "ka": 0.8692,
       "bioavailability": 0.75
@@ -49,7 +49,10 @@
       "max_daily": 400,
       "source": "FDA DailyMed SPL (Provigil)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "secondary_ddi_classes": [
+      "enzyme_inducing_anticonvulsant"
+    ]
   },
   {
     "drug_id": "journal_armodafinil",
@@ -99,7 +102,10 @@
       "max_daily": 250,
       "source": "FDA DailyMed SPL (Nuvigil)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "secondary_ddi_classes": [
+      "enzyme_inducing_anticonvulsant"
+    ]
   },
   {
     "drug_id": "journal_dextromethorphan",
@@ -127,9 +133,9 @@
     ],
     "parameters": {
       "half_life": 3,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 5.85,
       "k_clear": 0.231,
-      "ka": 0.1719,
+      "ka": 0.9242,
       "bioavailability": 0.11
     },
     "duration_phases": {
@@ -352,7 +358,7 @@
       "half_life": 12.0,
       "volume_of_distribution": 0.9,
       "k_clear": 0.0578,
-      "ka": 1.4699,
+      "ka": 2.5942,
       "bioavailability": 0.9
     },
     "duration_phases": {
@@ -582,9 +588,9 @@
     ],
     "parameters": {
       "half_life": 3.4,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.9,
       "k_clear": 0.2039,
-      "ka": 3.296,
+      "ka": 2.0506,
       "bioavailability": 0.93
     },
     "duration_phases": {
@@ -631,7 +637,7 @@
     ],
     "parameters": {
       "half_life": 16,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 1.44,
       "k_clear": 0.0433,
       "ka": 1.447,
       "bioavailability": 0.84
@@ -683,9 +689,9 @@
     ],
     "parameters": {
       "half_life": 22,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 4.0,
       "k_clear": 0.0315,
-      "ka": 14.782,
+      "ka": 3.4459,
       "bioavailability": 0.705
     },
     "duration_phases": {
@@ -747,7 +753,7 @@
     ],
     "parameters": {
       "half_life": 2,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 1.4,
       "k_clear": 0.3466,
       "ka": 0.5592,
       "bioavailability": 0.4
@@ -882,9 +888,9 @@
     ],
     "parameters": {
       "half_life": 8.8,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 1.4,
       "k_clear": 0.07877,
-      "ka": 6.5662,
+      "ka": 2.3396,
       "bioavailability": 0.96
     },
     "duration_phases": {
@@ -937,8 +943,8 @@
       "half_life": 31.5,
       "volume_of_distribution": 1,
       "k_clear": 0.022,
-      "ka": 3.0586,
-      "bioavailability": 0.8
+      "ka": 3.3778,
+      "bioavailability": 0.9
     },
     "route_params": {
       "oral": {
@@ -1031,7 +1037,10 @@
       "danger": 300,
       "max_daily": 200,
       "source": "FDA DailyMed SPL (Phenobarbital)"
-    }
+    },
+    "secondary_ddi_classes": [
+      "alcohol_ghb"
+    ]
   },
   {
     "drug_id": "journal_amobarbital",
@@ -1059,10 +1068,10 @@
     ],
     "parameters": {
       "half_life": 25,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.05,
       "k_clear": 0.0277,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 3.1917,
+      "bioavailability": 0.9
     },
     "duration_phases": {
       "general": {
@@ -1105,10 +1114,10 @@
       }
     ],
     "parameters": {
-      "half_life": 4.4,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.1575,
-      "ka": 13.53,
+      "half_life": 4.8,
+      "volume_of_distribution": 0.66,
+      "k_clear": 0.144406,
+      "ka": 2.8584,
       "bioavailability": 0.715
     },
     "duration_phases": {
@@ -1199,9 +1208,9 @@
     ],
     "parameters": {
       "half_life": 48,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.1,
       "k_clear": 0.0144,
-      "ka": 1.4,
+      "ka": 3.7144,
       "bioavailability": 0.5
     },
     "duration_phases": {
@@ -1250,7 +1259,7 @@
       "half_life": 100,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0069,
-      "ka": 1.4,
+      "ka": 4.2927,
       "bioavailability": 0.87
     },
     "duration_phases": {
@@ -1301,7 +1310,7 @@
       "half_life": 17,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0408,
-      "ka": 1.4,
+      "ka": 1.9829,
       "bioavailability": 0.93
     },
     "duration_phases": {
@@ -1344,9 +1353,9 @@
     ],
     "parameters": {
       "half_life": 73.5,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.4,
       "k_clear": 0.0094,
-      "ka": 1.4,
+      "ka": 9.1845,
       "bioavailability": 0.83
     },
     "duration_phases": {
@@ -1389,10 +1398,10 @@
       }
     ],
     "parameters": {
-      "half_life": 73.5,
+      "half_life": 3.5,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.0094,
-      "ka": 1.4,
+      "k_clear": 0.198042,
+      "ka": 2.8725,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -1436,7 +1445,7 @@
       "half_life": 75,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0092,
-      "ka": 1.4,
+      "ka": 5.0523,
       "bioavailability": 0.85
     },
     "duration_phases": {
@@ -1479,7 +1488,7 @@
       "half_life": 75,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0092,
-      "ka": 1.4,
+      "ka": 2.8802,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -1548,7 +1557,8 @@
       "max_single": 25,
       "danger_single": 100
     },
-    "group_id": "chlordiazepoxide"
+    "group_id": "chlordiazepoxide",
+    "alias_of": "journal_chlordiazepoxide"
   },
   {
     "drug_id": "journal_nimetazepam",
@@ -1573,7 +1583,7 @@
       "half_life": 22,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0315,
-      "ka": 1.4,
+      "ka": 2.5399,
       "bioavailability": 0.95
     },
     "duration_phases": {
@@ -1619,11 +1629,11 @@
       }
     ],
     "parameters": {
-      "half_life": 27,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.0257,
-      "ka": 1.4,
-      "bioavailability": 0.735
+      "half_life": 30,
+      "volume_of_distribution": 2.25,
+      "k_clear": 0.023105,
+      "ka": 2.3299,
+      "bioavailability": 0.8
     },
     "duration_phases": {
       "general": {
@@ -1715,9 +1725,9 @@
     ],
     "parameters": {
       "half_life": 60.0,
-      "volume_of_distribution": 2.5,
+      "volume_of_distribution": 1.58,
       "k_clear": 0.0116,
-      "ka": 0.9,
+      "ka": 1.6693,
       "bioavailability": 0.8
     },
     "duration_phases": {
@@ -1764,7 +1774,7 @@
       "half_life": 118,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0059,
-      "ka": 1.4,
+      "ka": 1.3686,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -1808,11 +1818,11 @@
       }
     ],
     "parameters": {
-      "half_life": 0.716,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.9682,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 2.9,
+      "volume_of_distribution": 1.51,
+      "k_clear": 0.239016,
+      "ka": 1.433,
+      "bioavailability": 0.4
     },
     "duration_phases": {
       "general": {
@@ -1856,7 +1866,7 @@
       "half_life": 3,
       "volume_of_distribution": 1.2,
       "k_clear": 0.231,
-      "ka": 1.4,
+      "ka": 2.33,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -1904,7 +1914,7 @@
       "half_life": 5,
       "volume_of_distribution": 1.2,
       "k_clear": 0.1386,
-      "ka": 1.4,
+      "ka": 1.2302,
       "bioavailability": 0.9
     },
     "duration_phases": {
@@ -1950,7 +1960,7 @@
       "half_life": 9,
       "volume_of_distribution": 1,
       "k_clear": 0.077,
-      "ka": 1.4,
+      "ka": 3.0094,
       "bioavailability": 0.95
     },
     "duration_phases": {
@@ -1995,10 +2005,10 @@
       }
     ],
     "parameters": {
-      "half_life": 4,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.1733,
-      "ka": 1.4,
+      "half_life": 6.3,
+      "volume_of_distribution": 2.47,
+      "k_clear": 0.110023,
+      "ka": 2.0647,
       "bioavailability": 0.9
     },
     "duration_phases": {
@@ -2039,7 +2049,7 @@
       "half_life": 65,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0107,
-      "ka": 1.4,
+      "ka": 1.4053,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2078,10 +2088,10 @@
     ],
     "parameters": {
       "half_life": 113,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 2.77,
       "k_clear": 0.0061,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 2.1341,
+      "bioavailability": 0.95
     },
     "duration_phases": {
       "general": {
@@ -2124,8 +2134,8 @@
       "half_life": 9,
       "volume_of_distribution": 1.2,
       "k_clear": 0.077,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 4.036,
+      "bioavailability": 0.9
     },
     "duration_phases": {
       "general": {
@@ -2169,9 +2179,9 @@
     ],
     "parameters": {
       "half_life": 11,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 3.7,
       "k_clear": 0.063,
-      "ka": 1.4,
+      "ka": 2.5229,
       "bioavailability": 0.8
     },
     "duration_phases": {
@@ -2222,7 +2232,7 @@
       "half_life": 93,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0075,
-      "ka": 1.4,
+      "ka": 4.2359,
       "bioavailability": 0.625
     },
     "duration_phases": {
@@ -2266,10 +2276,10 @@
       }
     ],
     "parameters": {
-      "half_life": 1.227,
+      "half_life": 76.4,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.5648,
-      "ka": 1.4,
+      "k_clear": 0.009073,
+      "ka": 2.8738,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2315,7 +2325,7 @@
       "half_life": 118,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0059,
-      "ka": 1.4,
+      "ka": 3.1478,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2360,7 +2370,7 @@
       "half_life": 1.841,
       "volume_of_distribution": 1.2,
       "k_clear": 0.3765,
-      "ka": 1.4,
+      "ka": 1.0775,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2401,10 +2411,10 @@
       }
     ],
     "parameters": {
-      "half_life": 2.25,
+      "half_life": 15,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.3081,
-      "ka": 1.4,
+      "k_clear": 0.04621,
+      "ka": 2.7768,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2487,9 +2497,9 @@
     ],
     "parameters": {
       "half_life": 14.5,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 3.21,
       "k_clear": 0.0478,
-      "ka": 13.5984,
+      "ka": 3.0058,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2684,7 +2694,7 @@
       "half_life": 2.614,
       "volume_of_distribution": 3.2,
       "k_clear": 0.2652,
-      "ka": 0.4017,
+      "ka": 1.7952,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -2731,9 +2741,9 @@
     ],
     "parameters": {
       "half_life": 48,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.1,
       "k_clear": 0.0144,
-      "ka": 1.4,
+      "ka": 3.7144,
       "bioavailability": 0.5
     },
     "ddi_class": "benzodiazepine",
@@ -2771,10 +2781,10 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 23,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
-      "ka": 1.4,
+      "k_clear": 0.030137,
+      "ka": 5.1762,
       "bioavailability": 0.75
     },
     "ddi_class": "benzodiazepine",
@@ -2853,7 +2863,7 @@
       "volume_of_distribution": 1.28,
       "k_clear": 0.1155,
       "ka": 3.537,
-      "bioavailability": 0.75
+      "bioavailability": 0.8
     },
     "duration_phases": {
       "oral": {
@@ -2892,7 +2902,7 @@
     ],
     "parameters": {
       "half_life": 22.5,
-      "volume_of_distribution": 3.2,
+      "volume_of_distribution": 4.97,
       "k_clear": 0.0308,
       "ka": 0.9604,
       "bioavailability": 1
@@ -2980,9 +2990,9 @@
       }
     ],
     "parameters": {
-      "half_life": 1.841,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.3765,
+      "half_life": 48,
+      "volume_of_distribution": 0.7,
+      "k_clear": 0.014441,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -3027,10 +3037,10 @@
       }
     ],
     "parameters": {
-      "half_life": 1.534,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.4518,
-      "ka": 1.4,
+      "half_life": 15,
+      "volume_of_distribution": 4.0,
+      "k_clear": 0.04621,
+      "ka": 2.7768,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -3078,9 +3088,9 @@
     ],
     "parameters": {
       "half_life": 10,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.7,
       "k_clear": 0.0693,
-      "ka": 1.4,
+      "ka": 0.7495,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -3122,11 +3132,11 @@
       }
     ],
     "parameters": {
-      "half_life": 0.25,
-      "volume_of_distribution": 1.2,
-      "k_clear": 2.7726,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 3.7,
+      "volume_of_distribution": 1.1,
+      "k_clear": 0.187337,
+      "ka": 2.264,
+      "bioavailability": 0.95
     },
     "duration_phases": {
       "general": {
@@ -3166,10 +3176,10 @@
       }
     ],
     "parameters": {
-      "half_life": 11,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.063,
-      "ka": 1.4,
+      "half_life": 9.2,
+      "volume_of_distribution": 0.97,
+      "k_clear": 0.075342,
+      "ka": 1.6047,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -3206,10 +3216,10 @@
       }
     ],
     "parameters": {
-      "half_life": 9.5,
+      "half_life": 11.0,
       "volume_of_distribution": 3.2,
-      "k_clear": 0.073,
-      "ka": 1.4,
+      "k_clear": 0.063013,
+      "ka": 1.1332,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -3257,7 +3267,7 @@
     ],
     "parameters": {
       "half_life": 2.5,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 5.6,
       "k_clear": 0.2773,
       "ka": 13.6121,
       "bioavailability": 0.95
@@ -3298,7 +3308,8 @@
       "strong": 30,
       "danger": 48,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_tilidine",
@@ -3322,11 +3333,11 @@
       }
     ],
     "parameters": {
-      "half_life": 4,
-      "volume_of_distribution": 3,
-      "k_clear": 0.1733,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 3.5,
+      "volume_of_distribution": 3.93,
+      "k_clear": 0.198042,
+      "ka": 3.9343,
+      "bioavailability": 0.07
     },
     "duration_phases": {
       "general": {
@@ -3396,7 +3407,7 @@
     ],
     "parameters": {
       "half_life": 15.75,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 2.5,
       "k_clear": 0.044,
       "ka": 60.0,
       "bioavailability": 1.0
@@ -3411,7 +3422,19 @@
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
     "zh_name": "硫喷妥钠",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 70,
+      "common": 210,
+      "strong": 350,
+      "danger": 700,
+      "scope": "single",
+      "estimated": true,
+      "source": "Pentothal USPI / SmPC: induction 3-5mg/kg IV (70kg=210-350mg)",
+      "max_single": 350,
+      "danger_single": 700
+    }
   },
   {
     "drug_id": "journal_alphenal",
@@ -3466,9 +3489,9 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 24,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
+      "k_clear": 0.028881,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -3514,7 +3537,7 @@
       "half_life": 5,
       "volume_of_distribution": 12,
       "k_clear": 0.1386,
-      "ka": 1.4,
+      "ka": 1.875,
       "bioavailability": 0.75
     },
     "journal_group": "china_class2",
@@ -3583,7 +3606,7 @@
       "half_life": 100,
       "volume_of_distribution": 1.2,
       "k_clear": 0.0069,
-      "ka": 1.4,
+      "ka": 1.5532,
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
@@ -3625,10 +3648,10 @@
     ],
     "parameters": {
       "half_life": 35,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 0.8,
       "k_clear": 0.0198,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.85
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
@@ -3668,14 +3691,26 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 40,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
+      "k_clear": 0.017329,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 200,
+      "danger": 400,
+      "scope": "single",
+      "estimated": true,
+      "source": "Historical butobarbital (Soneryl) hypnotic dose 100-200mg",
+      "max_single": 200,
+      "danger_single": 400
+    }
   },
   {
     "drug_id": "journal_butorphanol",
@@ -3702,11 +3737,11 @@
       }
     ],
     "parameters": {
-      "half_life": 5.5,
-      "volume_of_distribution": 3,
-      "k_clear": 0.126,
+      "half_life": 4.7,
+      "volume_of_distribution": 6.96,
+      "k_clear": 0.147478,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.08
     },
     "ddi_class": "opioid",
     "journal_group": "china_class2",
@@ -3741,9 +3776,9 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
+      "half_life": 12,
+      "volume_of_distribution": 0.5,
+      "k_clear": 0.057762,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -3780,9 +3815,9 @@
       }
     ],
     "parameters": {
-      "half_life": 2.2,
-      "volume_of_distribution": 3,
-      "k_clear": 0.3151,
+      "half_life": 2.7,
+      "volume_of_distribution": 5.8,
+      "k_clear": 0.256721,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -3877,7 +3912,19 @@
       "bioavailability": 1.0
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 7,
+      "common": 14,
+      "strong": 21,
+      "danger": 42,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL: Amidate (etomidate) 0.2-0.3mg/kg IV, range 0.2-0.6",
+      "max_single": 42,
+      "danger_single": 42
+    }
   },
   {
     "drug_id": "journal_fenproporex",
@@ -3903,7 +3950,7 @@
       "half_life": 5,
       "volume_of_distribution": 3.2,
       "k_clear": 0.1386,
-      "ka": 1.4,
+      "ka": 1.875,
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
@@ -3950,7 +3997,19 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 100,
+      "common": 200,
+      "strong": 400,
+      "danger": 800,
+      "scope": "single",
+      "estimated": true,
+      "source": "Historical heptabarbital (Medomin) hypnotic dose 200-400mg",
+      "max_single": 400,
+      "danger_single": 800
+    }
   },
   {
     "drug_id": "journal_lefetamine",
@@ -3976,7 +4035,19 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 75,
+      "strong": 150,
+      "danger": 300,
+      "scope": "daily",
+      "estimated": true,
+      "source": "INCB S-DDD lefetamine 75mg; Santenol 50mg tablets / 60mg IM",
+      "max_single": 60,
+      "danger_single": 120
+    }
   },
   {
     "drug_id": "journal_mazindol",
@@ -4003,8 +4074,8 @@
       "half_life": 11.5,
       "volume_of_distribution": 3.2,
       "k_clear": 0.0603,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 2.5593,
+      "bioavailability": 0.93
     },
     "ddi_class": "stimulant",
     "journal_group": "china_class2",
@@ -4038,9 +4109,9 @@
       }
     ],
     "parameters": {
-      "half_life": 5,
+      "half_life": 3.3,
       "volume_of_distribution": 3.2,
-      "k_clear": 0.1386,
+      "k_clear": 0.210045,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -4081,10 +4152,10 @@
     ],
     "parameters": {
       "half_life": 34,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 2.5,
       "k_clear": 0.0204,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.5
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
@@ -4125,9 +4196,9 @@
     ],
     "parameters": {
       "half_life": 10,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 0.73,
       "k_clear": 0.0693,
-      "ka": 1.4,
+      "ka": 1.2148,
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
@@ -4206,14 +4277,26 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
+      "half_life": 1.5,
+      "volume_of_distribution": 1.1,
+      "k_clear": 0.462098,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 35,
+      "common": 70,
+      "strong": 105,
+      "danger": 210,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL: Brevital (methohexital) induction ~1-1.5mg/kg IV",
+      "max_single": 105,
+      "danger_single": 210
+    }
   },
   {
     "drug_id": "journal_nalbuphine",
@@ -4236,10 +4319,10 @@
     ],
     "parameters": {
       "half_life": 5,
-      "volume_of_distribution": 3,
+      "volume_of_distribution": 4.2,
       "k_clear": 0.1386,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 4.6393,
+      "bioavailability": 0.12
     },
     "ddi_class": "opioid",
     "journal_group": "china_class2",
@@ -4281,7 +4364,7 @@
     ],
     "parameters": {
       "half_life": 105,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 1.1,
       "k_clear": 0.0066,
       "ka": 6.968,
       "bioavailability": 1.0
@@ -4319,10 +4402,10 @@
       }
     ],
     "parameters": {
-      "half_life": 21.5,
+      "half_life": 3.7,
       "volume_of_distribution": 12,
-      "k_clear": 0.0322,
-      "ka": 1.4,
+      "k_clear": 0.187337,
+      "ka": 1.6294,
       "bioavailability": 0.75
     },
     "journal_group": "china_class2",
@@ -4395,7 +4478,20 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 250,
+      "common": 500,
+      "strong": 750,
+      "danger": 1500,
+      "scope": "daily",
+      "estimated": true,
+      "source": "ATC N05CA22 proxibarbal; historical 250mg units TID",
+      "max_daily": 750,
+      "max_single": 250,
+      "danger_single": 500
+    }
   },
   {
     "drug_id": "journal_talbutal",
@@ -4460,16 +4556,28 @@
       }
     ],
     "parameters": {
-      "half_life": 14.3,
-      "volume_of_distribution": 1.2,
-      "k_clear": 0.0485,
+      "half_life": 12.9,
+      "volume_of_distribution": 2.16,
+      "k_clear": 0.053732,
       "ka": 1.4,
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
     "zh_name": "硫戊巴比妥",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 70,
+      "common": 210,
+      "strong": 350,
+      "danger": 700,
+      "scope": "single",
+      "estimated": true,
+      "source": "Historical Surital (thiamylal) induction 3-5mg/kg IV, equipotent to thiopental",
+      "max_single": 350,
+      "danger_single": 700
+    }
   },
   {
     "drug_id": "journal_vinbarbital",
@@ -4487,10 +4595,10 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 23.5,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
-      "ka": 1.4,
+      "k_clear": 0.029496,
+      "ka": 2.89,
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
@@ -4529,13 +4637,25 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 23.5,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
-      "ka": 1.4,
+      "k_clear": 0.029496,
+      "ka": 2.89,
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 50,
+      "common": 100,
+      "strong": 150,
+      "danger": 300,
+      "scope": "single",
+      "estimated": true,
+      "source": "WHO ATC/DDD N05CA08: vinylbital DDD 0.15g oral; INCB S-DDD 150mg",
+      "max_single": 150,
+      "danger_single": 300
+    }
   }
 ]
