@@ -679,13 +679,13 @@
       "severity": "caution",
       "mechanism": "metabolic_hepatic",
       "dose_weighted": false,
-      "zh_cn": "加重脱水、体温调节紊乱与肝脏负担，且削弱体验清晰度。",
-      "zh_tw": "加重脫水、體溫調節紊亂與肝臟負擔，且削弱體驗清晰度。",
-      "en": "Worsens dehydration, thermoregulation stress, and liver load.",
-      "ja": "脱水・体温調節異常・肝臓負荷が悪化します。",
+      "zh_cn": "乙醇抑制 MDMA 肝脏代谢并叠加肝毒性负担，同时加重脱水与体温调节紊乱。",
+      "zh_tw": "乙醇抑制 MDMA 肝臟代謝並疊加肝毒性負擔，同時加重脫水與體溫調節紊亂。",
+      "en": "Ethanol impairs hepatic MDMA clearance and increases hepatotoxic load while worsening dehydration and thermoregulation.",
+      "ja": "エタノールは MDMA の肝代謝負荷と肝毒性リスクを高め、脱水や体温調節障害も悪化させます。",
       "sources": [
-        "TripSit Drug Combinations Chart",
-        "PsychonautWiki: MDMA & Alcohol Hydration/Thermoregulation"
+        "Hernández-López et al., J Pharmacol Exp Ther 2002 (MDMA-Ethanol Interaction)",
+        "TripSit Drug Combinations Chart"
       ],
       "reviewed_at": "2026-12"
     },
@@ -708,12 +708,12 @@
       "a": "mdma_empathogen",
       "b": "ssri",
       "severity": "caution",
-      "mechanism": "serotonin_toxicity",
+      "mechanism": "psychedelic_modulation",
       "dose_weighted": false,
-      "zh_cn": "SSRI 会大幅钝化 MDMA 效应，切勿因此盲目加量以免引发毒性。",
-      "zh_tw": "SSRI 會大幅鈍化 MDMA 效應，切勿因此盲目加量以免引發毒性。",
-      "en": "SSRIs strongly blunt MDMA effects; do not escalate dose to compensate.",
-      "ja": "SSRI により MDMA の作用が著しく減弱しますが、補うための増量は毒性リスクを高めるため避けてください。",
+      "zh_cn": "SSRI 竞争 SERT 通道并大幅钝化 MDMA 效应，切勿因此盲目加量以免引发血清素毒性。",
+      "zh_tw": "SSRI 競爭 SERT 通道並大幅鈍化 MDMA 效應，切勿因此盲目加量以免引發血清素毒性。",
+      "en": "SSRIs block SERT uptake and strongly blunt MDMA effects; do not escalate dose to compensate due to toxicity risk.",
+      "ja": "SSRI は SERT を阻害して MDMA の作用を著しく減弱させます。補うための増量は毒性リスクを高めるため避けてください。",
       "sources": [
         "Liechti et al., Neuropsychopharmacology 2000 (Citalopram Attenuation of MDMA)",
         "TripSit Drug Combinations Chart"
