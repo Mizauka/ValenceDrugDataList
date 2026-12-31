@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "valence-official-core",
+  "name": "Valence Standard Drug Library",
+  "version": "0.3.0",
+  "description": "Curated HRT, OTC, general prescription, psychiatric, and Class I/II scheduled medication reference datasets (research chemicals excluded).",
+  "author": "Mizauka",
+  "homepage": "https://github.com/Mizauka/ValenceDrugDataList",
+  "license": "CC-BY-SA-4.0",
+  "datasets": [
+    {
+      "id": "hrt",
+      "name": "HRT & Endocrine",
+      "name_i18n": {
+        "zh_cn": "激素替代 / 内分泌",
+        "zh_tw": "荷爾蒙替代 / 內分泌",
+        "en": "HRT & Endocrine",
+        "ja": "ホルモン療法・内分泌"
+      },
+      "path": "assets/data/hrtDrugs.json",
+      "kind": "hrt",
+      "default_enabled": true
+    },
+    {
+      "id": "general_otc",
+      "name": "General OTC & Supplements",
+      "name_i18n": {
+        "zh_cn": "常规非处方药与补剂",
+        "zh_tw": "常規非處方藥與補充劑",
+        "en": "General OTC & Supplements",
+        "ja": "一般用医薬品・サプリメント"
+      },
+      "path": "assets/data/general/general_otc_supplements.json",
+      "kind": "general_otc",
+      "default_enabled": true
+    },
+    {
+      "id": "general_prescription",
+      "name": "General Prescription",
+      "name_i18n": {
+        "zh_cn": "常规临床处方药",
+        "zh_tw": "常規臨床處方藥",
+        "en": "General Prescription",
+        "ja": "一般処方薬"
+      },
+      "path": "assets/data/general/general_prescription.json",
+      "kind": "general_prescription",
+      "default_enabled": true
+    },
+    {
+      "id": "journal_common",
+      "name": "Common Everyday Substances",
+      "name_i18n": {
+        "zh_cn": "常见日常物质",
+        "zh_tw": "常見日常物質",
+        "en": "Common Everyday Substances",
+        "ja": "一般的な日常物質"
+      },
+      "path": "assets/data/journal/common_psychoactive.json",
+      "kind": "journal_common",
+      "journal_group": "common",
+      "default_enabled": true
+    },
+    {
+      "id": "journal_prescription",
+      "name": "Psychiatric Prescription",
+      "name_i18n": {
+        "zh_cn": "精神科处方药",
+        "zh_tw": "精神科處方藥",
+        "en": "Psychiatric Prescription",
+        "ja": "精神科処方薬"
+      },
+      "path": "assets/data/journal/prescription_psychiatric.json",
+      "kind": "journal_prescription",
+      "journal_group": "prescription",
+      "default_enabled": true
+    },
+    {
+      "id": "journal_china_class2",
+      "name": "Class II Psychotropic Medications",
+      "name_i18n": {
+        "zh_cn": "第二类精神药品",
+        "zh_tw": "第二類精神藥品",
+        "en": "Class II Psychotropic Medications",
+        "ja": "第二種向精神薬"
+      },
+      "path": "assets/data/journal/china_class2.json",
+      "kind": "journal_class2",
+      "journal_group": "china_class2",
+      "default_enabled": true
+    },
+    {
+      "id": "journal_china_class1",
+      "name": "Class I Controlled Medications & Substances",
+      "name_i18n": {
+        "zh_cn": "麻醉药品与第一类精神药品",
+        "zh_tw": "麻醉藥品與第一類精神藥品",
+        "en": "Class I Controlled Medications & Substances",
+        "ja": "麻薬・第一種向精神薬"
+      },
+      "path": "assets/data/journal/china_class1.json",
+      "kind": "journal_class1",
+      "journal_group": "china_class1",
+      "default_enabled": false
+    }
+  ],
+  "ddi": [
+    "assets/data/ddi/base.json",
+    "assets/data/ddi/journal.json"
+  ],
+  "inserts": [
+    "assets/data/inserts/hrt.json",
+    "assets/data/inserts/general_otc_supplements.json",
+    "assets/data/inserts/general_prescription.json",
+    "assets/data/inserts/common_psychoactive.json",
+    "assets/data/inserts/prescription_psychiatric.json",
+    "assets/data/inserts/china_class2.json",
+    "assets/data/inserts/china_class1.json"
+  ]
+}

@@ -4,6 +4,7 @@ class ValenceDrugAssets {
   const ValenceDrugAssets._();
 
   static const String packagePrefix = 'packages/valence_drug_data_list/';
+  static const String libraryManifest = '${packagePrefix}valence_library.json';
 
   // Core medical & HRT datasets
   static const String hrtDrugs = '${packagePrefix}assets/data/hrtDrugs.json';
@@ -21,8 +22,6 @@ class ValenceDrugAssets {
       '${packagePrefix}assets/data/journal/china_class2.json';
   static const String journalChinaClass1 =
       '${packagePrefix}assets/data/journal/china_class1.json';
-  static const String journalBlackZone =
-      '${packagePrefix}assets/data/journal/black_zone.json';
 
   // Drug-Drug Interaction (DDI) datasets
   static const String ddiBase = '${packagePrefix}assets/data/ddi/base.json';
@@ -44,8 +43,6 @@ class ValenceDrugAssets {
       '${packagePrefix}assets/data/inserts/china_class2.json';
   static const String insertJournalChinaClass1 =
       '${packagePrefix}assets/data/inserts/china_class1.json';
-  static const String insertJournalBlackZone =
-      '${packagePrefix}assets/data/inserts/black_zone.json';
 
   static const Map<String, String> insertAssetsByShard = {
     'hrt': insertHrt,
@@ -55,7 +52,6 @@ class ValenceDrugAssets {
     'prescription': insertJournalPrescription,
     'china_class2': insertJournalChinaClass2,
     'china_class1': insertJournalChinaClass1,
-    'black_zone': insertJournalBlackZone,
   };
 
   static const List<String> coreDrugAssets = [
@@ -69,7 +65,6 @@ class ValenceDrugAssets {
     'prescription': journalPrescription,
     'china_class2': journalChinaClass2,
     'china_class1': journalChinaClass1,
-    'black_zone': journalBlackZone,
   };
 
   static const List<String> ddiAssets = [ddiBase, ddiJournal];
