@@ -149,6 +149,16 @@
       "strong": 400,
       "danger": 700,
       "source": "FDA OTC Monograph / PsychonautWiki"
+    },
+    "active_metabolite": {
+      "name": "Dextrorphan",
+      "zh_name": "右啡烷",
+      "formation_frac": 0.65,
+      "half_life": 4.0,
+      "volume_of_distribution": 1.5,
+      "molecular_weight": 257.37,
+      "potency_ratio": 1.2,
+      "ddi_class": "dissociative"
     }
   },
   {
@@ -467,6 +477,16 @@
       "danger": 40,
       "max_daily": 40,
       "source": "FDA DailyMed SPL (Valium)"
+    },
+    "active_metabolite": {
+      "name": "Nordiazepam",
+      "zh_name": "去甲地西泮",
+      "formation_frac": 0.6,
+      "half_life": 100.0,
+      "volume_of_distribution": 1.1,
+      "molecular_weight": 270.71,
+      "potency_ratio": 0.75,
+      "ddi_class": "benzodiazepine"
     }
   },
   {

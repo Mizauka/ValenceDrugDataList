@@ -231,6 +231,16 @@
       "danger": 16,
       "max_daily": 16,
       "source": "FDA DailyMed SPL (Risperdal)"
+    },
+    "active_metabolite": {
+      "name": "9-Hydroxyrisperidone",
+      "zh_name": "9-羟利培酮",
+      "formation_frac": 0.7,
+      "half_life": 23.0,
+      "volume_of_distribution": 2.0,
+      "molecular_weight": 426.48,
+      "potency_ratio": 1.0,
+      "ddi_class": "antipsychotic"
     }
   },
   {
@@ -685,6 +695,17 @@
       "danger": 100,
       "max_daily": 80,
       "source": "FDA DailyMed SPL (Prozac)"
+    },
+    "ddi_washout_h": 840.0,
+    "active_metabolite": {
+      "name": "Norfluoxetine",
+      "zh_name": "去甲氟西汀",
+      "formation_frac": 0.75,
+      "half_life": 240.0,
+      "volume_of_distribution": 20.0,
+      "molecular_weight": 295.3,
+      "potency_ratio": 1.0,
+      "ddi_class": "ssri"
     }
   },
   {
@@ -1529,6 +1550,16 @@
       "danger": 375,
       "max_daily": 375,
       "source": "FDA DailyMed SPL (Effexor)"
+    },
+    "active_metabolite": {
+      "name": "O-Desmethylvenlafaxine",
+      "zh_name": "去甲文拉法辛",
+      "formation_frac": 0.56,
+      "half_life": 11.0,
+      "volume_of_distribution": 3.4,
+      "molecular_weight": 263.37,
+      "potency_ratio": 1.0,
+      "ddi_class": "ssri"
     }
   },
   {
@@ -2207,7 +2238,8 @@
       "danger": 900,
       "max_daily": 600,
       "source": "UK EMC SmPC (Manerix)"
-    }
+    },
+    "ddi_washout_h": 24.0
   },
   {
     "drug_id": "journal_z_thiothixene",
@@ -3208,7 +3240,8 @@
       "danger": 20,
       "max_daily": 10,
       "source": "FDA DailyMed SPL (Selegiline / Eldepryl)"
-    }
+    },
+    "ddi_washout_h": 336.0
   },
   {
     "drug_id": "journal_desipramine",
@@ -4122,7 +4155,8 @@
       "danger": 180,
       "max_daily": 60,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "ddi_washout_h": 336.0
   },
   {
     "drug_id": "journal_lacosamide",
@@ -5426,7 +5460,8 @@
       "danger": 120,
       "max_daily": 90,
       "source": "FDA DailyMed SPL (Nardil)"
-    }
+    },
+    "ddi_washout_h": 336.0
   },
   {
     "drug_id": "journal_phensuximide",
@@ -6008,7 +6043,8 @@
       "danger": 4,
       "max_daily": 1,
       "source": "FDA DailyMed SPL (Azilect)"
-    }
+    },
+    "ddi_washout_h": 336.0
   },
   {
     "drug_id": "journal_remoxipride",
