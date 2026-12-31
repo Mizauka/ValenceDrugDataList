@@ -18,6 +18,7 @@ dev_dependencies:
 
 flutter:
   assets:
+    - valence_library.json
     - assets/data/hrtDrugs.json
     - assets/data/general/
     - assets/data/journal/

@@ -196,7 +196,7 @@ void main() {
     expect(liTrazodone?['zh_cn'].toString(), isNot(contains('饮酒')));
   });
 
-  test('all 2,970 drugs satisfy canonical model_type, routes, and PK parameter bounds', () {
+  test('all curated drugs satisfy canonical model_type, routes, and PK parameter bounds', () {
     const validModelTypes = {
       'one_compartment',
       'two_compartment',
@@ -369,7 +369,7 @@ void main() {
         }
       }
     }
-    expect(tieredCount, greaterThan(700));
+    expect(tieredCount, greaterThan(150));
 
     var insertCount = 0;
     for (final entry in ValenceDrugAssets.insertAssetsByShard.entries) {
@@ -405,6 +405,57 @@ void main() {
         insertCount++;
       });
     }
-    expect(insertCount, greaterThan(1000));
+    expect(insertCount, greaterThan(450));
+  });
+
+  test('valence_library.json manifest is valid and excludes black_zone / RC entries', () {
+    final manifestFile = File('valence_library.json');
+    expect(manifestFile.existsSync(), isTrue);
+    final manifest = jsonDecode(manifestFile.readAsStringSync()) as Map<String, dynamic>;
+
+    expect(manifest['schema_version'], equals(1));
+    expect((manifest['id'] as String?)?.isNotEmpty, isTrue);
+    expect((manifest['name'] as String?)?.isNotEmpty, isTrue);
+    expect((manifest['version'] as String?)?.isNotEmpty, isTrue);
+
+    final datasets = manifest['datasets'] as List<dynamic>;
+    expect(datasets.length, equals(7));
+    final seenDatasetIds = <String>{};
+    final allDrugIds = <String>{};
+    for (final raw in datasets) {
+      final ds = Map<String, dynamic>.from(raw as Map);
+      final id = ds['id'] as String;
+      final path = ds['path'] as String;
+      expect(seenDatasetIds.add(id), isTrue, reason: 'Duplicate dataset id $id');
+      expect(File(path).existsSync(), isTrue, reason: 'Missing dataset $path');
+      final arr = jsonDecode(File(path).readAsStringSync()) as List<dynamic>;
+      expect(arr, isNotEmpty);
+      for (final item in arr) {
+        allDrugIds.add((item as Map)['drug_id'].toString());
+      }
+    }
+
+    // Ensure black_zone and known RC substances are absent
+    expect(File('assets/data/journal/black_zone.json').existsSync(), isFalse);
+    expect(File('assets/data/inserts/black_zone.json').existsSync(), isFalse);
+    for (final forbiddenRc in [
+      'journal_25i_nbome',
+      'journal_4_aco_dmt',
+      'journal_2_fdck',
+      'journal_clonazolam',
+      'journal_jwh_018',
+      'journal_isotonitazene',
+      'journal_o_desmethyltramadol',
+    ]) {
+      expect(allDrugIds.contains(forbiddenRc), isFalse, reason: 'RC $forbiddenRc must be removed');
+    }
+
+    // Ensure DDI and insert files listed in manifest exist
+    for (final path in (manifest['ddi'] as List<dynamic>).cast<String>()) {
+      expect(File(path).existsSync(), isTrue, reason: 'Missing DDI file $path');
+    }
+    for (final path in (manifest['inserts'] as List<dynamic>).cast<String>()) {
+      expect(File(path).existsSync(), isTrue, reason: 'Missing insert file $path');
+    }
   });
 }
