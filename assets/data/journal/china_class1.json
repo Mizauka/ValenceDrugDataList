@@ -1731,7 +1731,7 @@
     "category": "Psychedelic",
     "model_type": "one_compartment",
     "depot_model": false,
-    "dose_unit": "mg",
+    "dose_unit": "mg DMT",
     "routes": [
       {
         "route": "oral",
@@ -1756,7 +1756,20 @@
     },
     "ddi_class": "psychedelic",
     "journal_group": "china_class1",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 20,
+      "common": 35,
+      "strong": 60,
+      "danger": 140,
+      "scope": "single",
+      "estimated": true,
+      "source": "Riba et al. 2001/2003 encapsulated freeze-dried ayahuasca 0.5/0.75/1.0 and 0.6/0.85 mg DMT/kg; 70 kg anchor",
+      "max_single": 70,
+      "danger_single": 140,
+      "note": "mg = DMT equivalent in the brew, not brew volume or vine mass; beta-carboline (harmine/harmaline/THH) content is not expressed by this unit and varies by preparation. 1.0 mg/kg (70 mg at 70 kg) was reported exceedingly high by volunteers; danger is a severity anchor (2x that), not a toxicity threshold."
+    }
   },
   {
     "drug_id": "journal_triazolam",
@@ -4192,17 +4205,17 @@
       "estimated": true,
       "max_daily": 390,
       "danger_single": 300
-    }
+    },
+    "alias_of": "journal_dextropropoxyphene"
   },
   {
     "drug_id": "journal_coca",
     "name": "Coca",
-    "zh_name": "古柯碱",
+    "zh_name": "古柯叶",
     "aliases": [
-      "可卡因",
-      "古柯碱",
       "古柯",
-      "古柯鹼"
+      "coca leaf",
+      "Erythroxylum coca"
     ],
     "category": "Other",
     "model_type": "one_compartment",
@@ -4224,7 +4237,9 @@
       "bioavailability": 0.39
     },
     "journal_group": "china_class1",
-    "ddi_class": "stimulant"
+    "ddi_class": "stimulant",
+    "tiers_not_applicable": "plant_variable",
+    "tiers_note": "Dose basis would be g of dried leaf, but cocaine content of cultivated coca leaf varies approx 0.11-1.02% of dry weight (WHO ECDD 2025) and extraction depends on alkali, chewing duration and preparation (tea approx 1 g/cup vs chewing approx 20-60 g/day). No verifiable single ladder; tiers intentionally absent rather than fabricated."
   },
   {
     "drug_id": "journal_psilocybe_cubensis",
@@ -5065,7 +5080,9 @@
       "bioavailability": 0.75
     },
     "journal_group": "china_class1",
-    "ddi_class": "opioid"
+    "ddi_class": "opioid",
+    "tiers_not_applicable": "precursor_no_dosing",
+    "tiers_note": "Opium alkaloid precursor (to oxycodone/hydrocodone etc.) with no human therapeutic dosing; tiers intentionally absent."
   },
   {
     "drug_id": "journal_trimeperidine",

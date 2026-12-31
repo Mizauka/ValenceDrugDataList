@@ -132,11 +132,11 @@
     },
     {
       "id": "enzyme_inducing_anticonvulsant",
-      "zh_cn": "酶诱导性抗癫痫药",
-      "zh_tw": "酶誘導性抗癲癇藥",
-      "en": "Enzyme-Inducing Anticonvulsants",
-      "ja": "酵素誘導性抗てんかん薬",
-      "examples": "卡马西平 · 苯妥英 · 苯巴比妥 · 扑米酮 · 奥卡西平（弱）· 托吡酯（>200mg/d 弱）· 艾司利卡西平（弱）· 卢非酰胺（弱）"
+      "zh_cn": "酶诱导剂 (CYP / P-gp)",
+      "zh_tw": "酶誘導劑 (CYP / P-gp)",
+      "en": "Enzyme Inducers (CYP / P-gp)",
+      "ja": "酵素誘導薬 (CYP / P-gp)",
+      "examples": "利福平 · 圣约翰草 · 依法韦仑 · 莫达非尼 · 卡马西平 · 苯妥英 · 苯巴比妥 · 扑米酮 · 奥卡西平（弱）· 托吡酯（>200mg/d 弱）"
     },
     {
       "id": "z_drug",

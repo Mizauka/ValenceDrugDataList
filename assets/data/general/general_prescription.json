@@ -31,7 +31,9 @@
       "bioavailability": 0.75
     },
     "general_group": "prescription",
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "tiers_not_applicable": "topical_local",
+    "tiers_note": "Topical/oromucosal local anaesthetic dosed as % formulations; no systemic mg ladder is meaningful. Tiers intentionally absent."
   },
   {
     "drug_id": "journal_chlorzoxazone",
@@ -154,7 +156,9 @@
       "bioavailability": 0.75
     },
     "general_group": "prescription",
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "tiers_not_applicable": "local_infiltration",
+    "tiers_note": "Local anaesthetic dosed by concentration x volume for infiltration/neuraxial block; a systemic mg ladder would misrepresent exposure. Tiers intentionally absent."
   },
   {
     "drug_id": "journal_reserpine",
@@ -876,7 +880,7 @@
   },
   {
     "drug_id": "journal_pseudoephedrine",
-    "name": "Pseudoephrine",
+    "name": "Pseudoephedrine",
     "category": "Stimulant",
     "model_type": "one_compartment",
     "depot_model": false,
@@ -959,7 +963,8 @@
       "danger": 1000,
       "source": "PsychonautWiki"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "alias_of": "journal_meclofenoxate"
   },
   {
     "drug_id": "journal_galantamine",
@@ -2417,7 +2422,9 @@
       "bioavailability": 1.0
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "tiers_not_applicable": "inhaled_mac",
+    "tiers_note": "Inhaled anaesthetic dosed by inspired concentration, not mg: MAC approx 6.0% in oxygen (age-dependent, lower with N2O). A mg ladder cannot represent MAC fraction x time; tiers intentionally absent."
   },
   {
     "drug_id": "journal_dibucaine",
@@ -2453,7 +2460,9 @@
       "bioavailability": 0.75
     },
     "general_group": "prescription",
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "tiers_not_applicable": "topical_local",
+    "tiers_note": "Topical local anaesthetic dosed as % formulations (ointment/cream); no systemic mg ladder is meaningful. Tiers intentionally absent."
   },
   {
     "drug_id": "journal_diclofenac",
@@ -2707,7 +2716,9 @@
       "bioavailability": 1.0
     },
     "ddi_class": "alcohol_ghb",
-    "general_group": "prescription"
+    "general_group": "prescription",
+    "tiers_not_applicable": "inhaled_mac",
+    "tiers_note": "Inhaled anaesthetic dosed by inspired concentration, not mg: MAC approx 1.68% in oxygen (age-dependent). A mg ladder cannot represent MAC fraction x time; tiers intentionally absent."
   },
   {
     "drug_id": "journal_entacapone",
@@ -3209,7 +3220,9 @@
     },
     "ddi_class": "alcohol_ghb",
     "general_group": "prescription",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "tiers_not_applicable": "inhaled_mac",
+    "tiers_note": "Inhaled anaesthetic dosed by inspired concentration, not mg: MAC approx 1.15% in oxygen (age-dependent). A mg ladder cannot represent MAC fraction x time; tiers intentionally absent."
   },
   {
     "drug_id": "journal_isoprenaline",
@@ -4905,7 +4918,9 @@
     },
     "ddi_class": "alcohol_ghb",
     "general_group": "prescription",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "tiers_not_applicable": "inhaled_mac",
+    "tiers_note": "Inhaled anaesthetic dosed by inspired concentration, not mg: MAC approx 2.0% in oxygen (age-dependent). A mg ladder cannot represent MAC fraction x time; tiers intentionally absent."
   },
   {
     "drug_id": "journal_sinomenine",
@@ -5132,8 +5147,7 @@
       "Medihaler-Tetracaine",
       "Metraspray",
       "Pontocaine",
-      "TET150",
-      "四氢大麻酚"
+      "TET150"
     ],
     "category": "Other",
     "model_type": "one_compartment",
@@ -5155,7 +5169,9 @@
       "bioavailability": 0.75
     },
     "general_group": "prescription",
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "tiers_not_applicable": "local_route_dependent",
+    "tiers_note": "Local anaesthetic whose mg exposure differs by orders of magnitude between neuraxial (approx 5-15 mg) and topical use; no single mg ladder is meaningful. Tiers intentionally absent."
   },
   {
     "drug_id": "journal_tetrahydropalmatine",
@@ -5522,7 +5538,9 @@
       "bioavailability": 0.75
     },
     "general_group": "prescription",
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "tiers_not_applicable": "ophthalmic_topical",
+    "tiers_note": "Ophthalmic anticholinergic dosed as % eye drops; systemic mg ladder not applicable. Tiers intentionally absent."
   },
   {
     "drug_id": "journal_trospium_chloride",
@@ -5685,5 +5703,52 @@
     },
     "estimated_pk": true,
     "ddi_class_status": "none_confirmed"
+  },
+  {
+    "drug_id": "journal_rifampin",
+    "name": "Rifampin",
+    "zh_name": "利福平",
+    "aliases": [
+      "rifampicin",
+      "Rifadin",
+      "利福平",
+      "甲哌利福霉素"
+    ],
+    "category": "Other",
+    "model_type": "one_compartment",
+    "depot_model": false,
+    "estimated_pk": true,
+    "molecular_weight": 822.95,
+    "dose_unit": "mg",
+    "routes": [
+      {
+        "route": "oral",
+        "unit": "mg"
+      }
+    ],
+    "parameters": {
+      "half_life": 3.35,
+      "volume_of_distribution": 0.65,
+      "k_clear": 0.20691,
+      "ka": 1.0,
+      "bioavailability": 0.68
+    },
+    "general_group": "prescription",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 300,
+      "common": 600,
+      "strong": 600,
+      "danger": 1200,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL (Rifadin): TB adults 10 mg/kg once daily, max 600 mg/day; single 600 mg half-life 3.35 h, IV Vss 0.64-0.66 L/kg; oral F approx 0.68 (literature), Tmax approx 2 h so ka estimated",
+      "max_daily": 1200,
+      "max_single": 600,
+      "danger_single": 1200,
+      "note": "max_daily 1200 reflects short-course meningococcal prophylaxis 600 mg BID; TB dosing must not exceed 600 mg/day. Repeated dosing autoinduces metabolism and half-life falls to approx 2-3 h; the single-dose half-life is retained here."
+    },
+    "ddi_class": "enzyme_inducing_anticonvulsant",
+    "ddi_note": "Potent inducer of CYP3A4/2C9/2C19/2B6/1A2, P-gp and UGTs (not an anticonvulsant). Placed in the enzyme_inducing_anticonvulsant class, whose id is retained for compatibility while its label now reads enzyme inducer. Induction builds over days and persists approx 2 weeks after stopping; a single-dose PK curve does not capture induction onset/offset."
   }
 ]

@@ -781,7 +781,8 @@
       "source": "Clinical Nootropic Monograph"
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "alias_of": "journal_omberacetam"
   },
   {
     "drug_id": "journal_theobromine",

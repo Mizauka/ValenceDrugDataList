@@ -3389,7 +3389,9 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "estimated_pk": true
+    "estimated_pk": true,
+    "tiers_not_applicable": "combination_no_dosing",
+    "tiers_note": "Historical amphetamine + chloral hydrate combination product; no verifiable independent dosing basis found, so no ladder is asserted."
   },
   {
     "drug_id": "journal_thiopental",
@@ -3463,7 +3465,9 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_aprobarbital",
@@ -3580,7 +3584,9 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_butabarbital",
@@ -4448,7 +4454,9 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_proxibarbal",

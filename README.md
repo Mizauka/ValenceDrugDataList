@@ -24,12 +24,12 @@ Every standard Valence Drug Library repository contains a root [`valence_library
 
 ## Datasets (`assets/data/`)
 
-Research chemicals (RCs) and experimental designer substances are excluded. This catalog retains clinical medications, common everyday substances, HRT/endocrine drugs, psychiatric prescriptions, and Class I / II scheduled medications:
+Research chemicals (RCs) and experimental designer substances are excluded. This catalog retains clinical medications, common everyday substances, HRT/endocrine drugs, psychiatric prescriptions, and Class I / II scheduled medications (**588 substances** in total; per-dataset counts are also declared as `count` / `substance_count` in `valence_library.json`):
 
 - **HRT & Endocrine**: `assets/data/hrtDrugs.json` (18)
 - **General Medical**:
-  - `assets/data/general/general_otc_supplements.json` (42)
-  - `assets/data/general/general_prescription.json` (133)
+  - `assets/data/general/general_otc_supplements.json` (43)
+  - `assets/data/general/general_prescription.json` (134)
 - **Psychiatric & Scheduled**:
   - `assets/data/journal/common_psychoactive.json` (17)
   - `assets/data/journal/prescription_psychiatric.json` (195)
@@ -50,6 +50,24 @@ Each drug carries at most one `ddi_class`. Three states are distinguished:
   This does not mean the drug has no interactions at all.
 - Neither field — **not yet reviewed**; absence must never be read as
   "confirmed no class".
+
+A drug may additionally carry `secondary_ddi_classes: [...]` for a second,
+independent interaction mechanism (e.g. St John's wort is primarily `ssri`
+for serotonergic risk and secondarily an enzyme inducer; phenobarbital is
+primarily an enzyme inducer and secondarily `alcohol_ghb`). Pairing must
+consider primary ∪ secondary classes on both sides and take the highest
+severity. The class id `enzyme_inducing_anticonvulsant` is a legacy name
+retained for compatibility: its label is now "Enzyme Inducers (CYP / P-gp)"
+and it also covers non-anticonvulsant inducers such as rifampin, St John's
+wort, efavirenz and modafinil. `alias_of: "<drug_id>"` marks a same-substance
+duplicate entry (brand/USAN/synonym) whose canonical entry is the target.
+
+Entries without `dosage_tiers` must say why: `tiers_not_applicable` (dosing
+basis incompatible with an mg ladder, e.g. `inhaled_mac`, `topical_local`,
+`plant_variable`, `metabolite_no_dosing`) or
+`tiers_status: "no_verifiable_data"` (reviewed, no verifiable human dosing
+source), each with a `tiers_note`. Absence of tiers without either marker
+means not yet reviewed and must not occur in this catalog.
 
 Estrogens, lamotrigine, and valproate have dedicated classes (`estrogen`,
 `lamotrigine`, `valproate`) split out of `hrt_endocrine` /

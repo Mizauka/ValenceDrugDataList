@@ -837,11 +837,12 @@ void main() {
       expect(byId[tca]!['ddi_class'], 'sedating_antidepressant', reason: '$tca is a TCA, not SSRI');
     }
     for (final cleared in [
-      'journal_tianeptine', 'journal_noscapine', 'journal_sinomenine',
-      'journal_trimebutine', 'journal_thebaine',
+      'journal_noscapine', 'journal_sinomenine', 'journal_trimebutine',
     ]) {
       expect(byId[cleared]!['ddi_class'], isNull, reason: '$cleared must not be opioid class');
     }
+    // Tianeptine is a mu-opioid agonist despite its antidepressant marketing
+    expect(byId['journal_tianeptine']!['ddi_class'], 'opioid');
 
     // ddi_class_status: only 'none_confirmed', mutually exclusive with ddi_class.
     // Absence of both fields means "not yet reviewed", never "confirmed none".
@@ -859,9 +860,107 @@ void main() {
       }
     }
     expect(noneConfirmed, greaterThanOrEqualTo(30));
-    expect(unreviewed, greaterThan(100),
-        reason: 'unreviewed remainder must stay explicitly unmarked');
+    // Round-2 review classified every entry: the only entry with neither
+    // ddi_class nor none_confirmed is efavirenz, which is secondary-class-only.
+    expect(unreviewed, equals(1),
+        reason: 'only secondary-class-only efavirenz may lack a primary class');
+    expect(byId['journal_efavirenz']!['secondary_ddi_classes'],
+        contains('enzyme_inducing_anticonvulsant'));
     expect(byId['journal_aspirin']!['ddi_class_status'], 'none_confirmed');
     expect(byId['journal_oxytocin']!['ddi_class_status'], 'none_confirmed');
+  });
+
+  test('tiers absence markers, alias_of, secondary classes, rifampin/SJW', () {
+    final byId = <String, Map<String, dynamic>>{};
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = Map<String, dynamic>.from(raw as Map);
+        byId[m['drug_id'].toString()] = m;
+      }
+    }
+    expect(byId.length, equals(588));
+
+    const validTiersNotApplicable = {
+      'inhaled_mac',
+      'topical_local',
+      'local_infiltration',
+      'local_route_dependent',
+      'ophthalmic_topical',
+      'plant_variable',
+      'metabolite_no_dosing',
+      'precursor_no_dosing',
+      'research_no_dosing',
+      'combination_no_dosing',
+    };
+    var tiered = 0;
+    var markedAbsent = 0;
+    for (final entry in byId.entries) {
+      final d = entry.value;
+      if (d['dosage_tiers'] != null) {
+        tiered++;
+        expect(d['tiers_not_applicable'], isNull,
+            reason: '${entry.key} has tiers and tiers_not_applicable');
+        expect(d['tiers_status'], isNull,
+            reason: '${entry.key} has tiers and tiers_status');
+      } else {
+        // No tiers must be an explicit reviewed state, never unreviewed.
+        final na = d['tiers_not_applicable']?.toString();
+        final status = d['tiers_status']?.toString();
+        expect(
+          (na != null && validTiersNotApplicable.contains(na)) ||
+              status == 'no_verifiable_data',
+          isTrue,
+          reason: '${entry.key} lacks tiers and a valid absence marker '
+              '(tiers_not_applicable=$na, tiers_status=$status)',
+        );
+        expect((d['tiers_note']?.toString().trim() ?? ''), isNotEmpty,
+            reason: '${entry.key} absence marker needs a tiers_note');
+        markedAbsent++;
+      }
+      // alias_of target must exist and not itself be an alias
+      final aliasOf = d['alias_of']?.toString();
+      if (aliasOf != null) {
+        expect(byId.containsKey(aliasOf), isTrue,
+            reason: '${entry.key} alias_of missing target $aliasOf');
+        expect(byId[aliasOf]!['alias_of'], isNull,
+            reason: '${entry.key} alias_of chain via $aliasOf');
+      }
+      // secondary classes: no duplicates, not equal to primary
+      final secondary = (d['secondary_ddi_classes'] as List?) ?? const [];
+      expect(secondary.toSet().length, equals(secondary.length),
+          reason: '${entry.key} duplicate secondary_ddi_classes');
+      expect(secondary.contains(d['ddi_class']), isFalse,
+          reason: '${entry.key} secondary repeats primary ddi_class');
+    }
+    expect(tiered + markedAbsent, equals(588));
+    expect(markedAbsent, equals(24));
+
+    // Same-substance duplicates canonicalise to the generic/INN entry
+    expect(byId['journal_noopept']!['alias_of'], 'journal_omberacetam');
+    expect(byId['journal_centrophenoxine']!['alias_of'],
+        'journal_meclofenoxate');
+    expect(byId['journal_propoxyphene']!['alias_of'],
+        'journal_dextropropoxyphene');
+
+    // Ayahuasca tiers are declared as mg DMT equivalent
+    expect(byId['journal_ayahuasca']!['dose_unit'], 'mg DMT');
+    expect(
+        (byId['journal_ayahuasca']!['dosage_tiers'] as Map)['common'], 35);
+    expect(byId['journal_coca']!['tiers_not_applicable'], 'plant_variable');
+    expect(byId['journal_desflurane']!['tiers_not_applicable'],
+        'inhaled_mac');
+
+    // Enzyme inducers: rifampin primary, St John's wort dual mechanism.
+    // Class id enzyme_inducing_anticonvulsant is a retained legacy name.
+    expect(byId['journal_rifampin']!['ddi_class'],
+        'enzyme_inducing_anticonvulsant');
+    expect(byId['journal_st_johns_wort']!['ddi_class'], 'ssri');
+    expect(byId['journal_st_johns_wort']!['secondary_ddi_classes'],
+        contains('enzyme_inducing_anticonvulsant'));
   });
 }

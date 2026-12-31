@@ -906,7 +906,9 @@
     },
     "journal_group": "prescription",
     "estimated_pk": true,
-    "ddi_class": "stimulant"
+    "ddi_class": "stimulant",
+    "tiers_not_applicable": "metabolite_no_dosing",
+    "tiers_note": "Active metabolite of bupropion; not dosed as a drug in its own right, so no independent dosing ladder exists."
   },
   {
     "drug_id": "journal_amitriptyline",
@@ -981,7 +983,9 @@
     },
     "ddi_class": "gaba_b_agonist",
     "journal_group": "prescription",
-    "zh_name": "阿巴氯芬酯"
+    "zh_name": "阿巴氯芬酯",
+    "tiers_not_applicable": "research_no_dosing",
+    "tiers_note": "Investigational arbaclofen prodrug; no approved product or verifiable human dosing regimen found in round-2 review, so no ladder is asserted."
   },
   {
     "drug_id": "journal_aripiprazole",
@@ -3525,7 +3529,9 @@
     "journal_group": "prescription",
     "zh_name": "地美昔替林",
     "estimated_pk": true,
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_deprenyl",
@@ -3980,7 +3986,9 @@
     },
     "journal_group": "prescription",
     "zh_name": "依托哌酮",
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_felbamate",
@@ -4048,7 +4056,9 @@
     },
     "journal_group": "prescription",
     "estimated_pk": true,
-    "ddi_class": "ssri"
+    "ddi_class": "ssri",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: never marketed; no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_flibanserin",
@@ -5265,7 +5275,9 @@
     "journal_group": "prescription",
     "zh_name": "美他帕明",
     "estimated_pk": true,
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_methsuximide",
@@ -6663,7 +6675,9 @@
     },
     "journal_group": "prescription",
     "zh_name": "丙吡西平",
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_prothipendyl",
@@ -6767,7 +6781,9 @@
     "journal_group": "prescription",
     "zh_name": "奎努帕明",
     "estimated_pk": true,
-    "ddi_class": "sedating_antidepressant"
+    "ddi_class": "sedating_antidepressant",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: circulating 75-150 mg/day figures trace to apparently auto-generated formulary sites inconsistent with potency and were rejected; no verifiable dosing source. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_ramelteon",
@@ -7412,7 +7428,9 @@
     },
     "journal_group": "prescription",
     "zh_name": "噻泽西姆",
-    "ddi_class_status": "none_confirmed"
+    "ddi_class_status": "none_confirmed",
+    "tiers_status": "no_verifiable_data",
+    "tiers_note": "Reviewed 2027-01: withdrawn/obscure agent, no verifiable human dosing source found. Absence of tiers is a reviewed no-data state, not unreviewed."
   },
   {
     "drug_id": "journal_thiopropazate",

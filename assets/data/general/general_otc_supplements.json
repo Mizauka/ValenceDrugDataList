@@ -1897,5 +1897,54 @@
     },
     "estimated_pk": true,
     "ddi_class_status": "none_confirmed"
+  },
+  {
+    "drug_id": "journal_st_johns_wort",
+    "name": "St John's Wort",
+    "zh_name": "圣约翰草",
+    "aliases": [
+      "Hypericum perforatum",
+      "贯叶连翘",
+      "金丝桃",
+      "St. John's wort"
+    ],
+    "category": "Antidepressant",
+    "model_type": "one_compartment",
+    "depot_model": false,
+    "estimated_pk": true,
+    "dose_unit": "mg extract",
+    "routes": [
+      {
+        "route": "oral",
+        "unit": "mg"
+      }
+    ],
+    "parameters": {
+      "half_life": 9,
+      "volume_of_distribution": 1.0,
+      "k_clear": 0.077016,
+      "ka": 0.71,
+      "bioavailability": 0.2
+    },
+    "general_group": "otc",
+    "dosage_tiers": {
+      "unit": "mg",
+      "light": 300,
+      "common": 900,
+      "strong": 1200,
+      "danger": 2700,
+      "scope": "daily",
+      "estimated": true,
+      "source": "Standardized extract (0.3% hypericin) 300 mg TID = 900 mg/day in depression trials (Linde 2008; NCCIH); trials up to 1200-1800 mg/day. Hyperforin half-life approx 9 h, Tmax approx 3.5 h (Biber 1998), so ka estimated",
+      "max_daily": 1800,
+      "max_single": 300,
+      "danger_single": 900,
+      "note": "mg = mg of standardized extract standardized to 0.3% hypericin (300 mg unit dose), not crude herb or hyperforin mass. Hyperforin content (the main CYP3A4/P-gp inducer, MW 536.79) is usually not standardized and varies widely between products; low-hyperforin extracts induce far less. Extract has no single molecular weight or half-life: parameters track hyperforin (half-life approx 9 h) while hypericin persists approx 25-43 h; Vd and F are estimated placeholders (constituent F approx 0.1-0.3)."
+    },
+    "ddi_class": "ssri",
+    "secondary_ddi_classes": [
+      "enzyme_inducing_anticonvulsant"
+    ],
+    "ddi_note": "Dual mechanism: serotonergic (monoamine reuptake inhibition; serotonin syndrome reported with SSRIs/SNRIs/MAOIs/triptans/tramadol, hence primary ssri class) and potent CYP3A4/P-gp induction via hyperforin/PXR (hence secondary enzyme-inducer class; can cause contraceptive, transplant, antiretroviral and anticoagulant failure). Induction builds over days and persists 1-2 weeks after stopping."
   }
 ]
