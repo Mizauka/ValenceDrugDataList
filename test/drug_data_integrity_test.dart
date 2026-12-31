@@ -458,4 +458,142 @@ void main() {
       expect(File(path).existsSync(), isTrue, reason: 'Missing insert file $path');
     }
   });
+
+  test('ddi_washout_h (§30.10) and active_metabolite (§30.11) fields satisfy strict contract', () {
+    final classIds = <String>{};
+    for (final assetPath in ValenceDrugAssets.ddiAssets) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final decoded = jsonDecode(File(relPath).readAsStringSync()) as Map<String, dynamic>;
+      for (final c in (decoded['classes'] as List<dynamic>? ?? const [])) {
+        final id = (c as Map)['id']?.toString().trim() ?? '';
+        if (id.isNotEmpty) classIds.add(id);
+      }
+    }
+
+    final allDrugsById = <String, Map<dynamic, dynamic>>{};
+    var washoutCount = 0;
+    var metaboliteCount = 0;
+
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = raw as Map<dynamic, dynamic>;
+        final id = m['drug_id']?.toString() ?? '';
+        allDrugsById[id] = m;
+
+        if (m.containsKey('ddi_washout_h') && m['ddi_washout_h'] != null) {
+          final w = m['ddi_washout_h'];
+          expect(
+            w is num && w.toDouble().isFinite && w.toDouble() > 0,
+            isTrue,
+            reason: '$id in $relPath has invalid ddi_washout_h=$w',
+          );
+          washoutCount++;
+        }
+
+        if (m.containsKey('active_metabolite') && m['active_metabolite'] != null) {
+          final am = m['active_metabolite'];
+          expect(
+            am is Map,
+            isTrue,
+            reason: '$id in $relPath active_metabolite must be a JSON object',
+          );
+          final amMap = am as Map;
+          final name = amMap['name']?.toString().trim() ?? '';
+          expect(name, isNotEmpty, reason: '$id active_metabolite missing name');
+
+          final formFrac = amMap['formation_frac'];
+          expect(
+            formFrac is num &&
+                formFrac.toDouble().isFinite &&
+                formFrac.toDouble() > 0 &&
+                formFrac.toDouble() <= 1.0,
+            isTrue,
+            reason: '$id active_metabolite invalid formation_frac=$formFrac',
+          );
+
+          final hl = amMap['half_life'];
+          expect(
+            hl is num && hl.toDouble().isFinite && hl.toDouble() > 0,
+            isTrue,
+            reason: '$id active_metabolite invalid half_life=$hl',
+          );
+
+          final vd = amMap['volume_of_distribution'];
+          expect(
+            vd is num && vd.toDouble().isFinite && vd.toDouble() > 0,
+            isTrue,
+            reason: '$id active_metabolite invalid volume_of_distribution=$vd',
+          );
+
+          for (final optPositive in ['molecular_weight', 'k_form', 'potency_ratio']) {
+            if (amMap.containsKey(optPositive) && amMap[optPositive] != null) {
+              final v = amMap[optPositive];
+              expect(
+                v is num && v.toDouble().isFinite && v.toDouble() > 0,
+                isTrue,
+                reason: '$id active_metabolite invalid $optPositive=$v',
+              );
+            }
+          }
+
+          if (amMap.containsKey('ddi_class') && amMap['ddi_class'] != null) {
+            final metCls = amMap['ddi_class'].toString().trim();
+            expect(
+              metCls.isNotEmpty && classIds.contains(metCls),
+              isTrue,
+              reason: '$id active_metabolite unknown ddi_class "$metCls"',
+            );
+          }
+
+          metaboliteCount++;
+        }
+      }
+    }
+
+    expect(washoutCount, greaterThanOrEqualTo(6));
+    expect(metaboliteCount, greaterThanOrEqualTo(5));
+
+    // Spot-check critical clinical washouts (§30.10)
+    expect(allDrugsById['journal_fluoxetine']?['ddi_washout_h'], 840.0);
+    for (final irrMaoi in [
+      'journal_phenelzine',
+      'journal_isocarboxazid',
+      'journal_deprenyl',
+      'journal_rasagiline',
+    ]) {
+      expect(
+        allDrugsById[irrMaoi]?['ddi_washout_h'],
+        336.0,
+        reason: '$irrMaoi requires 14-day (336h) irreversible MAOI washout',
+      );
+    }
+    expect(allDrugsById['journal_moclobemide']?['ddi_washout_h'], 24.0);
+
+    // Spot-check canonical active metabolite cascades (§30.11)
+    expect(
+      (allDrugsById['journal_fluoxetine']?['active_metabolite'] as Map?)?['name'],
+      'Norfluoxetine',
+    );
+    expect(
+      (allDrugsById['journal_venlafaxine']?['active_metabolite'] as Map?)?['name'],
+      'O-Desmethylvenlafaxine',
+    );
+    expect(
+      (allDrugsById['journal_risperidone']?['active_metabolite'] as Map?)?['name'],
+      '9-Hydroxyrisperidone',
+    );
+    expect(
+      (allDrugsById['journal_diazepam']?['active_metabolite'] as Map?)?['name'],
+      'Nordiazepam',
+    );
+    expect(
+      (allDrugsById['journal_dextromethorphan']?['active_metabolite'] as Map?)?['name'],
+      'Dextrorphan',
+    );
+  });
 }
