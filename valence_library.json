@@ -3,6 +3,7 @@
   "id": "valence-official-core",
   "name": "Valence Standard Drug Library",
   "version": "0.3.0-alpha.4",
+  "substance_count": 588,
   "description": "Curated HRT, OTC, general prescription, psychiatric, and Class I/II scheduled medication reference datasets (research chemicals excluded).",
   "author": "Mizauka",
   "homepage": "https://github.com/Mizauka/ValenceDrugDataList",
@@ -19,7 +20,8 @@
       },
       "path": "assets/data/hrtDrugs.json",
       "kind": "hrt",
-      "default_enabled": true
+      "default_enabled": true,
+      "count": 18
     },
     {
       "id": "general_otc",
@@ -32,7 +34,8 @@
       },
       "path": "assets/data/general/general_otc_supplements.json",
       "kind": "general_otc",
-      "default_enabled": true
+      "default_enabled": true,
+      "count": 43
     },
     {
       "id": "general_prescription",
@@ -45,7 +48,8 @@
       },
       "path": "assets/data/general/general_prescription.json",
       "kind": "general_prescription",
-      "default_enabled": true
+      "default_enabled": true,
+      "count": 134
     },
     {
       "id": "journal_common",
@@ -59,7 +63,8 @@
       "path": "assets/data/journal/common_psychoactive.json",
       "kind": "journal_common",
       "journal_group": "common",
-      "default_enabled": false
+      "default_enabled": false,
+      "count": 17
     },
     {
       "id": "journal_prescription",
@@ -73,7 +78,8 @@
       "path": "assets/data/journal/prescription_psychiatric.json",
       "kind": "journal_prescription",
       "journal_group": "prescription",
-      "default_enabled": false
+      "default_enabled": false,
+      "count": 195
     },
     {
       "id": "journal_china_class2",
@@ -87,7 +93,8 @@
       "path": "assets/data/journal/china_class2.json",
       "kind": "journal_class2",
       "journal_group": "china_class2",
-      "default_enabled": false
+      "default_enabled": false,
+      "count": 99
     },
     {
       "id": "journal_china_class1",
@@ -101,7 +108,8 @@
       "path": "assets/data/journal/china_class1.json",
       "kind": "journal_class1",
       "journal_group": "china_class1",
-      "default_enabled": false
+      "default_enabled": false,
+      "count": 82
     }
   ],
   "ddi": [

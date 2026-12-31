@@ -86,7 +86,7 @@
       "half_life": 5.0,
       "volume_of_distribution": 0.6,
       "k_clear": 0.1386,
-      "ka": 1.953,
+      "ka": 4.8893,
       "bioavailability": 0.99
     },
     "route_params": {
@@ -144,7 +144,8 @@
       "danger": 1000,
       "max_daily": 400,
       "source": "FDA Caffeine Guidance"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_nicotine",
@@ -175,30 +176,30 @@
       }
     ],
     "parameters": {
-      "half_life": 1.5,
-      "volume_of_distribution": 1,
-      "k_clear": 0.4621,
-      "ka": 0.3825,
-      "bioavailability": 0.75
+      "half_life": 3.4,
+      "volume_of_distribution": 4.3,
+      "k_clear": 0.203867,
+      "ka": 1.55,
+      "bioavailability": 0.42
     },
     "route_params": {
       "oral": {
-        "half_life": 1.5,
+        "half_life": 3.4,
         "ka": 0.3825,
         "bioavailability": 0.75,
-        "k_clear": 0.4621
+        "k_clear": 0.203867
       },
       "buccal": {
-        "half_life": 1.5,
+        "half_life": 3.4,
         "ka": 7.29,
         "bioavailability": 0.85,
-        "k_clear": 0.4621
+        "k_clear": 0.203867
       },
       "smoked": {
-        "half_life": 1.5,
+        "half_life": 3.4,
         "ka": 61.6252,
         "bioavailability": 0.6,
-        "k_clear": 0.4621
+        "k_clear": 0.203867
       }
     },
     "duration_phases": {
@@ -236,7 +237,8 @@
       "danger": 8,
       "source": "FDA NRT Monograph"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_piracetam",
@@ -263,7 +265,7 @@
     ],
     "parameters": {
       "half_life": 4.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.65,
       "k_clear": 0.154,
       "ka": 3.1822,
       "bioavailability": 1
@@ -303,10 +305,10 @@
     ],
     "parameters": {
       "half_life": 0.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 2.5,
       "k_clear": 1.3863,
-      "ka": 0.5276,
-      "bioavailability": 0.75
+      "ka": 4.0928,
+      "bioavailability": 0.002
     },
     "duration_phases": {
       "oral": {
@@ -346,10 +348,10 @@
       }
     ],
     "parameters": {
-      "half_life": 0.92,
+      "half_life": 9.0,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.753,
-      "ka": 1.4,
+      "k_clear": 0.077016,
+      "ka": 2.3581,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -369,7 +371,8 @@
       "max_daily": 300,
       "source": "WHO Kava Risk Assessment (Kavalactones)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_blue_lotus",
@@ -416,7 +419,8 @@
       "strong": 5,
       "danger": 12,
       "source": "Ethnobotanical Harm-Reduction Reference"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_omberacetam",
@@ -446,24 +450,24 @@
       }
     ],
     "parameters": {
-      "half_life": 0.818,
+      "half_life": 0.38,
       "volume_of_distribution": 1,
-      "k_clear": 0.8472,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "k_clear": 1.824072,
+      "ka": 7.4557,
+      "bioavailability": 0.1
     },
     "route_params": {
       "oral": {
-        "half_life": 0.818,
+        "half_life": 0.38,
         "ka": 1.4,
         "bioavailability": 0.75,
-        "k_clear": 0.8472
+        "k_clear": 1.824072
       },
       "insufflated": {
-        "half_life": 0.818,
+        "half_life": 0.38,
         "ka": 2.2023,
         "bioavailability": 0.7,
-        "k_clear": 0.8472
+        "k_clear": 1.824072
       }
     },
     "duration_phases": {
@@ -487,7 +491,8 @@
       "max_daily": 30,
       "source": "Clinical Nootropic Monograph"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_oxiracetam",
@@ -513,10 +518,10 @@
     ],
     "parameters": {
       "half_life": 8,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 1.36,
       "k_clear": 0.0866,
-      "ka": 3.8914,
-      "bioavailability": 0.69
+      "ka": 2.2612,
+      "bioavailability": 0.75
     },
     "duration_phases": {
       "oral": {
@@ -557,7 +562,7 @@
       "half_life": 4,
       "volume_of_distribution": 1,
       "k_clear": 0.1733,
-      "ka": 4.5224,
+      "ka": 3.0369,
       "bioavailability": 1
     },
     "duration_phases": {
@@ -594,10 +599,10 @@
       }
     ],
     "parameters": {
-      "half_life": 1.125,
-      "volume_of_distribution": 1,
-      "k_clear": 0.6161,
-      "ka": 1.5175,
+      "half_life": 5.5,
+      "volume_of_distribution": 2.38,
+      "k_clear": 0.126027,
+      "ka": 0.9221,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -644,24 +649,24 @@
       }
     ],
     "parameters": {
-      "half_life": 1.636,
-      "volume_of_distribution": 1,
-      "k_clear": 0.4236,
-      "ka": 3.0602,
+      "half_life": 21.0,
+      "volume_of_distribution": 0.73,
+      "k_clear": 0.033007,
+      "ka": 2.4187,
       "bioavailability": 0.75
     },
     "route_params": {
       "oral": {
-        "half_life": 1.636,
+        "half_life": 21.0,
         "ka": 3.0602,
         "bioavailability": 0.75,
-        "k_clear": 0.4236
+        "k_clear": 0.033007
       },
       "insufflated": {
-        "half_life": 1.636,
+        "half_life": 21.0,
         "ka": 6.0571,
         "bioavailability": 0.7,
-        "k_clear": 0.4236
+        "k_clear": 0.033007
       }
     },
     "duration_phases": {
@@ -718,30 +723,30 @@
       }
     ],
     "parameters": {
-      "half_life": 0.92,
+      "half_life": 0.38,
       "volume_of_distribution": 1,
-      "k_clear": 0.753,
-      "ka": 6.5015,
-      "bioavailability": 0.75
+      "k_clear": 1.824072,
+      "ka": 7.4557,
+      "bioavailability": 0.1
     },
     "route_params": {
       "oral": {
-        "half_life": 0.92,
+        "half_life": 0.38,
         "ka": 6.5015,
         "bioavailability": 0.75,
-        "k_clear": 0.753
+        "k_clear": 1.824072
       },
       "sublingual": {
-        "half_life": 0.92,
+        "half_life": 0.38,
         "ka": 30.3153,
         "bioavailability": 0.85,
-        "k_clear": 0.753
+        "k_clear": 1.824072
       },
       "insufflated": {
-        "half_life": 0.92,
+        "half_life": 0.38,
         "ka": 54.2089,
         "bioavailability": 0.7,
-        "k_clear": 0.753
+        "k_clear": 1.824072
       }
     },
     "duration_phases": {
@@ -775,7 +780,9 @@
       "max_daily": 30,
       "source": "Clinical Nootropic Monograph"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed",
+    "alias_of": "journal_omberacetam"
   },
   {
     "drug_id": "journal_theobromine",
@@ -798,9 +805,9 @@
     ],
     "parameters": {
       "half_life": 7,
-      "volume_of_distribution": 1.5,
+      "volume_of_distribution": 0.72,
       "k_clear": 0.099,
-      "ka": 1.4,
+      "ka": 1.0395,
       "bioavailability": 0.75
     },
     "duration_phases": {
@@ -818,7 +825,8 @@
       "danger": 1500,
       "source": "Clinical Pharmacology Reference"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_kanna",
@@ -898,7 +906,8 @@
       "danger": 400,
       "source": "Clinical Sceletium Extract Reference"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "ssri"
   },
   {
     "drug_id": "journal_phenethylamine",
@@ -941,7 +950,8 @@
       "danger": 1000,
       "source": "Harm-Reduction Reference"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class": "stimulant"
   },
   {
     "drug_id": "journal_methylliberine",
@@ -966,10 +976,10 @@
       }
     ],
     "parameters": {
-      "half_life": 5,
+      "half_life": 1.2,
       "volume_of_distribution": 1,
-      "k_clear": 0.1386,
-      "ka": 1.4,
+      "k_clear": 0.577623,
+      "ka": 2.5657,
       "bioavailability": 0.75
     },
     "journal_group": "common",
@@ -980,6 +990,7 @@
       "strong": 150,
       "danger": 350,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "ddi_class": "stimulant"
   }
 ]

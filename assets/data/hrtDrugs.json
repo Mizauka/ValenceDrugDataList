@@ -543,7 +543,7 @@
     "parameters": {
       "half_life": 43.9,
       "volume_of_distribution": 14,
-      "ka": 0.5,
+      "ka": 1.5432,
       "bioavailability": 0.88,
       "alpha": 0.25,
       "beta": 0.015789,
@@ -594,7 +594,7 @@
     ],
     "parameters": {
       "half_life": 139.2,
-      "volume_of_distribution": 2.295,
+      "volume_of_distribution": 0.92,
       "ka": 0.102566,
       "bioavailability": 1,
       "k_clear": 0.00498
@@ -605,9 +605,13 @@
       "light": 25,
       "common": 50,
       "strong": 100,
-      "danger": 150,
+      "danger": 225,
       "max_daily": 150,
-      "source": "FDA DailyMed SPL (Casodex)"
+      "source": "FDA DailyMed SPL (Casodex)",
+      "scope": "daily",
+      "max_single": 150,
+      "danger_single": 225,
+      "estimated": true
     }
   },
   {
@@ -1008,7 +1012,8 @@
       "rectal": {
         "half_life": 10,
         "ka": 0.35,
-        "bioavailability": 0.25
+        "bioavailability": 0.25,
+        "half_life_apparent": true
       }
     },
     "duration_phases": {
@@ -1088,9 +1093,13 @@
       "light": 50,
       "common": 100,
       "strong": 200,
-      "danger": 400,
+      "danger": 600,
       "max_daily": 400,
-      "source": "FDA DailyMed SPL (Aldactone) / Endocrine Society GAHT"
+      "source": "FDA DailyMed SPL (Aldactone) / Endocrine Society GAHT",
+      "scope": "daily",
+      "max_single": 400,
+      "danger_single": 600,
+      "estimated": true
     }
   },
   {
