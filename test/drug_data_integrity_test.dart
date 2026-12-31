@@ -417,6 +417,16 @@ void main() {
     expect((manifest['id'] as String?)?.isNotEmpty, isTrue);
     expect((manifest['name'] as String?)?.isNotEmpty, isTrue);
     expect((manifest['version'] as String?)?.isNotEmpty, isTrue);
+    final pubspecVersion = RegExp(
+      r'^version:\s*([^\s#]+)',
+      multiLine: true,
+    ).firstMatch(File('pubspec.yaml').readAsStringSync())?.group(1);
+    expect(pubspecVersion, isNotNull);
+    expect(
+      manifest['version'],
+      equals(pubspecVersion),
+      reason: 'valence_library.json version must stay aligned with pubspec.yaml',
+    );
 
     final datasets = manifest['datasets'] as List<dynamic>;
     expect(datasets.length, equals(7));
