@@ -136,11 +136,11 @@ void main() {
     );
     expect(
       allDrugsById['journal_valproic_acid']?['ddi_class'],
-      'mood_stabilizer_anticonvulsant',
+      'valproate',
     );
     expect(
       allDrugsById['journal_lamotrigine']?['ddi_class'],
-      'mood_stabilizer_anticonvulsant',
+      'lamotrigine',
     );
     expect(
       allDrugsById['journal_carbamazepin']?['ddi_class'],
@@ -543,7 +543,7 @@ void main() {
             reason: '$id active_metabolite invalid volume_of_distribution=$vd',
           );
 
-          for (final optPositive in ['molecular_weight', 'k_form', 'potency_ratio']) {
+          for (final optPositive in ['molecular_weight', 'potency_ratio']) {
             if (amMap.containsKey(optPositive) && amMap[optPositive] != null) {
               final v = amMap[optPositive];
               expect(
@@ -645,19 +645,53 @@ void main() {
     expect(byId['hrt_e2']!['is_parent'], isTrue);
     expect(byId['hrt_t']!['is_parent'], isTrue);
     expect(byId['journal_lithium']!['is_parent'], isTrue);
+    // Salt/ester & ester-prodrug parents present in the catalog
+    for (final parent in [
+      'journal_choline', 'journal_haloperidol', 'journal_aripiprazole',
+      'journal_gabapentin', 'journal_bromperidol', 'journal_flupentixol',
+      'journal_fluphenazine', 'journal_perphenazine', 'journal_clorazepate',
+      'journal_propofol', 'journal_phenytoin', 'journal_baclofen',
+    ]) {
+      expect(byId[parent]!['is_parent'], isTrue, reason: '$parent is a salt/ester parent');
+    }
     expect(byId['journal_lithium_carbonate']!['equivalence_factor'], closeTo(0.1879, 1e-4));
 
     // #18 HRT ester routes cleaned (EV retains oral/sublingual; EB/EC/EN/EU injection only)
     for (final ester in ['hrt_eb', 'hrt_ec', 'hrt_en', 'hrt_eu']) {
       final routes = (byId[ester]!['routes'] as List).map((e) => (e as Map)['route']).toSet();
       expect(routes, equals({'injection'}), reason: '$ester should only expose injection route');
+      // Latent oral/sublingual pathways must not survive in route_params/tiers/parameters
+      final rp = (byId[ester]!['route_params'] as Map?) ?? const {};
+      expect(rp.containsKey('oral'), isFalse, reason: '$ester route_params must not contain oral');
+      expect(rp.containsKey('sublingual'), isFalse,
+          reason: '$ester route_params must not contain sublingual');
+      final tierRoutes =
+          ((byId[ester]!['dosage_tiers'] as Map)['routes'] as Map?) ?? const {};
+      expect(tierRoutes.keys.toSet(), equals({'injection'}),
+          reason: '$ester tiers.routes must be injection only');
+      expect((byId[ester]!['parameters'] as Map).containsKey('oral_ka'), isFalse,
+          reason: '$ester parameters must not carry oral_* pathway');
     }
     final evRoutes = (byId['hrt_ev']!['routes'] as List).map((e) => (e as Map)['route']).toSet();
     expect(evRoutes, containsAll(['injection', 'oral', 'sublingual']));
     for (final tEster in ['hrt_tc', 'hrt_te', 'hrt_tu']) {
       final routes = (byId[tEster]!['routes'] as List).map((e) => (e as Map)['route']).toSet();
       expect(routes.contains('pellet'), isFalse, reason: '$tEster must not expose pellet route');
+      final rp = (byId[tEster]!['route_params'] as Map?) ?? const {};
+      expect(rp.containsKey('pellet'), isFalse,
+          reason: '$tEster route_params must not contain pellet');
+      final tierRoutes =
+          ((byId[tEster]!['dosage_tiers'] as Map)['routes'] as Map?) ?? const {};
+      expect(tierRoutes.containsKey('pellet'), isFalse,
+          reason: '$tEster tiers.routes must not contain pellet');
     }
+    // Legitimate pathways retained: EV oral/sublingual, TU oral, testosterone-base pellet
+    expect((byId['hrt_ev']!['route_params'] as Map).keys,
+        containsAll(['oral', 'sublingual']));
+    expect((byId['hrt_tu']!['route_params'] as Map).containsKey('oral'), isTrue);
+    expect((byId['hrt_t']!['route_params'] as Map).containsKey('pellet'), isTrue);
+    expect((byId['hrt_e2']!['route_params'] as Map).keys,
+        containsAll(['oral', 'sublingual']));
 
     // #10 No unflagged template default ka == 1.4 masquerading as measured PK
     for (final entry in byId.entries) {
@@ -706,13 +740,128 @@ void main() {
       return null;
     }
 
-    expect(findRule('hrt_endocrine', 'mood_stabilizer_anticonvulsant')?['severity'], 'unsafe');
-    expect(findRule('mood_stabilizer_anticonvulsant', 'mood_stabilizer_anticonvulsant')?['severity'], 'unsafe');
+    // Narrowed specific rules replace the two over-broad class-wide unsafe rules
+    expect(findRule('estrogen', 'lamotrigine')?['severity'], 'unsafe');
+    expect(findRule('valproate', 'lamotrigine')?['severity'], 'unsafe');
+    expect(findRule('hrt_endocrine', 'mood_stabilizer_anticonvulsant'), isNull,
+        reason: 'over-broad hrt x mood_stabilizer rule must stay removed');
+    expect(findRule('mood_stabilizer_anticonvulsant', 'mood_stabilizer_anticonvulsant'), isNull,
+        reason: 'over-broad mood_stabilizer intra-class rule must stay removed');
+    expect(findRule('estrogen', 'mood_stabilizer_anticonvulsant'), isNull);
+    expect(findRule('hrt_endocrine', 'lamotrigine'), isNull);
     expect(findRule('ssri', 'lithium')?['severity'], 'caution');
     expect(findRule('ssri', 'sedating_antidepressant')?['severity'], 'caution');
     expect(findRule('ssri', 'antipsychotic')?['mechanism'], 'qt_prolongation');
     expect(findRule('benzodiazepine', 'gabapentinoid')?['severity'], 'unsafe');
     expect(findRule('antipsychotic', 'maoi')?['mechanism'], 'hypotension');
     expect(findRule('mdma_empathogen', 'ssri')?['mechanism'], 'psychedelic_modulation');
+  });
+
+  test('residual audit fixes: half-life consistency, missed entries, ddi_class hygiene', () {
+    final byId = <String, Map<String, dynamic>>{};
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      // Engine-deprecated kForm/k_form must not reappear in drug data
+      final rawText = File(relPath).readAsStringSync();
+      expect(rawText.contains('kForm'), isFalse, reason: '$relPath contains kForm');
+      expect(rawText.contains('"k_form"'), isFalse, reason: '$relPath contains k_form');
+      final list = jsonDecode(rawText) as List<dynamic>;
+      for (final raw in list) {
+        final m = Map<String, dynamic>.from(raw as Map);
+        byId[m['drug_id'].toString()] = m;
+      }
+    }
+    Set<String> routesOf(String id) =>
+        (byId[id]!['routes'] as List).map((e) => (e as Map)['route'].toString()).toSet();
+
+    // Propofol route half-life agrees with parameters
+    expect((byId['journal_propofol']!['parameters'] as Map)['half_life'], 4.0);
+    expect(((byId['journal_propofol']!['route_params'] as Map)['intravenous'] as Map)['half_life'], 4.0);
+
+    // Elimination half-life is route-independent except absorption-limited
+    // apparent half-lives (fentanyl transdermal, progesterone rectal)
+    const apparentHalfLife = {'journal_fentanyl:transdermal', 'hrt_p4:rectal'};
+    for (final entry in byId.entries) {
+      final hl = (entry.value['parameters'] as Map?)?['half_life'];
+      if (hl is! num || hl <= 0) continue;
+      final rp = (entry.value['route_params'] as Map?) ?? const {};
+      rp.forEach((route, v) {
+        if (v is Map && v['half_life'] is num) {
+          if (apparentHalfLife.contains('${entry.key}:$route')) return;
+          expect(v['half_life'], hl,
+              reason: '${entry.key} route_params.$route half_life contradicts parameters');
+        }
+      });
+    }
+
+    // Missed-entry route/unit fixes
+    expect(routesOf('journal_enflurane'), equals({'inhaled'}));
+    expect(routesOf('journal_fluspirilene'), equals({'intramuscular'}));
+    expect(byId['journal_fluspirilene']!['zh_name'], '氟司必林');
+    expect(routesOf('journal_pipotiazine'), equals({'intramuscular'}));
+    expect(routesOf('journal_thiopental'), equals({'intravenous'}));
+    for (final id in ['journal_enflurane', 'journal_fluspirilene', 'journal_pipotiazine', 'journal_thiopental']) {
+      expect(byId[id]!['estimated_pk'], isTrue, reason: '$id PK must stay flagged estimated');
+      expect((byId[id]!['parameters'] as Map)['bioavailability'], 1.0);
+    }
+    expect(byId['journal_oxytocin']!['dose_unit'], 'IU');
+    for (final r in byId['journal_oxytocin']!['routes'] as List) {
+      expect((r as Map)['unit'], 'IU');
+    }
+
+    // F defaults: tramadol 0.75 is the FDA-label absolute bioavailability;
+    // Adderall oral F corrected to the typical ~0.9
+    expect((byId['journal_tramadol']!['parameters'] as Map)['bioavailability'], 0.75);
+    expect((byId['journal_tramadol']!['parameters'] as Map)['half_life'], 6.3);
+    expect((byId['journal_adderall']!['parameters'] as Map)['bioavailability'], 0.9);
+    expect(((byId['journal_adderall']!['route_params'] as Map)['oral'] as Map)['bioavailability'], 0.9);
+
+    // Dedicated estrogen/lamotrigine/valproate classes
+    int countClass(String cls) => byId.values.where((d) => d['ddi_class'] == cls).length;
+    expect(countClass('estrogen'), 6);
+    expect(countClass('lamotrigine'), 1);
+    expect(countClass('valproate'), 2);
+    expect(countClass('hrt_endocrine'), 13);
+    expect(countClass('mood_stabilizer_anticonvulsant'), 24);
+    expect(byId['hrt_t']!['ddi_class'], 'hrt_endocrine');
+    expect(byId['journal_valpromide']!['ddi_class'], 'valproate');
+
+    // TCA moved out of ssri; non-opioid-agonists cleared from opioid
+    for (final tca in [
+      'journal_amitriptyline', 'journal_clomipramine', 'journal_imipramine',
+      'journal_nortriptyline', 'journal_trimipramine', 'journal_desipramine',
+    ]) {
+      expect(byId[tca]!['ddi_class'], 'sedating_antidepressant', reason: '$tca is a TCA, not SSRI');
+    }
+    for (final cleared in [
+      'journal_tianeptine', 'journal_noscapine', 'journal_sinomenine',
+      'journal_trimebutine', 'journal_thebaine',
+    ]) {
+      expect(byId[cleared]!['ddi_class'], isNull, reason: '$cleared must not be opioid class');
+    }
+
+    // ddi_class_status: only 'none_confirmed', mutually exclusive with ddi_class.
+    // Absence of both fields means "not yet reviewed", never "confirmed none".
+    var noneConfirmed = 0;
+    var unreviewed = 0;
+    for (final entry in byId.entries) {
+      final status = entry.value['ddi_class_status'];
+      if (status != null) {
+        expect(status, 'none_confirmed', reason: '${entry.key} invalid ddi_class_status');
+        expect(entry.value['ddi_class'], isNull,
+            reason: '${entry.key} cannot have both ddi_class and none_confirmed');
+        noneConfirmed++;
+      } else if (entry.value['ddi_class'] == null) {
+        unreviewed++;
+      }
+    }
+    expect(noneConfirmed, greaterThanOrEqualTo(30));
+    expect(unreviewed, greaterThan(100),
+        reason: 'unreviewed remainder must stay explicitly unmarked');
+    expect(byId['journal_aspirin']!['ddi_class_status'], 'none_confirmed');
+    expect(byId['journal_oxytocin']!['ddi_class_status'], 'none_confirmed');
   });
 }

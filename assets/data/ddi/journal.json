@@ -1006,6 +1006,52 @@
         "PsychonautWiki: Antipsychotics & Classic Psychedelics"
       ],
       "reviewed_at": "2026-12"
+    },
+    {
+      "a": "estrogen",
+      "b": "stimulant",
+      "severity": "caution",
+      "mechanism": "cardiovascular_stimulant",
+      "dose_weighted": false,
+      "zh_cn": "注意心率血压变化；大剂量口服雌激素合并血管收缩/吸烟因素需留意血栓风险。",
+      "zh_tw": "注意心率血壓變化；大劑量口服雌激素合併血管收縮/吸煙因素需留意血栓風險。",
+      "en": "Monitor blood pressure and heart rate; watch thrombotic risk factors with oral estrogen.",
+      "ja": "心拍数と血圧の変動に注意し、高用量経口エストロゲン使用時は血栓リスク要因にも留意してください。",
+      "sources": [
+        "Endocrine Society Clinical Practice Guideline (Cardiovascular Monitoring)",
+        "FDA Prescribing Information: Oral Estrogens & Sympathomimetics"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "lamotrigine",
+      "b": "opioid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能轻中度叠加嗜睡与头晕，高剂量阿片联用时需留意呼吸状态。",
+      "zh_tw": "可能輕中度疊加嗜睡與頭暈，高劑量阿片聯用時需留意呼吸狀態。",
+      "en": "Additive drowsiness and dizziness; watch respiratory status with higher opioid doses.",
+      "ja": "眠気やめまいが重なることがあり、高用量オピオイド併用時は呼吸状態にも注意してください。",
+      "sources": [
+        "Stockley's Drug Interactions (Opioids & Anticonvulsants)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "valproate",
+      "b": "opioid",
+      "severity": "caution",
+      "mechanism": "cns_sedation",
+      "dose_weighted": true,
+      "zh_cn": "可能轻中度叠加嗜睡与头晕，高剂量阿片联用时需留意呼吸状态。",
+      "zh_tw": "可能輕中度疊加嗜睡與頭暈，高劑量阿片聯用時需留意呼吸狀態。",
+      "en": "Additive drowsiness and dizziness; watch respiratory status with higher opioid doses.",
+      "ja": "眠気やめまいが重なることがあり、高用量オピオイド併用時は呼吸状態にも注意してください。",
+      "sources": [
+        "Stockley's Drug Interactions (Opioids & Anticonvulsants)"
+      ],
+      "reviewed_at": "2026-12"
     }
   ]
 }

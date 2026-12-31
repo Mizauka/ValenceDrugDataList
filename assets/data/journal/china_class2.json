@@ -1199,7 +1199,8 @@
       "max_daily": 90,
       "source": "FDA DailyMed SPL (Tranxene)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "is_parent": true
   },
   {
     "drug_id": "journal_delorazepam",
@@ -2518,16 +2519,16 @@
         "k_clear": 0.6777
       },
       "insufflated": {
-        "half_life": 0.511,
+        "half_life": 1.023,
         "ka": 24.5172,
         "bioavailability": 0.7,
-        "k_clear": 1.3555
+        "k_clear": 0.6777
       },
       "intramuscular": {
-        "half_life": 0.614,
+        "half_life": 1.023,
         "ka": 47.9954,
         "bioavailability": 0.95,
-        "k_clear": 1.1296
+        "k_clear": 0.6777
       }
     },
     "duration_phases": {
@@ -3344,7 +3345,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
@@ -3352,8 +3353,8 @@
       "half_life": 15.75,
       "volume_of_distribution": 1.2,
       "k_clear": 0.044,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
     "duration_phases": {
       "intravenous": {

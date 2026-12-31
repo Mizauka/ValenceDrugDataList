@@ -60,7 +60,6 @@
       "sublingual": {
         "sublingual_dual": 1,
         "sl_ka": 1.8,
-        "sl_k_elim": 1.2,
         "hydrolysis_k2": 0,
         "sl_theta_quick": 0.01,
         "sl_theta_casual": 0.04,
@@ -103,7 +102,7 @@
         "bioavailability": 0.05
       }
     },
-    "ddi_class": "hrt_endocrine",
+    "ddi_class": "estrogen",
     "dosage_tiers": {
       "unit": "mg",
       "light": 1,
@@ -188,36 +187,9 @@
       "k1_slow": 0.114,
       "hydrolysis_k2": 0.09,
       "formation_frac": 0.1092,
-      "depot_clearance": 0.041,
-      "oral_ka": 0.32,
-      "oral_k2": 0.048269,
-      "oral_ke": 0.41,
-      "oral_bioavailability": 0.03
+      "depot_clearance": 0.041
     },
-    "route_params": {
-      "sublingual": {
-        "sublingual_dual": 1,
-        "sl_ka": 1.8,
-        "sl_k_elim": 1.2,
-        "hydrolysis_k2": 0.09,
-        "sl_theta_quick": 0.01,
-        "sl_theta_casual": 0.04,
-        "sl_theta_standard": 0.11,
-        "sl_theta_strict": 0.18,
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      },
-      "oral": {
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_ke": 0.41,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      }
-    },
-    "ddi_class": "hrt_endocrine",
+    "ddi_class": "estrogen",
     "dosage_tiers": {
       "unit": "mg",
       "light": 1,
@@ -232,20 +204,6 @@
           "common": 2,
           "strong": 5,
           "danger": 10
-        },
-        "oral": {
-          "unit": "mg",
-          "light": 1,
-          "common": 2,
-          "strong": 6,
-          "danger": 12
-        },
-        "sublingual": {
-          "unit": "mg",
-          "light": 0.5,
-          "common": 2,
-          "strong": 4,
-          "danger": 8
         }
       }
     }
@@ -301,7 +259,6 @@
       "sublingual": {
         "sublingual_dual": 1,
         "sl_ka": 1.8,
-        "sl_k_elim": 1.2,
         "hydrolysis_k2": 0.07,
         "sl_theta_quick": 0.01,
         "sl_theta_casual": 0.04,
@@ -336,7 +293,7 @@
         "total_h": 9
       }
     },
-    "ddi_class": "hrt_endocrine",
+    "ddi_class": "estrogen",
     "dosage_tiers": {
       "unit": "mg",
       "light": 2,
@@ -402,34 +359,7 @@
       "k1_slow": 0.004510574,
       "hydrolysis_k2": 0.045,
       "formation_frac": 0.1173,
-      "depot_clearance": 0.041,
-      "oral_ka": 0.32,
-      "oral_k2": 0.048269,
-      "oral_ke": 0.41,
-      "oral_bioavailability": 0.03
-    },
-    "route_params": {
-      "sublingual": {
-        "sublingual_dual": 1,
-        "sl_ka": 1.8,
-        "sl_k_elim": 1.2,
-        "hydrolysis_k2": 0.045,
-        "sl_theta_quick": 0.01,
-        "sl_theta_casual": 0.04,
-        "sl_theta_standard": 0.11,
-        "sl_theta_strict": 0.18,
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      },
-      "oral": {
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_ke": 0.41,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      }
+      "depot_clearance": 0.041
     },
     "duration_phases": {
       "injection": {
@@ -447,7 +377,7 @@
         "total_h": 180
       }
     },
-    "ddi_class": "hrt_endocrine",
+    "ddi_class": "estrogen",
     "dosage_tiers": {
       "unit": "mg",
       "light": 2,
@@ -462,20 +392,6 @@
           "common": 5,
           "strong": 8,
           "danger": 15
-        },
-        "oral": {
-          "unit": "mg",
-          "light": 1,
-          "common": 2,
-          "strong": 6,
-          "danger": 12
-        },
-        "sublingual": {
-          "unit": "mg",
-          "light": 0.5,
-          "common": 2,
-          "strong": 4,
-          "danger": 8
         }
       }
     }
@@ -512,34 +428,7 @@
       "k1_slow": 0.001,
       "hydrolysis_k2": 0.015,
       "formation_frac": 0.12,
-      "depot_clearance": 0.041,
-      "oral_ka": 0.32,
-      "oral_k2": 0.048269,
-      "oral_ke": 0.41,
-      "oral_bioavailability": 0.03
-    },
-    "route_params": {
-      "sublingual": {
-        "sublingual_dual": 1,
-        "sl_ka": 1.8,
-        "sl_k_elim": 1.2,
-        "hydrolysis_k2": 0.015,
-        "sl_theta_quick": 0.01,
-        "sl_theta_casual": 0.04,
-        "sl_theta_standard": 0.11,
-        "sl_theta_strict": 0.18,
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      },
-      "oral": {
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_ke": 0.41,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      }
+      "depot_clearance": 0.041
     },
     "duration_phases": {
       "injection": {
@@ -557,7 +446,7 @@
         "total_h": 204
       }
     },
-    "ddi_class": "hrt_endocrine",
+    "ddi_class": "estrogen",
     "dosage_tiers": {
       "unit": "mg",
       "light": 3,
@@ -572,20 +461,6 @@
           "common": 5,
           "strong": 8,
           "danger": 16
-        },
-        "oral": {
-          "unit": "mg",
-          "light": 1,
-          "common": 2,
-          "strong": 6,
-          "danger": 12
-        },
-        "sublingual": {
-          "unit": "mg",
-          "light": 0.5,
-          "common": 2,
-          "strong": 4,
-          "danger": 8
         }
       }
     }
@@ -621,36 +496,9 @@
       "k1_slow": 0.0022,
       "hydrolysis_k2": 0.012,
       "formation_frac": 0.04,
-      "depot_clearance": 0.041,
-      "oral_ka": 0.32,
-      "oral_k2": 0.048269,
-      "oral_ke": 0.41,
-      "oral_bioavailability": 0.03
+      "depot_clearance": 0.041
     },
-    "route_params": {
-      "sublingual": {
-        "sublingual_dual": 1,
-        "sl_ka": 1.8,
-        "sl_k_elim": 1.2,
-        "hydrolysis_k2": 0.012,
-        "sl_theta_quick": 0.01,
-        "sl_theta_casual": 0.04,
-        "sl_theta_standard": 0.11,
-        "sl_theta_strict": 0.18,
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      },
-      "oral": {
-        "oral_ka": 0.32,
-        "oral_k2": 0.048269,
-        "oral_ke": 0.41,
-        "oral_bioavailability": 0.03,
-        "k_clear": 0.41
-      }
-    },
-    "ddi_class": "hrt_endocrine",
+    "ddi_class": "estrogen",
     "dosage_tiers": {
       "unit": "mg",
       "light": 10,
@@ -665,20 +513,6 @@
           "common": 25,
           "strong": 45,
           "danger": 80
-        },
-        "oral": {
-          "unit": "mg",
-          "light": 1,
-          "common": 2,
-          "strong": 6,
-          "danger": 12
-        },
-        "sublingual": {
-          "unit": "mg",
-          "light": 0.5,
-          "common": 2,
-          "strong": 4,
-          "danger": 8
         }
       }
     }
@@ -941,14 +775,6 @@
     "route_params": {
       "sc": {
         "sc_k1_scale": 0.5
-      },
-      "pellet": {
-        "zero_order_patch": 1,
-        "patch_k1": 0.001,
-        "k_clear": 0.5,
-        "bioavailability": 1,
-        "default_rate_mg_h": 0.05,
-        "default_wear_h": 2160
       }
     },
     "ddi_class": "hrt_endocrine",
@@ -973,13 +799,6 @@
           "common": 75,
           "strong": 150,
           "danger": 300
-        },
-        "pellet": {
-          "unit": "mg",
-          "light": 150,
-          "common": 300,
-          "strong": 450,
-          "danger": 900
         }
       }
     }
@@ -1024,14 +843,6 @@
     "route_params": {
       "sc": {
         "sc_k1_scale": 0.5
-      },
-      "pellet": {
-        "zero_order_patch": 1,
-        "patch_k1": 0.001,
-        "k_clear": 0.5,
-        "bioavailability": 1,
-        "default_rate_mg_h": 0.05,
-        "default_wear_h": 2160
       }
     },
     "ddi_class": "hrt_endocrine",
@@ -1056,13 +867,6 @@
           "common": 75,
           "strong": 100,
           "danger": 250
-        },
-        "pellet": {
-          "unit": "mg",
-          "light": 150,
-          "common": 300,
-          "strong": 450,
-          "danger": 900
         }
       }
     }
@@ -1117,14 +921,6 @@
       "sc": {
         "sc_k1_scale": 0.5
       },
-      "pellet": {
-        "zero_order_patch": 1,
-        "patch_k1": 0.001,
-        "k_clear": 0.5,
-        "bioavailability": 1,
-        "default_rate_mg_h": 0.05,
-        "default_wear_h": 2160
-      },
       "oral": {
         "oral_ka": 0.4,
         "oral_k2": 0,
@@ -1163,13 +959,6 @@
           "strong": 396,
           "danger": 800,
           "max_daily": 792
-        },
-        "pellet": {
-          "unit": "mg",
-          "light": 150,
-          "common": 300,
-          "strong": 450,
-          "danger": 900
         }
       }
     }

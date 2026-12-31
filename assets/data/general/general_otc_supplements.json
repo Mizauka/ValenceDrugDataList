@@ -235,7 +235,8 @@
       "max_daily": 4000,
       "source": "FDA DailyMed SPL (Aspirin)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_dramamine",
@@ -417,7 +418,8 @@
       "danger": 3200,
       "max_daily": 3200,
       "source": "FDA DailyMed SPL (Ibuprofen)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_naproxen",
@@ -461,7 +463,8 @@
       "danger": 1500,
       "max_daily": 1500,
       "source": "FDA DailyMed SPL (Naproxen)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_apap",
@@ -510,7 +513,8 @@
       "danger": 6000,
       "max_daily": 4000,
       "source": "FDA DailyMed SPL (Acetaminophen)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_yerba_mate",
@@ -732,7 +736,8 @@
       "max_daily": 20,
       "source": "ISSN Creatine Position Stand"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_n_acetylcysteine",
@@ -775,7 +780,8 @@
       "danger": 6000,
       "max_daily": 3000,
       "source": "FDA DailyMed SPL / Clinical Psychiatry NAC"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_sam_e",
@@ -1055,7 +1061,8 @@
       "max_daily": 600,
       "source": "French SmPC (Arcalion)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_cocoa",
@@ -1216,7 +1223,8 @@
       "strong": 10,
       "danger": 50,
       "source": "NIH ODS Biotin Reference"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_buclizine",
@@ -1296,7 +1304,8 @@
       "strong": 10,
       "danger": 50,
       "source": "Dietary / Topical Capsaicin Reference"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_choline",
@@ -1340,7 +1349,8 @@
       "danger": 3500,
       "max_daily": 3500,
       "source": "NIH ODS Choline AI / UL"
-    }
+    },
+    "is_parent": true
   },
   {
     "drug_id": "journal_curcumin",
@@ -1384,7 +1394,8 @@
       "danger": 4000,
       "max_daily": 2000,
       "source": "EFSA / Clinical Curcumin Reference"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_d_phenylalanine",
@@ -1508,7 +1519,8 @@
       "danger": 4000,
       "max_daily": 3000,
       "source": "FDA Omega-3 / AHA Reference"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_eicosapentaenoic_acid",
@@ -1551,7 +1563,8 @@
       "danger": 5000,
       "max_daily": 4000,
       "source": "FDA Omega-3 / AHA Reference"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_ethyl_eicosapentaenoate",
@@ -1593,7 +1606,8 @@
       "danger": 8000,
       "max_daily": 4000,
       "source": "FDA DailyMed SPL (Vascepa)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_honokiol",
@@ -1671,7 +1685,8 @@
       "strong": 100,
       "danger": 500,
       "source": "FDA OTC Monograph (Menthol)"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_meclizine",
@@ -1741,7 +1756,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "opioid",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -1793,7 +1807,8 @@
       "danger": 1500,
       "max_daily": 1000,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "ddi_class_status": "none_confirmed"
   },
   {
     "drug_id": "journal_vitamin_b12",
@@ -1834,6 +1849,7 @@
       "danger": 10,
       "source": "FDA DailyMed SPL (Cyanocobalamin)"
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "ddi_class_status": "none_confirmed"
   }
 ]
