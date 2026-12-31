@@ -82,7 +82,6 @@ void main() {
       final b = r['b']?.toString() ?? '';
       expect(classIds.contains(a), isTrue, reason: 'Unknown DDI class "$a"');
       expect(classIds.contains(b), isTrue, reason: 'Unknown DDI class "$b"');
-      expect(a, isNot(equals(b)));
       final sortedPair = ([a, b]..sort()).join('::');
       expect(
         seenPairKeys.add(sortedPair),
@@ -187,7 +186,7 @@ void main() {
 
     final liValproate = findRule('lithium', 'mood_stabilizer_anticonvulsant');
     expect(liValproate, isNotNull);
-    expect(liValproate?['severity'], 'lowRisk');
+    expect(liValproate?['severity'], 'caution');
     expect(liValproate?['zh_cn'].toString(), isNot(contains('饮酒')));
 
     final liTrazodone = findRule('lithium', 'sedating_antidepressant');
@@ -272,6 +271,10 @@ void main() {
       'lithium_toxicity',
       'metabolic_hepatic',
       'psychedelic_modulation',
+      'cyp_metabolic',
+      'qt_prolongation',
+      'hypotension',
+      'anticholinergic',
       'other',
     };
 
@@ -605,5 +608,111 @@ void main() {
       (allDrugsById['journal_dextromethorphan']?['active_metabolite'] as Map?)?['name'],
       'Dextrorphan',
     );
+  });
+
+  test('pharmacology audit invariants hold across drug catalog and DDI rules', () {
+    final byId = <String, Map<String, dynamic>>{};
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = Map<String, dynamic>.from(raw as Map);
+        byId[m['drug_id'].toString()] = m;
+      }
+    }
+
+    // #11 Critical unit & tier invariants
+    expect((byId['journal_psilocybin']!['dosage_tiers'] as Map)['common'], 10);
+    expect((byId['journal_psilocybin_mushrooms']!['dosage_tiers'] as Map)['common'], 1500);
+    final clonTiers = byId['journal_clonidine']!['dosage_tiers'] as Map;
+    expect(clonTiers['unit'], 'µg');
+    expect(clonTiers['common'], 200);
+    expect(clonTiers['max_daily'], 600);
+    final fent = byId['journal_fentanyl']!;
+    expect(((fent['dosage_tiers'] as Map)['routes'] as Map)['transdermal']['unit'], 'µg/h');
+    expect((fent['parameters'] as Map)['half_life'], 3.7);
+    expect(((fent['route_params'] as Map)['sublingual'] as Map)['half_life'], 3.7);
+    expect(((fent['route_params'] as Map)['transdermal'] as Map)['half_life'], 20.0);
+
+    // #16 Distinct parent vs active metabolite half-lives
+    expect((byId['journal_venlafaxine']!['parameters'] as Map)['half_life'], 5.0);
+    expect((byId['journal_risperidone']!['parameters'] as Map)['half_life'], 6.0);
+
+    // #17 Explicit parent flags & salt equivalence
+    expect(byId['hrt_e2']!['is_parent'], isTrue);
+    expect(byId['hrt_t']!['is_parent'], isTrue);
+    expect(byId['journal_lithium']!['is_parent'], isTrue);
+    expect(byId['journal_lithium_carbonate']!['equivalence_factor'], closeTo(0.1879, 1e-4));
+
+    // #18 HRT ester routes cleaned (EV retains oral/sublingual; EB/EC/EN/EU injection only)
+    for (final ester in ['hrt_eb', 'hrt_ec', 'hrt_en', 'hrt_eu']) {
+      final routes = (byId[ester]!['routes'] as List).map((e) => (e as Map)['route']).toSet();
+      expect(routes, equals({'injection'}), reason: '$ester should only expose injection route');
+    }
+    final evRoutes = (byId['hrt_ev']!['routes'] as List).map((e) => (e as Map)['route']).toSet();
+    expect(evRoutes, containsAll(['injection', 'oral', 'sublingual']));
+    for (final tEster in ['hrt_tc', 'hrt_te', 'hrt_tu']) {
+      final routes = (byId[tEster]!['routes'] as List).map((e) => (e as Map)['route']).toSet();
+      expect(routes.contains('pellet'), isFalse, reason: '$tEster must not expose pellet route');
+    }
+
+    // #10 No unflagged template default ka == 1.4 masquerading as measured PK
+    for (final entry in byId.entries) {
+      if (entry.key.startsWith('hrt_')) continue;
+      if (entry.value['model_type'] == 'tracked_only') continue;
+      final params = (entry.value['parameters'] as Map?) ?? const {};
+      if (params['ka'] == 1.4) {
+        expect(
+          entry.value['estimated_pk'],
+          isTrue,
+          reason: '${entry.key} uses default ka=1.4 and must set estimated_pk: true',
+        );
+      }
+    }
+
+    // #20 Misclassified ddi_class entries cleared or reassigned
+    for (final cleared in [
+      'journal_benzocaine',
+      'journal_reserpine',
+      'journal_efavirenz',
+      'journal_mefloquine',
+      'journal_oxytocin',
+      'journal_orlistat',
+      'journal_naloxone',
+      'journal_biotin',
+      'journal_tizanidine',
+    ]) {
+      expect(byId[cleared]!['ddi_class'], isNull, reason: '$cleared should not have wrong ddi_class');
+    }
+    expect(byId['journal_amfepramone']!['ddi_class'], 'stimulant');
+    expect(byId['journal_lisdexamfetamine']!['ddi_class'], 'stimulant');
+
+    // #23/#25 Critical new & updated DDI rules
+    final allRules = <Map<String, dynamic>>[];
+    for (final assetPath in ValenceDrugAssets.ddiAssets) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final decoded = jsonDecode(File(relPath).readAsStringSync()) as Map<String, dynamic>;
+      for (final r in (decoded['interactions'] as List<dynamic>)) {
+        allRules.add(Map<String, dynamic>.from(r as Map));
+      }
+    }
+    Map<String, dynamic>? findRule(String x, String y) {
+      for (final r in allRules) {
+        if ((r['a'] == x && r['b'] == y) || (r['a'] == y && r['b'] == x)) return r;
+      }
+      return null;
+    }
+
+    expect(findRule('hrt_endocrine', 'mood_stabilizer_anticonvulsant')?['severity'], 'unsafe');
+    expect(findRule('mood_stabilizer_anticonvulsant', 'mood_stabilizer_anticonvulsant')?['severity'], 'unsafe');
+    expect(findRule('ssri', 'lithium')?['severity'], 'caution');
+    expect(findRule('ssri', 'sedating_antidepressant')?['severity'], 'caution');
+    expect(findRule('ssri', 'antipsychotic')?['mechanism'], 'qt_prolongation');
+    expect(findRule('benzodiazepine', 'gabapentinoid')?['severity'], 'unsafe');
+    expect(findRule('antipsychotic', 'maoi')?['mechanism'], 'hypotension');
+    expect(findRule('mdma_empathogen', 'ssri')?['mechanism'], 'psychedelic_modulation');
   });
 }

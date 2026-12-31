@@ -48,7 +48,8 @@
       "danger": 450,
       "max_daily": 400,
       "source": "FDA DailyMed SPL (Provigil)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_armodafinil",
@@ -97,7 +98,8 @@
       "danger": 400,
       "max_daily": 250,
       "source": "FDA DailyMed SPL (Nuvigil)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_dextromethorphan",
@@ -254,7 +256,8 @@
       "danger": 22.5,
       "max_daily": 7.5,
       "source": "UK EMC SmPC (Zimovane)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_tramadol",
@@ -281,11 +284,11 @@
       }
     ],
     "parameters": {
-      "half_life": 1.4,
-      "volume_of_distribution": 1,
-      "k_clear": 0.4951,
-      "ka": 0.1595,
-      "bioavailability": 0.8
+      "half_life": 6.3,
+      "volume_of_distribution": 2.7,
+      "k_clear": 0.11,
+      "ka": 1.5,
+      "bioavailability": 0.75
     },
     "duration_phases": {
       "oral": {
@@ -330,32 +333,14 @@
       {
         "route": "oral",
         "unit": "mg"
-      },
-      {
-        "route": "inhaled",
-        "unit": "mg"
       }
     ],
     "parameters": {
-      "half_life": 12,
-      "volume_of_distribution": 1,
+      "half_life": 12.0,
+      "volume_of_distribution": 0.9,
       "k_clear": 0.0578,
       "ka": 1.4699,
-      "bioavailability": 0.75
-    },
-    "route_params": {
-      "oral": {
-        "half_life": 12,
-        "ka": 1.4699,
-        "bioavailability": 0.75,
-        "k_clear": 0.0578
-      },
-      "inhaled": {
-        "half_life": 12,
-        "ka": 5.1859,
-        "bioavailability": 0.6,
-        "k_clear": 0.0578
-      }
+      "bioavailability": 0.9
     },
     "duration_phases": {
       "oral": {
@@ -551,7 +536,8 @@
       "danger": 5,
       "max_daily": 6,
       "source": "FDA DailyMed SPL (Ativan)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_etizolam",
@@ -852,7 +838,8 @@
       "danger": 40,
       "max_daily": 20,
       "source": "FDA DailyMed SPL (Zaleplon)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_temazepam",
@@ -1073,7 +1060,8 @@
       "strong": 75,
       "danger": 188,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_brotizolam",
@@ -1163,7 +1151,8 @@
       "danger": 40,
       "max_daily": 40,
       "source": "FDA DailyMed SPL (Onfi)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_clorazepate",
@@ -1209,7 +1198,8 @@
       "danger": 90,
       "max_daily": 90,
       "source": "FDA DailyMed SPL (Tranxene)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_delorazepam",
@@ -1252,7 +1242,8 @@
       "strong": 1.5,
       "danger": 2,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_estazolam",
@@ -1302,7 +1293,8 @@
       "danger": 4,
       "max_daily": 2,
       "source": "FDA DailyMed SPL (ProSom)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_flurazepam",
@@ -1346,7 +1338,8 @@
       "danger": 90,
       "max_daily": 30,
       "source": "FDA DailyMed SPL (Dalmane)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_flutazolam",
@@ -1390,7 +1383,8 @@
       "strong": 10,
       "danger": 16,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_flutoprazepam",
@@ -1433,7 +1427,8 @@
       "strong": 3,
       "danger": 6.25,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_halazepam",
@@ -1476,7 +1471,8 @@
       "strong": 40,
       "danger": 100,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_librium",
@@ -1497,10 +1493,10 @@
     ],
     "parameters": {
       "half_life": 17.5,
-      "volume_of_distribution": 1.2,
+      "volume_of_distribution": 0.4,
       "k_clear": 0.0396,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 2.0,
+      "bioavailability": 0.9
     },
     "duration_phases": {
       "general": {
@@ -1564,7 +1560,8 @@
       "strong": 10,
       "danger": 25,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_nitrazepam",
@@ -1613,7 +1610,8 @@
       "danger": 20,
       "max_daily": 10,
       "source": "UK EMC SmPC (Mogadon)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_oxazepam",
@@ -1661,7 +1659,8 @@
       "danger": 75,
       "max_daily": 120,
       "source": "FDA DailyMed SPL (Serax)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_phenazepam",
@@ -1683,11 +1682,11 @@
       }
     ],
     "parameters": {
-      "half_life": 12,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0578,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 60.0,
+      "volume_of_distribution": 2.5,
+      "k_clear": 0.0116,
+      "ka": 0.9,
+      "bioavailability": 0.8
     },
     "duration_phases": {
       "general": {
@@ -1753,7 +1752,8 @@
       "strong": 20,
       "danger": 32,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_adinazolam",
@@ -1798,7 +1798,8 @@
       "strong": 30,
       "danger": 62.5,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_bentazepam",
@@ -1842,7 +1843,8 @@
       "strong": 50,
       "danger": 93.8,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_camazepam",
@@ -1889,7 +1891,8 @@
       "strong": 40,
       "danger": 64,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_cinolazepam",
@@ -1934,7 +1937,8 @@
       "strong": 60,
       "danger": 150,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_clotiazepam",
@@ -1982,7 +1986,8 @@
       "strong": 10,
       "danger": 18.8,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_cloxazolam",
@@ -2022,7 +2027,8 @@
       "strong": 6,
       "danger": 15,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_ketazolam",
@@ -2062,7 +2068,8 @@
       "strong": 30,
       "danger": 75,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_loprazolam",
@@ -2105,7 +2112,8 @@
       "strong": 1.5,
       "danger": 3.75,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_lormetazepam",
@@ -2150,7 +2158,8 @@
       "strong": 2,
       "danger": 3.2,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_medazepam",
@@ -2200,7 +2209,8 @@
       "strong": 20,
       "danger": 32,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_mexazolam",
@@ -2246,7 +2256,8 @@
       "strong": 1.5,
       "danger": 2.5,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_nordazepam",
@@ -2291,7 +2302,8 @@
       "strong": 15,
       "danger": 37.5,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_oxazolam",
@@ -2335,7 +2347,8 @@
       "strong": 15,
       "danger": 37.5,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_pinazepam",
@@ -2378,7 +2391,8 @@
       "strong": 10,
       "danger": 25,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_quazepam",
@@ -2422,7 +2436,8 @@
       "danger": 60,
       "max_daily": 15,
       "source": "FDA DailyMed SPL (Doral)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_tetrazepam",
@@ -2462,7 +2477,8 @@
       "strong": 100,
       "danger": 250,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_zolazepam",
@@ -2563,7 +2579,8 @@
           "danger": 25
         }
       }
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_chlordiazepoxide",
@@ -2589,10 +2606,10 @@
     ],
     "parameters": {
       "half_life": 17.5,
-      "volume_of_distribution": 1,
+      "volume_of_distribution": 0.4,
       "k_clear": 0.0396,
-      "ka": 2.0007,
-      "bioavailability": 0.75
+      "ka": 2.0,
+      "bioavailability": 0.9
     },
     "duration_phases": {
       "oral": {
@@ -2645,8 +2662,9 @@
         "total_h": 11
       }
     },
-    "ddi_class": "benzodiazepine",
-    "journal_group": "china_class2"
+    "ddi_class": "stimulant",
+    "journal_group": "china_class2",
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_clorazepate_dipotassium",
@@ -2683,7 +2701,8 @@
       "danger": 135,
       "max_daily": 90,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_fludiazepam",
@@ -2807,7 +2826,8 @@
       "danger": 6,
       "max_daily": 3,
       "source": "FDA DailyMed SPL (Lunesta)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_phentermine",
@@ -2847,7 +2867,8 @@
       "danger": 75,
       "max_daily": 37.5,
       "source": "FDA DailyMed SPL (Adipex-P)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_allobarbital",
@@ -2890,7 +2911,8 @@
       "strong": 1500,
       "danger": 2500,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_barbital",
@@ -2933,7 +2955,8 @@
       "strong": 600,
       "danger": 1500,
       "source": "Pharmacopoeia Reference (Barbital)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_placdyl",
@@ -2971,7 +2994,7 @@
         "total_h": 7.5
       }
     },
-    "ddi_class": "cannabis",
+    "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
     "dosage_tiers": {
       "unit": "mg",
@@ -2980,7 +3003,8 @@
       "strong": 500,
       "danger": 938,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_glutethimide",
@@ -3029,7 +3053,8 @@
       "strong": 750,
       "danger": 1200,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_hexobarbital",
@@ -3073,7 +3098,8 @@
       "strong": 20,
       "danger": 37.5,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_methyprylon",
@@ -3115,7 +3141,8 @@
       "strong": 300,
       "danger": 480,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_pemoline",
@@ -3155,7 +3182,8 @@
       "strong": 40,
       "danger": 64,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_pentazocine",
@@ -3270,7 +3298,8 @@
       "strong": 100,
       "danger": 160,
       "source": "TripSit"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_amfecloral",
@@ -3302,7 +3331,8 @@
       }
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_thiopental",
@@ -3334,7 +3364,8 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "zh_name": "硫喷妥钠"
+    "zh_name": "硫喷妥钠",
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_alphenal",
@@ -3437,7 +3468,8 @@
       "danger": 150,
       "max_daily": 150,
       "source": "FDA DailyMed SPL (Didrex)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_brallobarbital",
@@ -3503,7 +3535,8 @@
       "danger": 250,
       "max_daily": 120,
       "source": "FDA DailyMed SPL (Butisol)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_butalbital",
@@ -3545,7 +3578,8 @@
       "danger": 300,
       "max_daily": 300,
       "source": "FDA DailyMed SPL (Fioricet)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_butethal",
@@ -3618,7 +3652,8 @@
       "strong": 2,
       "danger": 3,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_cyclobarbital",
@@ -3685,7 +3720,8 @@
       "danger": 40,
       "max_daily": 120,
       "source": "NMPA China SmPC (Dezocine)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_ethinamate",
@@ -3719,7 +3755,8 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_etomidate",
@@ -3740,16 +3777,16 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
     "parameters": {
-      "half_life": 75,
-      "volume_of_distribution": 1,
-      "k_clear": 0.0092,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "half_life": 2.9,
+      "volume_of_distribution": 4.5,
+      "k_clear": 0.239,
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2"
@@ -3813,7 +3850,8 @@
       "bioavailability": 0.75
     },
     "ddi_class": "alcohol_ghb",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_lefetamine",
@@ -3870,7 +3908,8 @@
       "bioavailability": 0.75
     },
     "ddi_class": "stimulant",
-    "journal_group": "china_class2"
+    "journal_group": "china_class2",
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_mefenorex",
@@ -3936,7 +3975,8 @@
       "danger": 600,
       "max_daily": 600,
       "source": "FDA Reference (Mebaral)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_meprobamate",
@@ -3975,7 +4015,8 @@
       "strong": 2400,
       "danger": 3600,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_metharbital",
@@ -4075,7 +4116,8 @@
       "danger": 40,
       "max_daily": 160,
       "source": "FDA DailyMed SPL (Nubain)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_perampanel",
@@ -4119,7 +4161,8 @@
       "danger": 18,
       "max_daily": 6,
       "source": "FDA DailyMed SPL"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_phendimetrazine",
@@ -4156,7 +4199,8 @@
       "danger": 210,
       "max_daily": 210,
       "source": "FDA DailyMed SPL (Bontril)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_phetharbital",
@@ -4274,7 +4318,8 @@
     },
     "ddi_class": "alcohol_ghb",
     "journal_group": "china_class2",
-    "zh_name": "硫戊巴比妥"
+    "zh_name": "硫戊巴比妥",
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_vinbarbital",

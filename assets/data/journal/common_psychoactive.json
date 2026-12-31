@@ -83,17 +83,17 @@
       }
     ],
     "parameters": {
-      "half_life": 5,
-      "volume_of_distribution": 1,
+      "half_life": 5.0,
+      "volume_of_distribution": 0.6,
       "k_clear": 0.1386,
       "ka": 1.953,
-      "bioavailability": 0.75
+      "bioavailability": 0.99
     },
     "route_params": {
       "oral": {
-        "half_life": 5,
+        "half_life": 5.0,
         "ka": 1.953,
-        "bioavailability": 0.75,
+        "bioavailability": 0.99,
         "k_clear": 0.1386
       },
       "insufflated": {
@@ -141,7 +141,7 @@
       "light": 50,
       "common": 100,
       "strong": 250,
-      "danger": 400,
+      "danger": 1000,
       "max_daily": 400,
       "source": "FDA Caffeine Guidance"
     }
@@ -235,7 +235,8 @@
       "strong": 4,
       "danger": 8,
       "source": "FDA NRT Monograph"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_piracetam",
@@ -321,7 +322,8 @@
       "danger": 3000,
       "max_daily": 1500,
       "source": "European SmPC (Draganon)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_kava",
@@ -364,7 +366,8 @@
       "danger": 600,
       "max_daily": 300,
       "source": "WHO Kava Risk Assessment (Kavalactones)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_blue_lotus",
@@ -481,7 +484,8 @@
       "danger": 60,
       "max_daily": 30,
       "source": "Clinical Nootropic Monograph"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_oxiracetam",
@@ -610,7 +614,8 @@
       "danger": 1800,
       "max_daily": 1200,
       "source": "European SmPC (Pramistar)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_theacrine",
@@ -675,7 +680,8 @@
       "strong": 200,
       "danger": 400,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_noopept",
@@ -765,7 +771,8 @@
       "danger": 60,
       "max_daily": 30,
       "source": "Clinical Nootropic Monograph"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_theobromine",
@@ -807,7 +814,8 @@
       "strong": 500,
       "danger": 1500,
       "source": "Clinical Pharmacology Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_kanna",
@@ -886,7 +894,8 @@
       "strong": 150,
       "danger": 400,
       "source": "Clinical Sceletium Extract Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_phenethylamine",
@@ -928,7 +937,8 @@
       "strong": 500,
       "danger": 1000,
       "source": "Harm-Reduction Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_methylliberine",

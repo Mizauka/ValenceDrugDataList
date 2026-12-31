@@ -154,7 +154,8 @@
           "max_daily": 200
         }
       }
-    }
+    },
+    "is_parent": true
   },
   {
     "drug_id": "hrt_eb",
@@ -175,14 +176,6 @@
     "routes": [
       {
         "route": "injection",
-        "unit": "mg"
-      },
-      {
-        "route": "oral",
-        "unit": "mg"
-      },
-      {
-        "route": "sublingual",
         "unit": "mg"
       }
     ],
@@ -398,14 +391,6 @@
       {
         "route": "injection",
         "unit": "mg"
-      },
-      {
-        "route": "oral",
-        "unit": "mg"
-      },
-      {
-        "route": "sublingual",
-        "unit": "mg"
       }
     ],
     "parameters": {
@@ -516,14 +501,6 @@
       {
         "route": "injection",
         "unit": "mg"
-      },
-      {
-        "route": "oral",
-        "unit": "mg"
-      },
-      {
-        "route": "sublingual",
-        "unit": "mg"
       }
     ],
     "parameters": {
@@ -632,14 +609,6 @@
     "routes": [
       {
         "route": "injection",
-        "unit": "mg"
-      },
-      {
-        "route": "oral",
-        "unit": "mg"
-      },
-      {
-        "route": "sublingual",
         "unit": "mg"
       }
     ],
@@ -929,7 +898,8 @@
           "danger": 10000
         }
       }
-    }
+    },
+    "is_parent": true
   },
   {
     "drug_id": "hrt_tc",
@@ -954,10 +924,6 @@
       },
       {
         "route": "sc",
-        "unit": "mg"
-      },
-      {
-        "route": "pellet",
         "unit": "mg"
       }
     ],
@@ -1041,10 +1007,6 @@
       },
       {
         "route": "sc",
-        "unit": "mg"
-      },
-      {
-        "route": "pellet",
         "unit": "mg"
       }
     ],
@@ -1134,10 +1096,6 @@
       },
       {
         "route": "oral",
-        "unit": "mg"
-      },
-      {
-        "route": "pellet",
         "unit": "mg"
       }
     ],

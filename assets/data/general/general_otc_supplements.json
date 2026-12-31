@@ -92,7 +92,8 @@
       "danger": 600,
       "max_daily": 400,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_melatonin",
@@ -185,7 +186,8 @@
       "danger": 1200,
       "max_daily": 600,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_aspirin",
@@ -232,7 +234,8 @@
       "danger": 4000,
       "max_daily": 4000,
       "source": "FDA DailyMed SPL (Aspirin)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_dramamine",
@@ -277,7 +280,8 @@
       "danger": 400,
       "max_daily": 400,
       "source": "FDA DailyMed SPL (Dimenhydrinate)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_tyrosine",
@@ -313,7 +317,6 @@
         "total_h": 3
       }
     },
-    "ddi_class": "stimulant",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -323,7 +326,8 @@
       "danger": 6000,
       "max_daily": 4000,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_ashwagandha",
@@ -365,7 +369,8 @@
       "danger": 2000,
       "max_daily": 1200,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_ibuprofen",
@@ -391,10 +396,10 @@
       }
     ],
     "parameters": {
-      "half_life": 3,
-      "volume_of_distribution": 1.5,
-      "k_clear": 0.231,
-      "ka": 1.4,
+      "half_life": 2.2,
+      "volume_of_distribution": 0.15,
+      "k_clear": 0.3151,
+      "ka": 1.6,
       "bioavailability": 0.9
     },
     "duration_phases": {
@@ -435,11 +440,11 @@
       }
     ],
     "parameters": {
-      "half_life": 14,
-      "volume_of_distribution": 1.5,
+      "half_life": 14.0,
+      "volume_of_distribution": 0.16,
       "k_clear": 0.0495,
-      "ka": 1.4,
-      "bioavailability": 1
+      "ka": 1.2,
+      "bioavailability": 0.95
     },
     "duration_phases": {
       "general": {
@@ -484,10 +489,10 @@
     ],
     "parameters": {
       "half_life": 2.2,
-      "volume_of_distribution": 1.5,
+      "volume_of_distribution": 0.95,
       "k_clear": 0.3151,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 1.8,
+      "bioavailability": 0.88
     },
     "duration_phases": {
       "general": {
@@ -502,7 +507,7 @@
       "light": 325,
       "common": 500,
       "strong": 1000,
-      "danger": 4000,
+      "danger": 6000,
       "max_daily": 4000,
       "source": "FDA DailyMed SPL (Acetaminophen)"
     }
@@ -552,7 +557,8 @@
       "strong": 5000,
       "danger": 15000,
       "source": "Herbal / Caffeine Equivalent Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_alpha_gpc",
@@ -591,7 +597,8 @@
       "danger": 1800,
       "max_daily": 1200,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_choline_bitartrate",
@@ -634,7 +641,8 @@
       "danger": 3500,
       "max_daily": 3000,
       "source": "NIH ODS Choline UL Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_citicoline",
@@ -723,7 +731,8 @@
       "danger": 25,
       "max_daily": 20,
       "source": "ISSN Creatine Position Stand"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_n_acetylcysteine",
@@ -807,7 +816,8 @@
       "danger": 2400,
       "max_daily": 1600,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_cyclizine",
@@ -857,7 +867,8 @@
       "danger": 200,
       "max_daily": 150,
       "source": "BNF / EMC SmPC (Cyclizine)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_doxylamine",
@@ -898,7 +909,8 @@
       "danger": 150,
       "max_daily": 75,
       "source": "FDA DailyMed SPL (Unisom)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_gaba",
@@ -945,7 +957,8 @@
       "danger": 3000,
       "max_daily": 3000,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_huperzine_a",
@@ -1032,7 +1045,6 @@
         "total_h": 8
       }
     },
-    "ddi_class": "stimulant",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -1042,7 +1054,8 @@
       "danger": 1200,
       "max_daily": 600,
       "source": "French SmPC (Arcalion)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_cocoa",
@@ -1117,7 +1130,8 @@
       "danger": 5000,
       "max_daily": 3000,
       "source": "Clinical Supplement Reference"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_bilobalide",
@@ -1194,7 +1208,6 @@
       "ka": 1.4,
       "bioavailability": 0.75
     },
-    "ddi_class": "stimulant",
     "general_group": "otc",
     "dosage_tiers": {
       "unit": "mg",
@@ -1695,7 +1708,8 @@
       "danger": 150,
       "max_daily": 100,
       "source": "FDA DailyMed SPL (Meclizine)"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_noscapine",
@@ -1737,7 +1751,8 @@
       "danger": 200,
       "max_daily": 120,
       "source": "European Antitussive Monograph"
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_uridine",
@@ -1818,6 +1833,7 @@
       "strong": 2,
       "danger": 10,
       "source": "FDA DailyMed SPL (Cyanocobalamin)"
-    }
+    },
+    "estimated_pk": true
   }
 ]

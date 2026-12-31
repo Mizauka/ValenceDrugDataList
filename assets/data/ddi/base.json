@@ -88,7 +88,7 @@
       "zh_tw": "加巴噴丁類 / GABA-B 激動劑",
       "en": "Gabapentinoids / GABA-B Agonists",
       "ja": "ガバペンチノイド / GABA-B 作動薬",
-      "examples": "普瑞巴林 · 加巴喷丁 · 巴氯芬 · 菲尼布特"
+      "examples": "普瑞巴林 · 加巴喷丁 · 巴氯芬"
     },
     {
       "id": "sedating_antihistamine",
@@ -96,7 +96,7 @@
       "zh_tw": "鎮靜抗組胺 / 中樞肌鬆藥",
       "en": "Sedating Antihistamines / Muscle Relaxants",
       "ja": "鎮静性抗ヒスタミン薬 / 中枢性筋弛緩薬",
-      "examples": "苯海拉明 · 异丙嗪 · 羟嗪 · 多西拉敏 · 替扎尼定"
+      "examples": "苯海拉明 · 异丙嗪 · 羟嗪 · 多西拉敏 · 环苯扎林"
     },
     {
       "id": "antipsychotic",
@@ -390,7 +390,7 @@
       "a": "antipsychotic",
       "b": "maoi",
       "severity": "caution",
-      "mechanism": "cardiovascular_stimulant",
+      "mechanism": "hypotension",
       "dose_weighted": false,
       "zh_cn": "可能加重体位性低血压、镇静与锥体外系反应，联用需严格遵医嘱监测。",
       "zh_tw": "可能加重體位性低血壓、鎮靜與錐體外系反應，聯用需嚴格遵醫囑監測。",
@@ -422,15 +422,16 @@
       "a": "antipsychotic",
       "b": "mood_stabilizer_anticonvulsant",
       "severity": "caution",
-      "mechanism": "cns_sedation",
+      "mechanism": "cyp_metabolic",
       "dose_weighted": true,
-      "zh_cn": "临床常用双相联合方案；常规剂量下主要留意嗜睡、头晕或体位性低血压，按医嘱复查血药浓度与肝功。",
-      "zh_tw": "臨床常用雙相聯合方案；常規劑量下主要留意嗜睡、頭暈或體位性低血壓，按醫囑複查血藥濃度與肝功。",
-      "en": "Common clinical bipolar regimen; watch for mild-to-moderate drowsiness or orthostatic dizziness and follow routine lab monitoring.",
-      "ja": "双極性障害で一般的な併用です。通常用量では眠気・ふらつきに留意し、定期的な血中濃度・肝機能検査を行ってください。",
+      "zh_cn": "需区分酶诱导剂与常规双相联用：卡马西平与氯氮平禁忌联用（粒细胞缺乏与显著降低氯氮平血药浓度），且卡马西平会大幅降低喹硫平/氟哌啶醇暴露；丙戊酸等联用需定期监测血药浓度与肝功。",
+      "zh_tw": "需區分酶誘導劑與常規雙相聯用：卡馬西平與氯氮平禁忌聯用（粒細胞缺乏與顯著降低氯氮平血藥濃度），且卡馬西平會大幅降低喹硫平／氟哌啶醇暴露；丙戊酸等聯用需定期監測血藥濃度與肝功。",
+      "en": "Avoid carbamazepine + clozapine (additive agranulocytosis risk and CYP3A4/1A2 induction sharply lowering clozapine/quetiapine/haloperidol exposure); valproate + atypical antipsychotics require routine TDM and sedation monitoring.",
+      "ja": "カルバマゼピンとクロザピンの併用は禁忌（無顆粒球症リスクと CYP 誘導による血中濃度低下）です。クエチアピン等の濃度低下にも注意し、バルプロ酸併用時は血中濃度と肝機能を監視してください。",
       "sources": [
-        "CANMAT / ISBD Bipolar Disorder Guidelines",
-        "Stockley's Drug Interactions"
+        "FDA Boxed Warning: Clozapine (Avoid Carbamazepine)",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)",
+        "CANMAT / ISBD Bipolar Disorder Guidelines (2018)"
       ],
       "reviewed_at": "2026-12"
     },
@@ -469,7 +470,7 @@
       "a": "antipsychotic",
       "b": "sedating_antihistamine",
       "severity": "caution",
-      "mechanism": "cns_sedation",
+      "mechanism": "anticholinergic",
       "dose_weighted": true,
       "zh_cn": "抗组胺/抗胆碱及镇静作用叠加，易引起嗜睡、口干或起立头晕。",
       "zh_tw": "抗組胺／抗膽鹼及鎮靜作用疊加，易引起嗜睡、口乾或起立頭暈。",
@@ -515,13 +516,13 @@
     {
       "a": "benzodiazepine",
       "b": "gabapentinoid",
-      "severity": "caution",
+      "severity": "unsafe",
       "mechanism": "cns_sedation",
       "dose_weighted": true,
-      "zh_cn": "镇静与共济失调叠加；常规剂量下留意嗜睡与头晕，大剂量联用会显著增加呼吸抑制风险。",
-      "zh_tw": "鎮靜與共濟失調疊加；常規劑量下留意嗜睡與頭暈，大劑量聯用會顯著增加呼吸抑制風險。",
-      "en": "Additive sedation and dizziness; manageable at low prescribed doses, but higher doses elevate respiratory depression risk.",
-      "ja": "鎮静とふらつきが重なります。通常用量では眠気に留意し、高用量併用は呼吸抑制リスクが増すため避けてください。",
+      "zh_cn": "FDA 安全警示：加巴喷丁类与苯二氮䓬联用会显著叠加中枢镇静、共济失调与呼吸抑制风险，应谨慎评估并避免高剂量合用。",
+      "zh_tw": "FDA 安全警示：加巴噴丁類與苯二氮䓬聯用會顯著疊加中樞鎮靜、共濟失調與呼吸抑制風險，應謹慎評估並避免高劑量合用。",
+      "en": "FDA safety warning: gabapentinoids with benzodiazepines markedly compound CNS sedation, ataxia, and respiratory depression risk.",
+      "ja": "FDA 安全性警告：ガバペンチノイドとベンゾジアゼピンの併用は鎮静・運動失調・呼吸抑制リスクを著しく高めます。",
       "sources": [
         "FDA Drug Safety Communication: Gabapentinoids & CNS Depressants (2019)",
         "Stockley's Drug Interactions"
@@ -699,16 +700,17 @@
     {
       "a": "lithium",
       "b": "mood_stabilizer_anticonvulsant",
-      "severity": "lowRisk",
+      "severity": "caution",
       "mechanism": "lithium_toxicity",
       "dose_weighted": false,
-      "zh_cn": "双相情感障碍常用联合心境稳定方案；常规剂量下通常耐受良好，按医嘱定期监测血锂浓度、丙戊酸血药浓度、肝功与震颤表现即可。",
-      "zh_tw": "雙相情感障礙常用聯合心境穩定方案；常規劑量下通常耐受良好，按醫囑定期監測血鋰濃度、丙戊酸血藥濃度、肝功與震顫表現即可。",
-      "en": "Standard bipolar combination therapy; generally well tolerated with routine lithium/valproate serum levels, liver function, and tremor monitoring.",
-      "ja": "双極性障害で一般的な気分安定薬の併用です。定期的な血中リチウム・バルプロ酸濃度や肝機能・振戦の経過観察を行ってください。",
+      "zh_cn": "需按具体药物区分：锂盐与卡马西平联用即使血锂正常也可诱发神经毒性（共济失调、震颤、意识模糊）；与丙戊酸/拉莫三嗪合用通常耐受较好，需定期复查血药浓度与肝功。",
+      "zh_tw": "需按具體藥物區分：鋰鹽與卡馬西平聯用即使血鋰正常也可誘發神經毒性（共濟失調、震顫、意識模糊）；與丙戊酸／拉莫三嗪合用通常耐受較好，需定期複查血藥濃度與肝功。",
+      "en": "Agent-dependent risk: lithium + carbamazepine can cause neurotoxicity (ataxia, tremor, confusion) even at normal serum lithium levels; lithium + valproate/lamotrigine is widely used with routine TDM and tremor monitoring.",
+      "ja": "薬剤により注意点が異なります：リチウムとカルバマゼピンの併用は正常血中濃度でも神経毒性（運動失調・振戦・錯乱）を起こし得ます。バルプロ酸・ラモトリギンとの併用は定期的な血中濃度監視下で管理します。",
       "sources": [
-        "CANMAT / ISBD Bipolar Disorder Guidelines",
-        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology"
+        "FDA Prescribing Information: Lithium Carbonate (Carbamazepine Neurotoxicity)",
+        "CANMAT / ISBD Bipolar Disorder Guidelines (2018)",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
       ],
       "reviewed_at": "2026-12"
     },
@@ -725,6 +727,88 @@
       "sources": [
         "Stockley's Drug Interactions (Lithium & Antidepressants)",
         "FDA Prescribing Information: Trazodone"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "hrt_endocrine",
+      "b": "mood_stabilizer_anticonvulsant",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "显著药代动力学相互作用：雌激素可诱导 UGT1A4 代谢，使拉莫三嗪血药浓度下降约 50%（诱发发作或情绪失稳，停用雌激素时则可能反跳毒性）；卡马西平/苯妥英等酶诱导剂也会显著降低雌二醇与孕激素血药浓度。",
+      "zh_tw": "顯著藥代動力學交互作用：雌激素可誘導 UGT1A4 代謝，使拉莫三嗪血藥濃度下降約 50%（誘發發作或情緒失穩，停用雌激素時則可能反跳毒性）；卡馬西平／苯妥英等酶誘導劑也會顯著降低雌二醇與孕激素血藥濃度。",
+      "en": "Major PK interaction: estrogens induce UGT1A4 glucuronidation and can halve lamotrigine serum concentrations (risking seizure/mood relapse, or rebound toxicity when paused); enzyme-inducing anticonvulsants (carbamazepine, phenytoin) markedly lower estradiol and progestogen levels.",
+      "ja": "重要な薬物動態相互作用：エストロゲンは UGT1A4 を誘導しラモトリギン血中濃度を約 50% 低下させます（中止時は反跳毒性の恐れ）。またカルバマゼピンやフェニトインはエストラジオール・黄体ホルモンの血中濃度を著しく低下させます。",
+      "sources": [
+        "FDA Prescribing Information: Lamictal (Lamotrigine) — Estrogen-Containing Products",
+        "Sabers et al., Neurology 2003 (Lamotrigine Plasma Levels Reduced by Oral Contraceptives)",
+        "Endocrine Society Clinical Practice Guideline (2017)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "mood_stabilizer_anticonvulsant",
+      "b": "mood_stabilizer_anticonvulsant",
+      "severity": "unsafe",
+      "mechanism": "cyp_metabolic",
+      "dose_weighted": false,
+      "zh_cn": "类内强代谢相互作用：丙戊酸抑制 UGT1A4，可使拉莫三嗪半衰期与暴露量翻倍并显著升高史蒂文斯-约翰逊综合征（SJS/TEN）严重皮疹风险（必须采用减半滴定方案）；卡马西平/苯妥英则强诱导拉莫三嗪与丙戊酸清除。",
+      "zh_tw": "類內強代謝交互作用：丙戊酸抑制 UGT1A4，可使拉莫三嗪半衰期與暴露量翻倍並顯著升高史蒂文斯-約翰遜症候群（SJS/TEN）嚴重皮疹風險（必須採用減半滴定方案）；卡馬西平／苯妥英則強誘導拉莫三嗪與丙戊酸清除。",
+      "en": "Critical intra-class PK interaction: valproate inhibits UGT1A4 and roughly doubles lamotrigine half-life/exposure, sharply elevating Stevens-Johnson syndrome (SJS/TEN) rash risk (halved titration schedule mandatory); carbamazepine/phenytoin strongly induce lamotrigine and valproate clearance.",
+      "ja": "同クラス内の重大な薬物動態相互作用：バルプロ酸は UGT1A4 を阻害しラモトリギン血中濃度を約 2 倍に上昇させ、SJS/TEN 等の重篤な皮膚障害リスクを高めます（減量漸増が必須）。カルバマゼピンやフェニトインは逆に代謝を強く誘導します。",
+      "sources": [
+        "FDA Boxed Warning: Lamictal (Lamotrigine) — Serious Skin Rashes with Valproate",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "ssri",
+      "b": "lithium",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "血清素能效应叠加：合用期间（尤其起始或加量阶段）需留意震颤加重、出汗、激越、肌阵挛或早期血清素综合征表现，并按医嘱监测血锂。",
+      "zh_tw": "血清素能效應疊加：合用期間（尤其起始或加量階段）需留意震顫加重、出汗、激越、肌陣攣或早期血清素症候群表現，並按醫囑監測血鋰。",
+      "en": "Additive serotonergic activity: monitor for worsened tremor, diaphoresis, agitation, clonus, or early serotonin toxicity—especially during initiation or dose increases—alongside routine lithium monitoring.",
+      "ja": "セロトニン作動性の相加作用があります。開始時や増量時は振戦の悪化・発汗・焦燥・ミオクローヌスなどセロトニン毒性の初期兆候と血中リチウム濃度に留意してください。",
+      "sources": [
+        "FDA Prescribing Information: Lithium Carbonate — Serotonergic Drugs",
+        "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "ssri",
+      "b": "sedating_antidepressant",
+      "severity": "caution",
+      "mechanism": "serotonin_toxicity",
+      "dose_weighted": false,
+      "zh_cn": "SSRI/SNRI 与曲唑酮或米氮平联用会叠加血清素负荷（氟西汀/帕罗西汀亦抑制 CYP2D6 代谢），起始或加量时留意过度镇静、体位性头晕或血清素毒性症状。",
+      "zh_tw": "SSRI/SNRI 與曲唑酮或米氮平聯用會疊加血清素負荷（氟西汀／帕羅西汀亦抑制 CYP2D6 代謝），起始或加量時留意過度鎮靜、體位性頭暈或血清素毒性症狀。",
+      "en": "Additive serotonergic load with trazodone or mirtazapine (plus CYP2D6 inhibition by fluoxetine/paroxetine); watch for excessive sedation, orthostatic dizziness, or serotonin toxicity during dose titration.",
+      "ja": "SSRI/SNRI とトラゾドンまたはミルタザピンの併用はセロトニン負荷が重なります（フルオキセチン・パロキセチンは CYP2D6 も阻害）。増量時は過度な鎮静やセロトニン症状に留意してください。",
+      "sources": [
+        "FDA Prescribing Information: Trazodone & Mirtazapine (Serotonin Syndrome)",
+        "Boyer & Shannon, N Engl J Med 2005 (The Serotonin Syndrome)"
+      ],
+      "reviewed_at": "2026-12"
+    },
+    {
+      "a": "ssri",
+      "b": "antipsychotic",
+      "severity": "caution",
+      "mechanism": "qt_prolongation",
+      "dose_weighted": false,
+      "zh_cn": "需关注 QTc 延长叠加（尤其西酞普兰/艾司西酞普兰联用氟哌啶醇、齐拉西酮、匹莫齐特或喹硫平）及氟西汀/帕罗西汀抑制 CYP2D6 导致利培酮、阿立哌唑等血药浓度升高。",
+      "zh_tw": "需關注 QTc 延長疊加（尤其西酞普蘭／艾司西酞普蘭聯用氟哌啶醇、齊拉西酮、匹莫齊特或喹硫平）及氟西汀／帕羅西汀抑制 CYP2D6 導致利培酮、阿立哌唑等血藥濃度升高。",
+      "en": "Watch for additive QTc prolongation (especially citalopram/escitalopram with haloperidol, ziprasidone, pimozide, or quetiapine) and CYP2D6 inhibition by fluoxetine/paroxetine elevating risperidone or aripiprazole exposure.",
+      "ja": "QTc 延長の相加（特にシタロプラム／エスシタロプラムとハロペリドール・ジプラシドン・クエチアピン等）およびフルオキセチン／パロキセチンによる CYP2D6 阻害での抗精神病薬血中濃度上昇に注意してください。",
+      "sources": [
+        "FDA Drug Safety Communication: Celexa (Citalopram) QT Prolongation (2012)",
+        "CredibleMeds QTdrugs List",
+        "AGNP Consensus Guidelines for TDM in Neuropsychopharmacology (2018)"
       ],
       "reviewed_at": "2026-12"
     }
