@@ -35,3 +35,13 @@ flutter test
 | 主题 | 路径 | 什么时候读 |
 | --- | --- | --- |
 | 药物 PK 参数、DDI 矩阵与说明书编写细则 | `.agents/rules/dataset-ddi-inserts.md` | 新增或修改任何药物条目、剂量分级、DDI 规则或说明书分片之前必读 |
+
+## 技能（`.agents/skills/`）
+
+以下按需触发的操作流程附带零依赖 Python 校验脚本，改数据前优先启用：
+
+| Skill | 路径 | 适用场景 |
+| --- | --- | --- |
+| `add-or-edit-drug` | `.agents/skills/add-or-edit-drug/SKILL.md` | 新增/修改药物 PK、途径、代谢物、分级与清单计数（附 `scripts/verify_drug.py`） |
+| `edit-ddi-matrix` | `.agents/skills/edit-ddi-matrix/SKILL.md` | 增删/拆分 DDI 类别与交互规则并输出四文档同步计数（附 `scripts/audit_ddi.py`） |
+| `curate-package-insert` | `.agents/skills/curate-package-insert/SKILL.md` | 抓取或编写说明书分片并做五项防污染核验（附 `scripts/check_inserts.py`） |
