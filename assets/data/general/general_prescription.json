@@ -24,9 +24,9 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 0.25,
       "volume_of_distribution": 1.5,
-      "k_clear": 0.1155,
+      "k_clear": 2.772589,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -170,9 +170,9 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 0.02,
       "volume_of_distribution": 1.5,
-      "k_clear": 0.1155,
+      "k_clear": 34.657359,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -185,7 +185,7 @@
       "ka": true,
       "bioavailability": true,
       "volume_of_distribution": true,
-      "half_life": true
+      "half_life": false
     }
   },
   {
@@ -236,7 +236,8 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "ddi_washout_h": 336.0
   },
   {
     "drug_id": "journal_efavirenz",
@@ -753,7 +754,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "cyp_inhibitor"
+    ]
   },
   {
     "drug_id": "journal_oxytocin",
@@ -784,9 +788,10 @@
     "parameters": {
       "half_life": 0.08,
       "volume_of_distribution": 0.17,
-      "k_clear": 8.6643,
+      "k_clear": 8.66434,
       "ka": 60.0,
-      "bioavailability": 1.0
+      "bioavailability": 1.0,
+      "iu_potency_mg_per_iu": 0.00167
     },
     "general_group": "prescription",
     "estimated_pk": true,
@@ -810,6 +815,21 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 0.08,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 8.66434
+      },
+      "intranasal": {
+        "half_life": 0.08,
+        "ka": 3.0,
+        "bioavailability": 0.02,
+        "k_clear": 8.66434
+      }
     }
   },
   {
@@ -1104,7 +1124,8 @@
       "volume_of_distribution": 1,
       "k_clear": 0.1386,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.75,
+      "equivalence_factor": 0.8761
     },
     "duration_phases": {
       "general": {
@@ -1465,14 +1486,14 @@
       "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed",
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": false,
       "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": false
-    }
+    },
+    "ddi_class": "pde5_inhibitor"
   },
   {
     "drug_id": "journal_cialis",
@@ -1519,14 +1540,14 @@
       "estimated": true
     },
     "estimated_pk": true,
-    "ddi_class_status": "none_confirmed",
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": false,
       "bioavailability": true,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "ddi_class": "pde5_inhibitor"
   },
   {
     "drug_id": "journal_trihexyphenidyl",
@@ -1935,7 +1956,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "cyp_inhibitor"
+    ]
   },
   {
     "drug_id": "journal_apomorphine",
@@ -1958,27 +1982,55 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "subcutaneous",
+        "unit": "mg"
+      },
+      {
+        "route": "sublingual",
         "unit": "mg"
       }
     ],
     "parameters": {
       "half_life": 0.667,
       "volume_of_distribution": 3.11,
-      "k_clear": 1.0397,
-      "ka": 2.6591,
+      "k_clear": 1.039201,
+      "ka": 6.0,
       "bioavailability": 1.0
     },
     "general_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
-      "light": 0.2,
-      "common": 10,
-      "strong": 30,
-      "danger": 45,
-      "source": "FDA DailyMed SPL",
-      "scope": "daily",
-      "estimated": true
+      "light": 1,
+      "common": 2,
+      "strong": 4,
+      "danger": 8,
+      "max_single": 6,
+      "max_daily": 20,
+      "scope": "single",
+      "estimated": true,
+      "source": "FDA DailyMed SPL: Apokyn (SC rescue) / Kynmobi (sublingual)",
+      "routes": {
+        "subcutaneous": {
+          "unit": "mg",
+          "light": 1,
+          "common": 2,
+          "strong": 4,
+          "danger": 8,
+          "max_single": 6,
+          "max_daily": 20,
+          "scope": "single"
+        },
+        "sublingual": {
+          "unit": "mg",
+          "light": 10,
+          "common": 15,
+          "strong": 30,
+          "danger": 45,
+          "max_single": 30,
+          "max_daily": 90,
+          "scope": "single"
+        }
+      }
     },
     "ddi_class_status": "none_confirmed",
     "vd_basis": "Vz",
@@ -1988,6 +2040,20 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "subcutaneous": {
+        "half_life": 0.667,
+        "ka": 6.0,
+        "bioavailability": 1.0,
+        "k_clear": 1.039201
+      },
+      "sublingual": {
+        "half_life": 0.667,
+        "ka": 2.5,
+        "bioavailability": 0.18,
+        "k_clear": 1.039201
+      }
     }
   },
   {
@@ -2218,7 +2284,7 @@
       "volume_of_distribution": 1.5,
       "k_clear": 0.1155,
       "ka": 3.5371,
-      "bioavailability": 0.75
+      "bioavailability": 0.1
     },
     "zh_name": "氯贝胆碱",
     "general_group": "prescription",
@@ -2948,14 +3014,14 @@
       "scope": "daily",
       "estimated": true
     },
-    "ddi_class_status": "none_confirmed",
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": false,
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "ddi_class": "nsaid"
   },
   {
     "drug_id": "journal_dicyclomine",
@@ -3081,7 +3147,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
@@ -3089,8 +3155,8 @@
       "half_life": 3.4,
       "volume_of_distribution": 2,
       "k_clear": 0.203867,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "mild_stimulant",
     "general_group": "prescription",
@@ -3109,9 +3175,18 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 3.4,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.203867
+      }
     }
   },
   {
@@ -3279,9 +3354,9 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 1.75,
       "volume_of_distribution": 1.2,
-      "k_clear": 0.1155,
+      "k_clear": 0.396084,
       "ka": 2.0246,
       "bioavailability": 0.1
     },
@@ -3579,7 +3654,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
@@ -3587,8 +3662,8 @@
       "half_life": 0.81,
       "volume_of_distribution": 1.2,
       "k_clear": 0.8557,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "general_anesthetic",
     "general_group": "prescription",
@@ -3608,9 +3683,18 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": true
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 0.81,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.8557
+      }
     }
   },
   {
@@ -3638,9 +3722,9 @@
       }
     ],
     "parameters": {
-      "half_life": 24,
+      "half_life": 1.5,
       "volume_of_distribution": 12,
-      "k_clear": 0.0289,
+      "k_clear": 0.462098,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -3662,8 +3746,9 @@
       "ka": true,
       "bioavailability": true,
       "volume_of_distribution": true,
-      "half_life": true
-    }
+      "half_life": false
+    },
+    "ddi_washout_h": 336.0
   },
   {
     "drug_id": "journal_ibudilast",
@@ -3983,16 +4068,20 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "infiltration",
+        "unit": "mg"
+      },
+      {
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
     "parameters": {
       "half_life": 1.5,
       "volume_of_distribution": 1.1,
-      "k_clear": 0.4621,
-      "ka": 1.8484,
-      "bioavailability": 0.35
+      "k_clear": 0.462098,
+      "ka": 3.0,
+      "bioavailability": 1.0
     },
     "general_group": "prescription",
     "ddi_class_status": "none_confirmed",
@@ -4010,11 +4099,27 @@
     },
     "vd_basis": "unknown",
     "estimated_params": {
-      "ka": false,
+      "ka": true,
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "route_params": {
+      "infiltration": {
+        "half_life": 1.5,
+        "ka": 3.0,
+        "bioavailability": 0.9,
+        "k_clear": 0.462098
+      },
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 1.5,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.462098
+      }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_liraglutide",
@@ -4206,14 +4311,14 @@
       "scope": "single",
       "estimated": true
     },
-    "ddi_class_status": "none_confirmed",
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
       "bioavailability": true,
       "volume_of_distribution": true,
       "half_life": true
-    }
+    },
+    "ddi_class": "mild_stimulant"
   },
   {
     "drug_id": "journal_melevodopa",
@@ -4231,9 +4336,9 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 1.3,
       "volume_of_distribution": 1.5,
-      "k_clear": 0.1155,
+      "k_clear": 0.53319,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -4258,7 +4363,7 @@
       "ka": true,
       "bioavailability": true,
       "volume_of_distribution": true,
-      "half_life": true
+      "half_life": false
     }
   },
   {
@@ -4283,7 +4388,11 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
+        "unit": "mg"
+      },
+      {
+        "route": "intramuscular",
         "unit": "mg"
       }
     ],
@@ -4291,8 +4400,8 @@
       "half_life": 5,
       "volume_of_distribution": 3.2,
       "k_clear": 0.1386,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 3.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "sympathomimetic",
     "general_group": "prescription",
@@ -4311,9 +4420,24 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": true
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 5,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.1386
+      },
+      "intramuscular": {
+        "half_life": 5,
+        "ka": 3.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.1386
+      }
     }
   },
   {
@@ -4383,7 +4507,11 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
+        "unit": "mg"
+      },
+      {
+        "route": "intramuscular",
         "unit": "mg"
       }
     ],
@@ -4391,8 +4519,8 @@
       "half_life": 3,
       "volume_of_distribution": 3.2,
       "k_clear": 0.231,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 3.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "sympathomimetic",
     "general_group": "prescription",
@@ -4412,9 +4540,24 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": true
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 3,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.231
+      },
+      "intramuscular": {
+        "half_life": 3,
+        "ka": 3.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.231
+      }
     }
   },
   {
@@ -4432,26 +4575,51 @@
       {
         "route": "oral",
         "unit": "mg"
+      },
+      {
+        "route": "subcutaneous",
+        "unit": "mg"
       }
     ],
     "parameters": {
-      "half_life": 15,
+      "half_life": 8.0,
       "volume_of_distribution": 1.1,
-      "k_clear": 0.04621,
+      "k_clear": 0.086643,
       "ka": 2.7768,
-      "bioavailability": 0.75
+      "bioavailability": 0.01
     },
     "zh_name": "溴化甲基纳曲酮",
     "general_group": "prescription",
     "dosage_tiers": {
       "unit": "mg",
-      "light": 8,
-      "common": 450,
-      "strong": 900,
-      "danger": 1350,
-      "source": "FDA DailyMed SPL",
+      "light": 150,
+      "common": 300,
+      "strong": 450,
+      "danger": 900,
+      "max_daily": 450,
       "scope": "daily",
-      "estimated": true
+      "estimated": true,
+      "source": "FDA DailyMed SPL: Relistor (oral 450 mg QD; SC 8-12 mg QD)",
+      "routes": {
+        "oral": {
+          "unit": "mg",
+          "light": 150,
+          "common": 300,
+          "strong": 450,
+          "danger": 900,
+          "max_daily": 450,
+          "scope": "daily"
+        },
+        "subcutaneous": {
+          "unit": "mg",
+          "light": 8,
+          "common": 12,
+          "strong": 16,
+          "danger": 24,
+          "max_daily": 12,
+          "scope": "daily"
+        }
+      }
     },
     "estimated_pk": true,
     "ddi_class_status": "none_confirmed",
@@ -4461,6 +4629,20 @@
       "bioavailability": true,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "oral": {
+        "half_life": 8.0,
+        "ka": 2.7768,
+        "bioavailability": 0.01,
+        "k_clear": 0.086643
+      },
+      "subcutaneous": {
+        "half_life": 8.0,
+        "ka": 4.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.086643
+      }
     }
   },
   {
@@ -4718,7 +4900,11 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
+        "unit": "mg"
+      },
+      {
+        "route": "intramuscular",
         "unit": "mg"
       }
     ],
@@ -4726,8 +4912,8 @@
       "half_life": 0.5,
       "volume_of_distribution": 3.2,
       "k_clear": 1.3863,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 3.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "mild_stimulant",
     "general_group": "prescription",
@@ -4747,9 +4933,24 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": true
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 0.5,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 1.3863
+      },
+      "intramuscular": {
+        "half_life": 0.5,
+        "ka": 3.0,
+        "bioavailability": 1.0,
+        "k_clear": 1.3863
+      }
     }
   },
   {
@@ -4772,15 +4973,19 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "subcutaneous",
+        "unit": "mg"
+      },
+      {
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
     "parameters": {
       "half_life": 1.8,
       "volume_of_distribution": 0.27,
-      "k_clear": 0.3851,
-      "ka": 7.9555,
+      "k_clear": 0.385082,
+      "ka": 4.0,
       "bioavailability": 1.0
     },
     "general_group": "prescription",
@@ -4801,6 +5006,21 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "subcutaneous": {
+        "half_life": 1.8,
+        "ka": 4.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.385082
+      },
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 1.8,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.385082
+      }
     }
   },
   {
@@ -5128,11 +5348,11 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 1.1,
       "volume_of_distribution": 2.1,
-      "k_clear": 0.1155,
+      "k_clear": 0.630134,
       "ka": 5.1885,
-      "bioavailability": 1.0
+      "bioavailability": 0.75
     },
     "general_group": "prescription",
     "dosage_tiers": {
@@ -5150,10 +5370,11 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": false,
-      "bioavailability": false,
+      "bioavailability": true,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "estimated_pk": true
   },
   {
     "drug_id": "journal_pindolol",
@@ -5545,7 +5766,10 @@
       "bioavailability": true,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "cyp_inhibitor"
+    ]
   },
   {
     "drug_id": "journal_riluzole",
@@ -6121,9 +6345,9 @@
       }
     ],
     "parameters": {
-      "half_life": 6,
+      "half_life": 0.05,
       "volume_of_distribution": 1.5,
-      "k_clear": 0.1155,
+      "k_clear": 13.862944,
       "ka": 1.4,
       "bioavailability": 0.75
     },
@@ -6136,7 +6360,7 @@
       "ka": true,
       "bioavailability": true,
       "volume_of_distribution": true,
-      "half_life": true
+      "half_life": false
     }
   },
   {

@@ -56,7 +56,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
@@ -64,8 +64,8 @@
       "half_life": 0.75,
       "volume_of_distribution": 0.9,
       "k_clear": 0.924196,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "benzodiazepine",
     "journal_group": "china_class1",
@@ -86,9 +86,18 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 0.75,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.924196
+      }
     }
   },
   {
@@ -471,7 +480,7 @@
     "category": "Stimulant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "molecular_weight": 263.38,
+    "molecular_weight": 455.59,
     "dose_unit": "mg",
     "routes": [
       {
@@ -484,7 +493,8 @@
       "volume_of_distribution": 3.5,
       "k_clear": 0.063,
       "ka": 0.55,
-      "bioavailability": 0.96
+      "bioavailability": 0.96,
+      "equivalence_factor": 0.2968
     },
     "journal_group": "china_class1",
     "dosage_tiers": {
@@ -2311,7 +2321,7 @@
     "category": "Stimulant",
     "model_type": "one_compartment",
     "depot_model": false,
-    "molecular_weight": 455.6,
+    "molecular_weight": 455.59,
     "dose_unit": "mg",
     "routes": [
       {
@@ -2325,7 +2335,7 @@
       "k_clear": 0.063,
       "ka": 0.55,
       "bioavailability": 0.96,
-      "equivalence_factor": 0.578
+      "equivalence_factor": 0.2968
     },
     "duration_phases": {
       "oral": {
@@ -2714,7 +2724,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "qt_prolonging"
+    ]
   },
   {
     "drug_id": "journal_codeine",
@@ -2767,7 +2780,8 @@
       "volume_of_distribution": 3.3,
       "molecular_weight": 285.34,
       "potency_ratio": 10.0,
-      "ddi_class": "opioid"
+      "ddi_class": "opioid",
+      "active_moiety_sum": false
     },
     "vd_basis": "unknown",
     "estimated_params": {
@@ -3258,7 +3272,11 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid",
+      "qt_prolonging"
+    ]
   },
   {
     "drug_id": "journal_dihydrocodeine",
@@ -3478,7 +3496,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_buprenorphine",
@@ -3940,7 +3961,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_tapentadol",
@@ -3998,7 +4022,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_dextropropoxyphene",
@@ -4056,7 +4083,10 @@
       "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_sufentanil",
@@ -4073,7 +4103,7 @@
     "dose_unit": "µg",
     "routes": [
       {
-        "route": "oral",
+        "route": "sublingual",
         "unit": "µg"
       },
       {
@@ -4084,23 +4114,23 @@
     "parameters": {
       "half_life": 2.7,
       "volume_of_distribution": 1.7,
-      "k_clear": 0.2567,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "k_clear": 0.256721,
+      "ka": 2.0,
+      "bioavailability": 0.53
     },
     "route_params": {
-      "oral": {
+      "sublingual": {
         "half_life": 2.7,
-        "ka": 1.4,
-        "bioavailability": 0.75,
-        "k_clear": 0.2567
+        "ka": 2.0,
+        "bioavailability": 0.53,
+        "k_clear": 0.256721
       },
       "intravenous": {
         "iv_bolus": 1,
         "half_life": 2.7,
-        "ka": 60,
-        "bioavailability": 1,
-        "k_clear": 0.2567
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.256721
       }
     },
     "duration_phases": {
@@ -4125,10 +4155,13 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_opium",
@@ -4724,7 +4757,10 @@
       "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_coca",
@@ -4978,7 +5014,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
@@ -4986,8 +5022,8 @@
       "half_life": 1.675,
       "volume_of_distribution": 0.7,
       "k_clear": 0.4138,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
@@ -5007,10 +5043,22 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 1.675,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.4138
+      }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_anileridine",
@@ -5134,7 +5182,7 @@
       "volume_of_distribution": 50,
       "k_clear": 0.021661,
       "ka": 1.4,
-      "bioavailability": 0.75
+      "bioavailability": 0.1
     },
     "ddi_class": "cannabis",
     "journal_group": "china_class1",
@@ -5357,7 +5405,10 @@
       "bioavailability": false,
       "volume_of_distribution": true,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "nsaid"
+    ]
   },
   {
     "drug_id": "journal_l_morphan",
@@ -5410,7 +5461,10 @@
       "bioavailability": true,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_methadyl_acetate",
@@ -5638,7 +5692,11 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
+        "unit": "mg"
+      },
+      {
+        "route": "intramuscular",
         "unit": "mg"
       }
     ],
@@ -5646,8 +5704,8 @@
       "half_life": 8.0,
       "volume_of_distribution": 4.7,
       "k_clear": 0.086643,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 3.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "opioid",
     "journal_group": "china_class1",
@@ -5667,9 +5725,24 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 8.0,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.086643
+      },
+      "intramuscular": {
+        "half_life": 8.0,
+        "ka": 3.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.086643
+      }
     }
   },
   {
@@ -5719,7 +5792,10 @@
       "volume_of_distribution": false,
       "half_life": false
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_thebaine",

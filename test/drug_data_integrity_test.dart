@@ -838,8 +838,11 @@ void main() {
     expect(countClass('valproate'), 2);
     expect(countClass('hrt_endocrine'), 13);
     expect(countClass('mood_stabilizer_anticonvulsant'), 11);
-    expect(countClass('enzyme_inducing_anticonvulsant'), 10);
+    expect(countClass('enzyme_inducing_anticonvulsant'), 9);
     expect(countClass('enzyme_inducer_moderate'), 6);
+    expect(countClass('nsaid'), 4);
+    expect(countClass('pde5_inhibitor'), 2);
+    expect(countClass('disulfiram'), 1);
     expect(byId['hrt_t']!['ddi_class'], 'hrt_endocrine');
     expect(byId['journal_valpromide']!['ddi_class'], 'valproate');
 
@@ -874,14 +877,13 @@ void main() {
       }
     }
     expect(noneConfirmed, greaterThanOrEqualTo(30));
-    // Round-4 review classified every entry: no entry lacks both a primary
-    // ddi_class and none_confirmed (efavirenz now carries the strong
-    // enzyme-inducer class as its primary class).
+    // Round-4/5 review classified every entry: no entry lacks both a primary
+    // ddi_class and none_confirmed.
     expect(unreviewed, equals(0),
         reason: 'every entry must have a primary class or none_confirmed');
     expect(byId['journal_efavirenz']!['ddi_class'],
         'enzyme_inducing_anticonvulsant');
-    expect(byId['journal_aspirin']!['ddi_class_status'], 'none_confirmed');
+    expect(byId['journal_aspirin']!['ddi_class'], 'nsaid');
     expect(byId['journal_oxytocin']!['ddi_class_status'], 'none_confirmed');
   });
 
@@ -977,5 +979,121 @@ void main() {
     expect(byId['journal_st_johns_wort']!['ddi_class'], 'serotonergic_supplement');
     expect(byId['journal_st_johns_wort']!['secondary_ddi_classes'],
         contains('enzyme_inducing_anticonvulsant'));
+  });
+
+  test('round-5 pharmacology, DDI self-containment, and SPL insert anti-corruption guards', () {
+    final byId = <String, Map<String, dynamic>>{};
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = Map<String, dynamic>.from(raw as Map);
+        byId[m['drug_id'].toString()] = m;
+      }
+    }
+
+    // 1. base.json must be 100% self-contained (zero references to journal-only classes)
+    final baseJson =
+        jsonDecode(File('assets/data/ddi/base.json').readAsStringSync())
+            as Map<String, dynamic>;
+    final jourJson =
+        jsonDecode(File('assets/data/ddi/journal.json').readAsStringSync())
+            as Map<String, dynamic>;
+    final baseClassIds = {
+      for (final c in baseJson['classes'] as List<dynamic>)
+        (c as Map)['id'].toString(),
+    };
+    expect(baseClassIds.length, equals(37));
+    expect((jourJson['classes'] as List<dynamic>).length, equals(13));
+    for (final raw in baseJson['interactions'] as List<dynamic>) {
+      final r = raw as Map<String, dynamic>;
+      expect(
+        baseClassIds.contains(r['a']) && baseClassIds.contains(r['b']),
+        isTrue,
+        reason: 'base.json interaction ${r['a']} x ${r['b']} references journal-only class',
+      );
+    }
+
+    // 2. dose_weighted: true is restricted strictly to cns_sedation (§30.8),
+    //    and zero internal Round-4 notes or bogus cocaethylene/Xyrem citations remain.
+    for (final doc in [baseJson, jourJson]) {
+      for (final raw in doc['interactions'] as List<dynamic>) {
+        final r = raw as Map<String, dynamic>;
+        final pair = {r['a'].toString(), r['b'].toString()};
+        if (r['mechanism'] != 'cns_sedation') {
+          expect(
+            r['dose_weighted'],
+            isFalse,
+            reason: '${r['a']} x ${r['b']} (${r['mechanism']}) must not set dose_weighted: true',
+          );
+        }
+        for (final lk in ['zh_cn', 'zh_tw', 'en', 'ja']) {
+          final txt = r[lk].toString();
+          expect(txt.contains('第四轮'), isFalse, reason: '${r['a']}x${r['b']} $lk leaked note');
+          expect(txt.contains('第四輪'), isFalse, reason: '${r['a']}x${r['b']} $lk leaked note');
+          expect(txt.contains('Round-4'), isFalse, reason: '${r['a']}x${r['b']} $lk leaked note');
+          expect(txt.contains('第4ラウンド'), isFalse, reason: '${r['a']}x${r['b']} $lk leaked note');
+        }
+        for (final s in (r['sources'] as List<dynamic>).map((e) => e.toString())) {
+          if (!pair.contains('alcohol_ghb')) {
+            expect(s.contains('Xyrem'), isFalse,
+                reason: '${r['a']}x${r['b']} wrongly cites Xyrem');
+          }
+          if (!pair.contains('stimulant')) {
+            expect(s.toLowerCase().contains('cocaethylene'), isFalse,
+                reason: '${r['a']}x${r['b']} wrongly cites cocaethylene');
+          }
+        }
+      }
+    }
+
+    // 3. Key Round-5 quantitative PK/PD & DDI fixes
+    expect((byId['journal_lithium']!['parameters'] as Map)['equivalence_factor'], closeTo(0.1879, 1e-4));
+    expect(byId['journal_lithium_carbonate']!['category'], 'Other');
+    expect((byId['journal_lithium_carbonate']!['parameters'] as Map)['molar_stoichiometry'], 2.0);
+    expect(byId['journal_lisdexamfetamine']!['molecular_weight'], closeTo(455.59, 0.02));
+    expect((byId['journal_lisdexamfetamine']!['parameters'] as Map)['equivalence_factor'], closeTo(0.2968, 1e-4));
+    expect((byId['journal_vyvanse']!['parameters'] as Map)['equivalence_factor'], closeTo(0.2968, 1e-4));
+    expect(byId['journal_blonanserin']!['vd_basis'], 'VdF');
+    expect((byId['journal_blonanserin']!['parameters'] as Map)['bioavailability'], 0.05);
+    expect((byId['journal_bupropion']!['active_metabolite'] as Map)['presystemic'], isTrue);
+    expect((byId['journal_venlafaxine']!['active_metabolite'] as Map)['presystemic'], isTrue);
+    expect((byId['journal_dextromethorphan']!['active_metabolite'] as Map)['presystemic'], isTrue);
+    expect((byId['journal_clomipramine']!['active_metabolite'] as Map)['name'], 'N-Desmethylclomipramine');
+    expect((byId['journal_oxytocin']!['parameters'] as Map)['iu_potency_mg_per_iu'], closeTo(0.00167, 1e-5));
+    for (final w in ['journal_furazolidone', 'journal_safinamide', 'journal_disulfiram', 'journal_reserpine']) {
+      expect(byId[w]!['ddi_washout_h'], 336.0, reason: '$w missing 336h washout');
+    }
+    expect(((byId['hrt_tu']!['dosage_tiers'] as Map)['routes'] as Map)['injection']['scope'], 'single');
+    expect(((byId['hrt_tu']!['dosage_tiers'] as Map)['routes'] as Map)['oral']['scope'], 'daily');
+    expect(((byId['hrt_ev']!['dosage_tiers'] as Map)['routes'] as Map)['injection']['scope'], 'single');
+    expect(((byId['hrt_ev']!['dosage_tiers'] as Map)['routes'] as Map)['oral']['scope'], 'daily');
+    expect(((byId['hrt_mpa']!['dosage_tiers'] as Map)['routes'] as Map)['injection']['scope'], 'single');
+    expect(((byId['hrt_t']!['dosage_tiers'] as Map)['routes'] as Map)['pellet']['scope'], 'single');
+
+    // 4. Anti-corruption guard on package inserts: forbid homeopathic, veterinary,
+    //    sunscreen, deodorant, hand-sanitizer, and facial-serum SPL pollution.
+    final forbiddenInsertRx = RegExp(
+      r'\b(homeopathic|hpus|\bsuis\b|remedy makers|kavault|prascend|zoletil|'
+      r'spf\s*30|antiperspirant|deodorant|hand sanitizer|lebody lab|'
+      r'estradiol vaginal cream)\b',
+      caseSensitive: false,
+    );
+    for (final entry in ValenceDrugAssets.insertAssetsByShard.entries) {
+      final relPath = ValenceDrugAssets.relativePath(entry.value);
+      final shard =
+          jsonDecode(File(relPath).readAsStringSync()) as Map<String, dynamic>;
+      shard.forEach((id, rec) {
+        final blob = jsonEncode(rec);
+        expect(
+          forbiddenInsertRx.hasMatch(blob),
+          isFalse,
+          reason: 'Corrupted DailyMed SPL text detected in insert "$id" ($relPath)',
+        );
+      });
+    }
   });
 }

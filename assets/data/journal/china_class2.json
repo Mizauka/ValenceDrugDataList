@@ -181,12 +181,15 @@
     "active_metabolite": {
       "name": "Dextrorphan",
       "zh_name": "右啡烷",
-      "formation_frac": 0.65,
+      "formation_frac": 0.85,
       "half_life": 4.0,
       "volume_of_distribution": 1.5,
       "molecular_weight": 257.37,
       "potency_ratio": 1.2,
-      "ddi_class": "dissociative"
+      "ddi_class": "dissociative",
+      "presystemic": true,
+      "oral_absorption_frac": 0.95,
+      "active_moiety_sum": false
     },
     "vd_basis": "unknown",
     "estimated_params": {
@@ -372,7 +375,8 @@
       "volume_of_distribution": 3.0,
       "molecular_weight": 249.35,
       "potency_ratio": 3.0,
-      "ddi_class": "opioid"
+      "ddi_class": "opioid",
+      "active_moiety_sum": false
     },
     "vd_basis": "unknown",
     "estimated_params": {
@@ -564,7 +568,8 @@
       "volume_of_distribution": 1.1,
       "molecular_weight": 270.71,
       "potency_ratio": 0.75,
-      "ddi_class": "benzodiazepine"
+      "ddi_class": "benzodiazepine",
+      "active_moiety_sum": false
     },
     "vd_basis": "unknown",
     "estimated_params": {
@@ -3644,7 +3649,10 @@
       "bioavailability": true,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "enzyme_inducing_anticonvulsant"
+    ]
   },
   {
     "drug_id": "journal_hexobarbital",
@@ -3877,7 +3885,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "serotonergic_opioid"
+    ]
   },
   {
     "drug_id": "journal_tilidine",
@@ -4900,7 +4911,10 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "secondary_ddi_classes": [
+      "enzyme_inducing_anticonvulsant"
+    ]
   },
   {
     "drug_id": "journal_meprobamate",
@@ -5349,7 +5363,7 @@
     "dose_unit": "mg",
     "routes": [
       {
-        "route": "oral",
+        "route": "intravenous",
         "unit": "mg"
       }
     ],
@@ -5357,8 +5371,8 @@
       "half_life": 12.9,
       "volume_of_distribution": 2.16,
       "k_clear": 0.053732,
-      "ka": 1.4,
-      "bioavailability": 0.75
+      "ka": 60.0,
+      "bioavailability": 1.0
     },
     "ddi_class": "general_anesthetic",
     "journal_group": "china_class2",
@@ -5379,9 +5393,18 @@
     "vd_basis": "unknown",
     "estimated_params": {
       "ka": true,
-      "bioavailability": true,
+      "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "route_params": {
+      "intravenous": {
+        "iv_bolus": 1,
+        "half_life": 12.9,
+        "ka": 60.0,
+        "bioavailability": 1.0,
+        "k_clear": 0.053732
+      }
     }
   },
   {

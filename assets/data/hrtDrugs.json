@@ -326,7 +326,8 @@
           "light": 2,
           "common": 4,
           "strong": 10,
-          "danger": 20
+          "danger": 20,
+          "scope": "single"
         },
         "oral": {
           "unit": "mg",
@@ -334,7 +335,8 @@
           "common": 2,
           "strong": 6,
           "danger": 12,
-          "max_daily": 8
+          "max_daily": 8,
+          "scope": "daily"
         },
         "sublingual": {
           "unit": "mg",
@@ -342,10 +344,11 @@
           "common": 2,
           "strong": 4,
           "danger": 8,
-          "max_daily": 6
+          "max_daily": 6,
+          "scope": "daily"
         }
       },
-      "scope": "daily",
+      "scope": "single",
       "estimated": true
     },
     "vd_basis": "unknown",
@@ -801,7 +804,8 @@
           "light": 150,
           "common": 300,
           "strong": 450,
-          "danger": 900
+          "danger": 900,
+          "scope": "single"
         },
         "patchapply": {
           "unit": "µg/d",
@@ -1051,14 +1055,16 @@
           "light": 500,
           "common": 750,
           "strong": 1000,
-          "danger": 1500
+          "danger": 1500,
+          "scope": "single"
         },
         "sc": {
           "unit": "mg",
           "light": 500,
           "common": 750,
           "strong": 1000,
-          "danger": 1500
+          "danger": 1500,
+          "scope": "single"
         },
         "oral": {
           "unit": "mg",
@@ -1066,10 +1072,11 @@
           "common": 237,
           "strong": 396,
           "danger": 800,
-          "max_daily": 792
+          "max_daily": 792,
+          "scope": "daily"
         }
       },
-      "scope": "daily",
+      "scope": "single",
       "estimated": true
     },
     "vd_basis": "unknown",
@@ -1278,14 +1285,16 @@
           "light": 2.5,
           "common": 5,
           "strong": 10,
-          "danger": 30
+          "danger": 30,
+          "scope": "daily"
         },
         "injection": {
           "unit": "mg",
           "light": 100,
           "common": 150,
           "strong": 200,
-          "danger": 350
+          "danger": 350,
+          "scope": "single"
         }
       },
       "scope": "daily",

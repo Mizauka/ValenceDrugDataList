@@ -35,11 +35,11 @@ Research chemicals (RCs) and experimental designer substances are excluded. This
   - `assets/data/journal/prescription_psychiatric.json` (195)
   - `assets/data/journal/china_class2.json` (99)
   - `assets/data/journal/china_class1.json` (82)
-- **DDI Safety Matrix** (46 classes, 414 rules; 258 active alerts, plus 156
-  lookup-only rules — 151 `lowRisk` and 8 solely-`UNVERIFIED`-sourced, 3 of
+- **DDI Safety Matrix** (50 classes, 445 rules; 295 active alerts, plus 150
+  lookup-only rules — 144 `lowRisk` and 16 solely-`UNVERIFIED`-sourced, 10 of
   which are also `lowRisk`):
-  - `assets/data/ddi/base.json` (34 classes, 253 rules)
-  - `assets/data/ddi/journal.json` (12 journal-only classes, 161 rules)
+  - `assets/data/ddi/base.json` (37 classes, 263 rules)
+  - `assets/data/ddi/journal.json` (13 journal-only classes, 182 rules)
 - **Package Inserts**: `assets/data/inserts/*.json`
 
 ## DDI class assignment semantics
