@@ -176,9 +176,9 @@
       "receptor_class": "adenosine"
     },
     "sleep_pharmacology": {
-      "wake_drive": 0.48,
+      "wake_drive": 0.08,
       "adenosine_blockade": 0.85,
-      "hr_bpm_at_ec50": 4.5,
+      "hr_bpm_at_ec50": 1.0,
       "iiv": {
         "omega_cl": 0.34,
         "omega_lag": 0.2,

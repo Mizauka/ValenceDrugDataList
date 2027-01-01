@@ -184,7 +184,6 @@
     ],
     "sleep_pharmacology": {
       "melatonin_drive": 1.0,
-      "sedation_drive": 0.2,
       "iiv": {
         "omega_cl": 0.38,
         "omega_lag": 0.25,

@@ -1547,7 +1547,10 @@
         "pathway": "CYP2D6",
         "role": "inhibitor",
         "tier": "moderate",
-        "mbi": true
+        "mbi": true,
+        "c50_nm": 120.0,
+        "fu_plasma": 0.65,
+        "source": "Heydari et al. 2004; O'Mathuna et al. 2008 (MBI Ki,app,u)"
       }
     ],
     "tolerance_model": {
