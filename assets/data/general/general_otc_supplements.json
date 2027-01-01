@@ -173,6 +173,23 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "cyp_roles": [
+      {
+        "pathway": "CYP1A2",
+        "role": "substrate",
+        "tier": "sensitive",
+        "fm": 0.85
+      }
+    ],
+    "sleep_pharmacology": {
+      "melatonin_drive": 1.0,
+      "sedation_drive": 0.2,
+      "iiv": {
+        "omega_cl": 0.38,
+        "omega_lag": 0.25,
+        "omega_ec50": 0.3
+      }
     }
   },
   {

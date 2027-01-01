@@ -1147,6 +1147,19 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "meal_lag_scale": 1.0,
+    "tolerance_model": {
+      "receptor_class": "catecholamine_stimulant"
+    },
+    "sleep_pharmacology": {
+      "wake_drive": 1.0,
+      "hr_bpm_at_ec50": 14.0,
+      "iiv": {
+        "omega_cl": 0.28,
+        "omega_lag": 0.25,
+        "omega_ec50": 0.28
+      }
     }
   },
   {
@@ -1521,6 +1534,29 @@
       "bioavailability": true,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "meal_lag_scale": 1.15,
+    "cyp_roles": [
+      {
+        "pathway": "CYP2D6",
+        "role": "substrate",
+        "tier": "moderate_sensitive",
+        "fm": 0.5
+      },
+      {
+        "pathway": "CYP2D6",
+        "role": "inhibitor",
+        "tier": "moderate",
+        "mbi": true
+      }
+    ],
+    "tolerance_model": {
+      "receptor_class": "serotonergic_releaser",
+      "suppresses_serotonin_synthesis": true
+    },
+    "sleep_pharmacology": {
+      "wake_drive": 0.92,
+      "hr_bpm_at_ec50": 20.0
     }
   },
   {
@@ -2789,6 +2825,24 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "cyp_roles": [
+      {
+        "pathway": "CYP2D6",
+        "role": "substrate",
+        "tier": "sensitive",
+        "fm": 0.8,
+        "prodrug_activation": true
+      },
+      {
+        "pathway": "UGT2B7",
+        "role": "substrate",
+        "tier": "substrate",
+        "fm": 0.7
+      }
+    ],
+    "tolerance_model": {
+      "receptor_class": "mu_opioid"
     }
   },
   {

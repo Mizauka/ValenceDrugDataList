@@ -197,6 +197,29 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "cyp_roles": [
+      {
+        "pathway": "CYP2D6",
+        "role": "substrate",
+        "tier": "sensitive",
+        "fm": 0.85
+      },
+      {
+        "pathway": "CYP3A4",
+        "role": "substrate",
+        "tier": "substrate",
+        "fm": 0.15
+      }
+    ],
+    "tolerance_model": {
+      "receptor_class": "nmda_antagonist",
+      "modulates": [
+        {
+          "target_class": "mu_opioid",
+          "mu_factor": 0.65
+        }
+      ]
     }
   },
   {
@@ -385,7 +408,25 @@
       "volume_of_distribution": false,
       "half_life": false
     },
-    "estimated_pk": true
+    "estimated_pk": true,
+    "cyp_roles": [
+      {
+        "pathway": "CYP2D6",
+        "role": "substrate",
+        "tier": "sensitive",
+        "fm": 0.85,
+        "prodrug_activation": true
+      },
+      {
+        "pathway": "CYP3A4",
+        "role": "substrate",
+        "tier": "substrate",
+        "fm": 0.35
+      }
+    ],
+    "tolerance_model": {
+      "receptor_class": "mu_opioid"
+    }
   },
   {
     "drug_id": "journal_alprazolam",
@@ -454,6 +495,21 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "cyp_roles": [
+      {
+        "pathway": "CYP3A4",
+        "role": "substrate",
+        "tier": "moderate_sensitive",
+        "fm": 0.75
+      }
+    ],
+    "tolerance_model": {
+      "receptor_class": "gaba"
+    },
+    "sleep_pharmacology": {
+      "sedation_drive": 0.82,
+      "hr_bpm_at_ec50": -2.0
     }
   },
   {
@@ -940,6 +996,21 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "cyp_roles": [
+      {
+        "pathway": "CYP3A4",
+        "role": "substrate",
+        "tier": "sensitive",
+        "fm": 0.92
+      }
+    ],
+    "tolerance_model": {
+      "receptor_class": "gaba"
+    },
+    "sleep_pharmacology": {
+      "sedation_drive": 0.95,
+      "hr_bpm_at_ec50": -3.0
     }
   },
   {

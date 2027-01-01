@@ -162,6 +162,28 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
+    },
+    "meal_lag_scale": 0.7,
+    "cyp_roles": [
+      {
+        "pathway": "CYP1A2",
+        "role": "substrate",
+        "tier": "sensitive",
+        "fm": 0.9
+      }
+    ],
+    "tolerance_model": {
+      "receptor_class": "adenosine"
+    },
+    "sleep_pharmacology": {
+      "wake_drive": 0.48,
+      "adenosine_blockade": 0.85,
+      "hr_bpm_at_ec50": 4.5,
+      "iiv": {
+        "omega_cl": 0.34,
+        "omega_lag": 0.2,
+        "omega_ec50": 0.26
+      }
     }
   },
   {

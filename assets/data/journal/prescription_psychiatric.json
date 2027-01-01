@@ -887,6 +887,25 @@
     },
     "secondary_ddi_classes": [
       "cyp_inhibitor"
+    ],
+    "cyp_roles": [
+      {
+        "pathway": "CYP2D6",
+        "role": "inhibitor",
+        "tier": "strong",
+        "mbi": true
+      },
+      {
+        "pathway": "CYP2C19",
+        "role": "inhibitor",
+        "tier": "moderate"
+      },
+      {
+        "pathway": "CYP2D6",
+        "role": "substrate",
+        "tier": "substrate",
+        "fm": 0.45
+      }
     ]
   },
   {
@@ -942,6 +961,29 @@
     },
     "secondary_ddi_classes": [
       "cyp_inhibitor"
+    ],
+    "cyp_roles": [
+      {
+        "pathway": "CYP1A2",
+        "role": "inhibitor",
+        "tier": "strong"
+      },
+      {
+        "pathway": "CYP2C19",
+        "role": "inhibitor",
+        "tier": "strong"
+      },
+      {
+        "pathway": "CYP3A4",
+        "role": "inhibitor",
+        "tier": "weak"
+      },
+      {
+        "pathway": "CYP2D6",
+        "role": "substrate",
+        "tier": "substrate",
+        "fm": 0.4
+      }
     ]
   },
   {
@@ -1000,6 +1042,20 @@
     },
     "secondary_ddi_classes": [
       "cyp_inhibitor"
+    ],
+    "cyp_roles": [
+      {
+        "pathway": "CYP2D6",
+        "role": "inhibitor",
+        "tier": "strong",
+        "mbi": true
+      },
+      {
+        "pathway": "CYP2D6",
+        "role": "substrate",
+        "tier": "moderate_sensitive",
+        "fm": 0.65
+      }
     ]
   },
   {
@@ -2354,7 +2410,35 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "cyp_roles": [
+      {
+        "pathway": "CYP3A4",
+        "role": "inducer",
+        "tier": "strong"
+      },
+      {
+        "pathway": "CYP2C9",
+        "role": "inducer",
+        "tier": "moderate"
+      },
+      {
+        "pathway": "CYP1A2",
+        "role": "inducer",
+        "tier": "moderate"
+      },
+      {
+        "pathway": "P_GP",
+        "role": "inducer",
+        "tier": "strong"
+      },
+      {
+        "pathway": "CYP3A4",
+        "role": "substrate",
+        "tier": "narrow_ti",
+        "fm": 0.75
+      }
+    ]
   },
   {
     "drug_id": "journal_gabapentin_enacarbil",
@@ -7470,7 +7554,36 @@
       "bioavailability": false,
       "volume_of_distribution": false,
       "half_life": false
-    }
+    },
+    "saturable_kinetics": {
+      "mode": "elimination",
+      "vmax_mg_h_kg": 0.29,
+      "km_mg_l": 4.5
+    },
+    "cyp_roles": [
+      {
+        "pathway": "CYP2C9",
+        "role": "substrate",
+        "tier": "narrow_ti",
+        "fm": 0.75
+      },
+      {
+        "pathway": "CYP2C19",
+        "role": "substrate",
+        "tier": "narrow_ti",
+        "fm": 0.2
+      },
+      {
+        "pathway": "CYP3A4",
+        "role": "inducer",
+        "tier": "strong"
+      },
+      {
+        "pathway": "CYP2C9",
+        "role": "inducer",
+        "tier": "moderate"
+      }
+    ]
   },
   {
     "drug_id": "journal_pimavanserin",

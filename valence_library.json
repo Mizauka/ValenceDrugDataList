@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "valence-official-core",
   "name": "Valence Standard Drug Library",
-  "version": "0.3.0-alpha.6",
+  "version": "0.3.0-alpha.7",
   "substance_count": 588,
   "description": "Curated HRT, OTC, general prescription, psychiatric, and Class I/II scheduled medication reference datasets (research chemicals excluded).",
   "author": "Mizauka",

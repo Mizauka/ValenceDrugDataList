@@ -1096,4 +1096,158 @@ void main() {
       });
     }
   });
+
+  test('P0-P2 extended pharmacology fields (§30.15-§30.18) obey strict schema invariants', () {
+    const validPathways = {
+      'CYP3A4',
+      'CYP2D6',
+      'CYP2C19',
+      'CYP2C9',
+      'CYP1A2',
+      'CYP2B6',
+      'CYP2E1',
+      'UGT1A4',
+      'UGT2B7',
+      'P_GP',
+      'BCRP',
+      'MAO_A',
+      'MAO_B',
+      'CES1',
+      'ALDH2',
+    };
+    const validRoles = {'substrate', 'inhibitor', 'inducer'};
+    const validSubTiers = {
+      'substrate',
+      'moderate_sensitive',
+      'sensitive',
+      'narrow_ti',
+    };
+    const validPerpTiers = {'weak', 'moderate', 'strong'};
+    const validReceptorClasses = {
+      'psychedelic_5ht2a',
+      'mu_opioid',
+      'catecholamine_stimulant',
+      'serotonergic_releaser',
+      'gaba',
+      'nmda_antagonist',
+      'cannabinoid_cb1',
+      'adenosine',
+      'nicotinic',
+      'alpha2_agonist',
+      'beta_blocker',
+      'alpha2_delta',
+      'unknown',
+    };
+
+    var cypCount = 0;
+    var satCount = 0;
+    var sleepCount = 0;
+
+    for (final assetPath in [
+      ...ValenceDrugAssets.coreDrugAssets,
+      ...ValenceDrugAssets.journalAssetsByGroupId.values,
+    ]) {
+      final relPath = ValenceDrugAssets.relativePath(assetPath);
+      final list = jsonDecode(File(relPath).readAsStringSync()) as List<dynamic>;
+      for (final raw in list) {
+        final m = raw as Map<dynamic, dynamic>;
+        final id = m['drug_id'].toString();
+
+        if (m['meal_lag_scale'] != null) {
+          final v = (m['meal_lag_scale'] as num).toDouble();
+          expect(v, inInclusiveRange(0.0, 5.0), reason: '$id meal_lag_scale');
+        }
+
+        if (m['release_profile'] != null) {
+          final rp = m['release_profile'] as Map<dynamic, dynamic>;
+          final phases = rp['phases'] as List<dynamic>;
+          expect(phases, isNotEmpty, reason: '$id release_profile.phases');
+          var sum = 0.0;
+          for (final p in phases) {
+            final pm = p as Map<dynamic, dynamic>;
+            sum += (pm['fraction'] as num).toDouble();
+          }
+          expect(sum, closeTo(1.0, 0.02), reason: '$id release_profile sum');
+        }
+
+        if (m['saturable_kinetics'] != null) {
+          satCount++;
+          final sk = m['saturable_kinetics'] as Map<dynamic, dynamic>;
+          expect(
+            {'elimination', 'activation'}.contains(sk['mode']),
+            isTrue,
+            reason: '$id saturable_kinetics.mode',
+          );
+          expect((sk['vmax_mg_h_kg'] as num).toDouble(), greaterThan(0));
+          expect((sk['km_mg_l'] as num).toDouble(), greaterThan(0));
+        }
+
+        if (m['cyp_roles'] != null) {
+          cypCount++;
+          final roles = m['cyp_roles'] as List<dynamic>;
+          expect(roles, isNotEmpty);
+          var nonProdrugFmSum = 0.0;
+          for (final r in roles) {
+            final rm = r as Map<dynamic, dynamic>;
+            expect(
+              validPathways.contains(rm['pathway']),
+              isTrue,
+              reason: '$id cyp_roles pathway=${rm['pathway']}',
+            );
+            final role = rm['role'].toString();
+            expect(validRoles.contains(role), isTrue);
+            final tier = rm['tier'].toString();
+            if (role == 'substrate') {
+              expect(validSubTiers.contains(tier), isTrue, reason: '$id $tier');
+              if (rm['fm'] != null) {
+                final fm = (rm['fm'] as num).toDouble();
+                expect(fm, greaterThan(0.0));
+                expect(fm, lessThanOrEqualTo(1.0));
+                if (rm['prodrug_activation'] != true) {
+                  nonProdrugFmSum += fm;
+                }
+              }
+            } else {
+              expect(
+                validPerpTiers.contains(tier),
+                isTrue,
+                reason: '$id $tier',
+              );
+            }
+          }
+          expect(
+            nonProdrugFmSum,
+            lessThanOrEqualTo(1.0001),
+            reason: '$id non-prodrug substrate fm sum exceeds 1.0',
+          );
+        }
+
+        if (m['tolerance_model'] != null) {
+          final tm = m['tolerance_model'] as Map<dynamic, dynamic>;
+          if (tm['receptor_class'] != null) {
+            expect(
+              validReceptorClasses.contains(tm['receptor_class']),
+              isTrue,
+              reason: '$id tolerance_model.receptor_class',
+            );
+          }
+        }
+
+        if (m['sleep_pharmacology'] != null) {
+          sleepCount++;
+          final sp = m['sleep_pharmacology'] as Map<dynamic, dynamic>;
+          if (sp['adenosine_blockade'] != null) {
+            expect(
+              (sp['adenosine_blockade'] as num).toDouble(),
+              inInclusiveRange(0.0, 1.0),
+            );
+          }
+        }
+      }
+    }
+
+    expect(cypCount, greaterThanOrEqualTo(12));
+    expect(satCount, greaterThanOrEqualTo(1));
+    expect(sleepCount, greaterThanOrEqualTo(5));
+  });
 }
